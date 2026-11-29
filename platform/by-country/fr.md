@@ -1,6 +1,6 @@
 # Platform-hosted programs — FR
 
-32 programs.
+33 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@
 | `kayak.fr` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `laredoute.fr` | [policy](https://www.laredoute.com/vulnerability_disclosure_program.aspx) | — | — | expired |
 | `lucca.fr` | — | monetary | — | active |
+| `manomano.fr` | [policy](https://hackerone.com/manomano?type=team&view_policy=true) | — | — | active |
 | `momondo.fr` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `netim.fr` | — | — | — | expired |
 | `norauto.fr` | — | — | — | active |

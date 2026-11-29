@@ -96,7 +96,7 @@
 | `lions.at` | — | — | — | active |
 | `lionshome.at` | — | — | — | retired |
 | `lknoe.at` | [policy](https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt) | — | — | active |
-| `lotterien.at` | [policy](https://www.lotterien.at/responsible-disclosure-1-1) | — | — | active |
+| `lotterien.at` | [policy](https://www.lotterien.at/responsible-disclosure-1-1) | — | — | retired |
 | `meindm.at` | — | — | — | active |
 | `metro.at` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `mydays.at` | [policy](https://public-jsmd.s3.eu-central-1.amazonaws.com/Bug-Bounty-Policy-1.3.pdf) | monetary | — | active |

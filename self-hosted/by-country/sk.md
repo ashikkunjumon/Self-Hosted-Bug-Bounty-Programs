@@ -1,6 +1,6 @@
 # Self-hosted programs — SK
 
-49 programs.
+50 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@
 | `tchibo.sk` | — | — | — | active |
 | `vladnestipendia.sk` | — | — | — | active |
 | `vlastnatvorba.sk` | — | — | — | active |
+| `webareal.sk` | — | — | — | active |
 | `websupport.sk` | [policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) | — | — | active |
 | `worki.sk` | — | — | — | expired |
 | `wz.sk` | — | — | — | retired |

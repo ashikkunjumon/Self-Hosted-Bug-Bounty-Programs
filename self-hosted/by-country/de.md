@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-516 programs.
+518 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | `aerzte-ohne-grenzen.de` | — | — | — | active |
 | `afterbuy.de` | — | — | — | active |
 | `ahk.de` | — | — | — | active |
+| `albert-schweitzer-stiftung.de` | — | — | — | active |
 | `allianz-fuer-cybersicherheit.de` | [policy](https://www.bsi.bund.de/dok/schwachstellenmeldung) | recognition | — | active |
 | `allianzdirect.de` | — | — | — | expired |
 | `anerkennung-in-deutschland.de` | — | — | — | expired |
@@ -452,6 +453,7 @@
 | `uni-augsburg.de` | [policy](https://www.uni-augsburg.de/datenschutz) | — | — | active |
 | `uni-bamberg.de` | — | — | — | active |
 | `uni-bonn.de` | — | — | — | active |
+| `uni-dortmund.de` | — | — | — | active |
 | `uni-due.de` | — | recognition | — | active |
 | `uni-duisburg-essen.de` | — | recognition | — | active |
 | `uni-erlangen.de` | — | — | — | active |

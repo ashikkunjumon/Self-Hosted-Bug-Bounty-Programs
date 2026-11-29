@@ -1,6 +1,6 @@
 # Self-hosted programs — SI
 
-20 programs.
+21 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@
 | `metropolitan.si` | — | — | — | active |
 | `notino.si` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `podjetniskisklad.si` | — | — | — | active |
+| `primorske.si` | [policy](https://primorske.si/izjava-o-zasebnosti/) | — | — | active |
 | `rechazo.si` | [policy](https://rechazo.si/legal/security) | monetary | yes | active |
 | `register.si` | [policy](https://www.register.si/en/responsible-disclosure-policy/) | monetary | — | active |
 | `tax-fin-lex.si` | [policy](https://www.tax-fin-lex.si/Home/Vsebina?id=PogojUporabe) | — | — | active |

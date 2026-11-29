@@ -11,7 +11,7 @@
 | `group.lt` | — | — | — | active |
 | `ignitis.lt` | [policy](https://ignitisgrupe.lt/kontaktai) | — | — | active |
 | `ignitisgrupe.lt` | [policy](https://ignitisgrupe.lt/lt/kontaktai) | — | — | active |
-| `kaipkada.lt` | — | — | — | active |
+| `kaipkada.lt` | — | — | — | retired |
 | `lidl.lt` | — | — | — | active |
 | `maxima.lt` | — | — | — | active |
 | `mesdarom.lt` | — | — | — | active |

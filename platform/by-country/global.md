@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-644 programs.
+646 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -185,6 +185,7 @@
 | `ens.domains` | [policy](https://docs.ens.domains/bugs/) | monetary | — | retired |
 | `epa.gov` | [policy](https://www.epa.gov/privacy/vulnerability-disclosure-policy) | monetary | — | retired |
 | `epicgames.com` | [policy](https://hackerone.com/epicgames) | — | — | active |
+| `es.wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
 | `etsy.com` | [policy](https://bugcrowd.com/etsy) | monetary | — | active |
 | `eufy.com` | [policy](https://www.eufy.com/eu-de/vulnerability-disclosure-policy) | monetary | — | retired |
 | `evernote.com` | [policy](https://evernote.com/security/report-issue) | recognition | — | retired |
@@ -267,7 +268,7 @@
 | `hotelfachzeitung.com` | [policy](https://www.hotelfachzeitung.com/hotelnachrichten/fachwissen/computer-hacker-im-hotel-bug-bounty-programme-zur-praevention) | monetary | — | retired |
 | `hotelscombined.com` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `hotpads.com` | [policy](https://hackerone.com/zillowgroup) | recognition | — | retired |
-| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | retired |
+| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | expired |
 | `hotukdeals.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `houseofhr.com` | [policy](https://houseofhr.com/responsible-disclosure-statement) | monetary | — | retired |
 | `hs-sites.com` | [policy](https://hackerone.com/hubspot) | — | — | active |
@@ -388,6 +389,7 @@
 | `nextdoor.com` | — | — | — | active |
 | `nicehash.com` | [policy](https://www.nicehash.com/bug-bounty-program) | — | — | active |
 | `nightwatchcybersecurity.com` | [policy](https://wwws.nightwatchcybersecurity.com/tag/bugcrowd/) | monetary | — | retired |
+| `nl.linkedin.com` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
 | `nodejs.dev` | [policy](https://github.com/nodejs/node/security/policy#security) | monetary | — | active |
 | `nodejs.org` | [policy](https://github.com/nodejs/node/security/policy#security) | monetary | — | active |
 | `nolo.com` | — | — | — | active |

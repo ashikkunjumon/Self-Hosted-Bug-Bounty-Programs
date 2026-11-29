@@ -1,6 +1,6 @@
 # Self-hosted programs — ES
 
-108 programs.
+109 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@
 | `backmarket.es` | — | — | — | active |
 | `bauhaus.es` | — | — | — | active |
 | `bdo.es` | — | — | — | expired |
-| `betbrothers.es` | — | — | — | retired |
+| `betbrothers.es` | — | — | — | active |
 | `betway.es` | — | — | — | expired |
 | `bigmat.es` | — | — | — | active |
 | `bitrix24.es` | — | — | — | active |
@@ -104,6 +104,7 @@
 | `upv.es` | [policy](https://www.upv.es/.well-known/policy.txt) | — | — | active |
 | `usj.es` | — | — | — | expired |
 | `uva.es` | — | recognition | — | active |
+| `vademecum.es` | — | — | — | active |
 | `veolia.es` | [policy](https://www.veolia.com/en/vulnerability-reporting-form) | — | — | retired |
 | `vilaviniteca.es` | — | — | — | active |
 | `vistaprint.es` | — | — | — | active |

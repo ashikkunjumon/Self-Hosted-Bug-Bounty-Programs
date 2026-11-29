@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-440 programs.
+443 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `ajour.ch` | — | — | — | active |
 | `allianceswisspass.ch` | — | recognition | — | active |
 | `alltron.ch` | — | — | — | active |
+| `alpiq.ch` | — | — | — | active |
 | `americanexpress.ch` | — | — | — | active |
 | `antiphishing.ch` | — | — | — | active |
 | `anzere.ch` | — | — | — | active |
@@ -80,7 +81,7 @@
 | `digicomp.ch` | — | — | — | active |
 | `digitale-gesellschaft.ch` | — | — | — | active |
 | `digitec.ch` | [policy](https://www.digitec.ch/security) | — | yes | active |
-| `digithek.ch` | [policy](https://developer.joomla.org/security.html) | — | — | active |
+| `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
 | `doitgarden.ch` | — | — | — | active |
 | `dq-solutions.ch` | — | — | — | active |
 | `drs.ch` | — | — | — | active |
@@ -223,6 +224,7 @@
 | `lqj.ch` | — | — | — | active |
 | `luks.ch` | — | recognition | — | active |
 | `lups.ch` | — | — | — | expired |
+| `luzern.ch` | [policy](https://informatik.lu.ch/vdp) | — | yes | active |
 | `m4music.ch` | — | — | — | active |
 | `mahmah.ch` | — | — | — | active |
 | `martigny.ch` | — | — | — | retired |
@@ -441,6 +443,7 @@
 | `zhaw.ch` | — | — | — | expired |
 | `zhbluzern.ch` | — | — | — | active |
 | `zkb.ch` | [policy](https://www.zkb.ch/reporting-security-vulnerabilities) | monetary | yes | expired |
+| `zofingen.ch` | — | — | — | active |
 | `zuerich.ch` | — | — | — | active |
 | `zugerkb.ch` | — | — | — | active |
 | `zukunftsblick.ch` | — | — | — | active |

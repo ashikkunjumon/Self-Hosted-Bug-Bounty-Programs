@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-114 programs.
+116 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | `aegro.com.br` | [policy](https://aegro.com.br/security-policy) | recognition | — | expired |
 | `agenciafiep.com.br` | — | — | — | active |
 | `agricultura.gov.br` | [policy](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/politica-de-seguranca-da-informacao-e-comunicacao-posic) | — | — | expired |
+| `averdade.org.br` | — | — | — | active |
 | `b3.com.br` | — | — | — | active |
 | `bancobs2.com.br` | — | — | — | active |
 | `bcb.gov.br` | — | recognition | — | active |
@@ -100,6 +101,7 @@
 | `sescpr.com.br` | [policy](https://www.sescpr.com.br/politica-de-privacidade) | — | — | active |
 | `sistemafiep.org.br` | — | — | — | active |
 | `softplan.com.br` | — | — | — | active |
+| `spdiario.com.br` | — | — | — | active |
 | `tacontratado.com.br` | — | — | — | active |
 | `tche.br` | — | — | — | expired |
 | `tecnofit.com.br` | — | — | — | active |

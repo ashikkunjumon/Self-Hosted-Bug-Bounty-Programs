@@ -14,7 +14,7 @@
 | `aja.fr` | — | — | — | active |
 | `albi.fr` | — | recognition | — | active |
 | `aliceadsl.fr` | — | — | — | active |
-| `alternativesante.fr` | — | — | — | active |
+| `alternativesante.fr` | — | — | — | retired |
 | `ancestry.fr` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
 | `annuaire-mairie.fr` | — | — | — | active |
 | `anpe.fr` | — | recognition | — | active |

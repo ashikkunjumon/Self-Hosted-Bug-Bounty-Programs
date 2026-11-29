@@ -150,7 +150,7 @@
 | `sportstiming.dk` | [policy](https://bbtiming.com/page/vulnerability-policy) | — | yes | active |
 | `spotfestival.dk` | — | — | — | retired |
 | `spreadshirt.dk` | — | — | — | retired |
-| `stiften.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
+| `stiften.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `strawberry.dk` | — | — | — | expired |
 | `superheltenlegetoej.dk` | — | — | — | active |
 | `supersaas.dk` | [policy](https://www.supersaas.com/info/disclosure_policy) | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,511 programs.
+3,514 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -600,7 +600,7 @@
 | `concur.com` | — | — | — | expired |
 | `conductstudio.com` | [policy](https://conductstudio.com/legal/security) | — | yes | active |
 | `conduktor.io` | — | — | — | active |
-| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | monetary | — | active |
+| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | — | — | active |
 | `conferences.center` | [policy](https://www.conferences.center/.well-known/security.txt) | — | yes | active |
 | `confluent.io` | [policy](https://www.confluent.io/trust-and-security/) | monetary | — | active |
 | `confused.com` | [policy](https://www.confused.com/privacy-and-security/security/security-disclosure-policy) | swag | — | active |
@@ -873,7 +873,7 @@
 | `ecommercenews.eu` | — | — | — | active |
 | `ecomverify.com` | [policy](https://ecomverify.com/en/seguridad.php) | recognition | — | retired |
 | `economictimes.com` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
-| `ecosia.org` | [policy](https://support.ecosia.org/article/960-vulnerability-disclosure-policy) | — | yes | active |
+| `ecosia.org` | [policy](https://support.ecosia.org/article/960-vulnerability-disclosure-policy) | — | yes | expired |
 | `ecovacs.com` | [policy](https://security.ecovacs.cn/en/p/rating-standards) | monetary | — | active |
 | `ed.link` | [policy](https://ed.link/docs/legal/bug-bounty-program) | monetary | — | retired |
 | `edas.info` | [policy](https://edas.info/doc/disclosure.html) | recognition | — | active |
@@ -1609,7 +1609,7 @@
 | `jobboard.io` | [policy](https://www.ziprecruiter.global/en/security) | — | — | active |
 | `join.com` | [policy](https://join.com/vulnerability-disclosure) | — | yes | active |
 | `jointcorners.com` | [policy](https://www.jointcorners.com/terms/privacy-policy) | recognition | — | active |
-| `joomla.org` | [policy](https://developer.joomla.org/security.html) | — | — | active |
+| `joomla.org` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
 | `jospt.org` | — | — | — | active |
 | `jotform.com` | [policy](https://www.jotform.com/vulnerability-disclosure-program/#program-rules) | monetary | — | active |
 | `jotformeu.com` | [policy](https://www.jotform.com/vulnerability-disclosure-program/#program-rules) | monetary | — | active |
@@ -2165,6 +2165,7 @@
 | `ohiosos.gov` | [policy](https://www.ohiosos.gov/vulnerability-disclosure-policy/) | — | — | active |
 | `oikocredit.org` | — | — | — | active |
 | `oklahoman.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
+| `olacabs.com` | [policy](https://whitehat.olacabs.com) | monetary | — | active |
 | `olivemagazine.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
 | `ollygarden.com` | [policy](https://ollygarden.com/security#vulnerability-disclosure) | recognition | — | active |
 | `olydi.com` | [policy](https://olydi.com/security/vulnerability-disclosure) | monetary | yes | active |
@@ -2417,7 +2418,7 @@
 | `porkbun.com` | [policy](https://porkbun.com/products/bug_bounty) | monetary | — | active |
 | `porsche.com` | [policy](https://www.porsche.com/international/information-security/) | — | — | active |
 | `portableapps.com` | — | — | — | retired |
-| `portofamsterdam.com` | — | — | — | expired |
+| `portofamsterdam.com` | — | — | — | retired |
 | `portofrotterdam.com` | — | — | — | active |
 | `positivessl.com` | [policy](https://www.positivessl.com/security-policy) | recognition | — | active |
 | `postcrescent.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -2434,7 +2435,7 @@
 | `premai.io` | [policy](https://trust.prem.io/resources?s=2zwuwfh6h7lpg8blrbbi4&name=vulnerability-disclosure-policy) | — | — | active |
 | `prepareforchange.net` | — | — | — | active |
 | `preply.com` | — | monetary | — | active |
-| `prerender.io` | [policy](https://prerender.io/privacy-and-terms/) | monetary | — | active |
+| `prerender.io` | [policy](https://prerender.io/privacy-and-terms/) | monetary | — | retired |
 | `press-citizen.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `pressconnects.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `pretix.eu` | [policy](https://docs.pretix.eu/trust/security/disclosure/) | — | — | active |
@@ -2524,7 +2525,7 @@
 | `radiotimes.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
 | `rado.com` | — | — | — | active |
 | `raidboxes.io` | — | recognition | — | active |
-| `raider.io` | [policy](https://raider.io/security) | monetary | yes | active |
+| `raider.io` | [policy](https://raiderio.com/security) | monetary | yes | active |
 | `rain.xyz` | [policy](https://www.rain.xyz/security) | monetary | — | retired |
 | `rainfocus.com` | — | — | — | active |
 | `rajce.net` | — | — | — | active |
@@ -2543,6 +2544,7 @@
 | `ravelin.com` | — | — | — | active |
 | `ravical.com` | [policy](https://ravical.com/nl/responsible-disclosure-beleid) | — | yes | retired |
 | `raycast.com` | — | — | — | active |
+| `raymarine.com` | — | recognition | — | active |
 | `rayspec.dev` | [policy](https://rayspec.dev/docs/security-policy) | — | — | active |
 | `razorpay.com` | [policy](https://razorpay.com/responsible-disclosure/) | monetary | — | expired |
 | `rcpath.org` | [policy](https://pixl8.com/en/vulnerability-disclosure-policy.html) | — | — | active |
@@ -3063,7 +3065,7 @@
 | `thewalters.org` | — | — | — | active |
 | `thewirecutter.com` | — | — | — | retired |
 | `thewitcher.com` | — | — | — | active |
-| `thexyz.com` | [policy](https://www.thexyz.com/about/security-policy) | recognition | yes | active |
+| `thexyz.com` | [policy](https://www.thexyz.com/about/security-policy) | recognition | yes | retired |
 | `thg.com` | — | — | — | active |
 | `thinkmcs.com` | — | — | — | active |
 | `thinkqualia.com` | [policy](https://thinkqualia.com/security) | — | — | active |
@@ -3202,7 +3204,7 @@
 | `uit.stanford.edu` | [policy](https://uit.stanford.edu/security/report-incident) | monetary | — | retired |
 | `ukcop26.org` | [policy](https://vulnerability-reporting.service.security.gov.uk) | recognition | — | active |
 | `ultimatemember.com` | [policy](https://ultimatemember.com/vulnerability-reward-program/) | monetary | — | retired |
-| `ultrahuman.com` | [policy](https://www.ultrahuman.com/security/vulnerability-disclosure-policy/) | monetary | yes | active |
+| `ultrahuman.com` | [policy](https://www.ultrahuman.com/security/vulnerability-disclosure-policy/) | recognition | yes | active |
 | `ultrakust.com` | [policy](https://www.ultrakust.com/security-policy.html) | — | — | active |
 | `umantis.com` | — | — | — | active |
 | `umbraco.com` | [policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/) | — | — | active |
@@ -3421,7 +3423,7 @@
 | `woah.org` | — | — | — | active |
 | `wonderhowto.com` | — | — | — | active |
 | `woning-unie.eu` | [policy](https://www.woning-unie.eu/security-policy) | monetary | — | active |
-| `wooclap.com` | [policy](https://www.wooclap.com/en/trust-center/) | — | — | active |
+| `wooclap.com` | [policy](https://www.wooclap.com/en/trust-center/) | monetary | — | active |
 | `woopra.com` | [policy](https://www.appier.com/hubfs/Other%20information/Appier%20Vulnerability%20Disclosure%20Policy.pdf) | monetary | — | active |
 | `wooting.io` | [policy](https://www.wooting.io/policies/legal-notice) | monetary | — | active |
 | `wordfence.com` | [policy](https://www.wordfence.com/security/) | monetary | — | active |
@@ -3509,6 +3511,7 @@
 | `zone.eu` | — | — | — | retired |
 | `zoo.dev` | [policy](https://github.com/KittyCAD/.github/blob/main/SECURITY.md) | monetary | yes | active |
 | `zoom.com` | [policy](https://www.zoom.com/en/trust/reporting-vulnerability/) | monetary | yes | active |
+| `zoox.com` | [policy](https://zoox.com/privacy) | — | — | active |
 | `zope.dev` | [policy](https://github.com/dataflake/.github/blob/master/SECURITY.md) | monetary | — | active |
 | `zope.org` | [policy](https://github.com/dataflake/.github/blob/master/SECURITY.md) | monetary | — | active |
 | `zoundio.com` | [policy](https://www.zoundio.com/security-policy) | — | yes | active |

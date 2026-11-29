@@ -15,7 +15,7 @@
 | `akademiska.se` | — | — | — | active |
 | `aktuellhallbarhet.se` | — | — | — | active |
 | `albanova.se` | — | — | — | active |
-| `alde.se` | [policy](https://www.truma.com/responsible-disclosure-policy/) | — | — | active |
+| `alde.se` | [policy](https://www.truma.com/responsible-disclosure-policy/) | monetary | — | active |
 | `ale.se` | — | — | — | active |
 | `alingsas.se` | — | — | — | expired |
 | `allehanda.se` | — | — | — | active |
@@ -56,7 +56,7 @@
 | `billerud.se` | — | — | — | active |
 | `bilprovningen.se` | — | — | — | active |
 | `bio-link.se` | [policy](https://bio-link.se/page/security) | recognition | — | expired |
-| `bjurfors.se` | — | — | — | active |
+| `bjurfors.se` | — | — | — | expired |
 | `bjuv.se` | — | — | — | active |
 | `blocket.se` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | active |
 | `blt.se` | — | — | — | active |

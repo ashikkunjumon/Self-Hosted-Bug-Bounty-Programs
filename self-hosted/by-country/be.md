@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-311 programs.
+312 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@
 | `gettyimages.be` | — | — | — | retired |
 | `gezinsbond.be` | — | — | — | active |
 | `glassdoor.be` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
-| `goed.be` | [policy](https://www.goed.be/nl/algemene-voorwaarden/security) | swag | yes | active |
+| `goed.be` | [policy](https://www.goed.be/nl/algemene-voorwaarden/security) | — | yes | active |
 | `gratoramacasino.be` | — | — | — | active |
 | `grez-doiceau.be` | — | — | — | active |
 | `grimbergen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -230,6 +230,7 @@
 | `roularta.be` | — | — | — | expired |
 | `rtbf.be` | [policy](https://security.rtbf.be/cvdp.txt) | — | — | active |
 | `rumst.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
+| `sambreville.be` | — | — | — | active |
 | `samsonite.be` | — | — | — | active |
 | `secudoc.be` | [policy](https://www.secudoc.nl/security-policy-for-secudoc) | recognition | — | active |
 | `sidem.be` | — | — | — | expired |

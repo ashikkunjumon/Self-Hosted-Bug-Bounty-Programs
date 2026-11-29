@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-504 programs.
+510 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | `beeldengeluid.nl` | — | — | — | active |
 | `belastingdienst.nl` | [policy](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) | recognition | — | active |
 | `belsimpel.nl` | [policy](https://www.belsimpel.nl/klantenservice/overbelsimpel/veiligheidenprivacy) | monetary | — | active |
+| `berenschot.nl` | [policy](https://www.berenschot.nl/contact/cvd-melding) | — | yes | expired |
 | `bertstevensorthesebouw.nl` | [policy](https://kerstenhulpmiddelen.nl/coordinated-vulnerability-disclosure/) | — | — | active |
 | `betaalvereniging.nl` | [policy](https://level-level.com/responsible-disclosure/) | monetary | yes | active |
 | `bevolkingsonderzoeknederland.nl` | [policy](https://www.bevolkingsonderzoeknederland.nl/responsible-disclosure/) | — | yes | retired |
@@ -122,6 +123,7 @@
 | `digid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `digitaleoverheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `digitaltrustcenter.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
+| `digitoegankelijk.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `dirk.nl` | [policy](https://dirk.nl/algemene-informatie) | monetary | — | active |
 | `dji.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `dnb.nl` | [policy](https://www.dnb.nl/privacy-en-beveiliging/kwetsbaarheid-melden/) | — | yes | active |
@@ -148,6 +150,7 @@
 | `essent.nl` | [policy](https://www.essent.nl/digitale-veiligheid) | — | — | active |
 | `eur.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | active |
 | `europarcs.nl` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | active |
+| `evenementenhal.nl` | — | — | — | active |
 | `eventim.nl` | — | — | — | active |
 | `expedia.nl` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `fbto.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
@@ -158,6 +161,7 @@
 | `filmkrant.nl` | — | — | — | active |
 | `fletcher.nl` | — | — | — | active |
 | `flevoland.nl` | [policy](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) | monetary | yes | active |
+| `fme.nl` | — | — | — | active |
 | `fmo.nl` | — | — | — | active |
 | `fok.nl` | — | — | — | active |
 | `fontys.nl` | [policy](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) | monetary | yes | retired |
@@ -212,6 +216,7 @@
 | `infomil.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `informatiebeveiliging.nl` | — | — | — | active |
 | `inholland.nl` | [policy](https://www.inholland.nl/inhollandcom/responsible-disclosure) | recognition | — | active |
+| `inl.nl` | — | — | — | active |
 | `inschrijven.nl` | — | — | — | active |
 | `internet.nl` | [policy](https://internet.nl/disclosure/) | swag | — | active |
 | `internetconsultatie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -369,6 +374,7 @@
 | `prorail.nl` | [policy](https://www.prorail.nl/responsible-disclosure) | — | yes | active |
 | `provincie-utrecht.nl` | — | — | — | active |
 | `psv.nl` | — | — | — | active |
+| `pwn.nl` | — | — | — | active |
 | `qalmsecurity.nl` | — | — | — | active |
 | `raadvanstate.nl` | [policy](https://www.ncsc.nl/contact/kwetsbaarheid-melden) | monetary | — | active |
 | `rabobank.nl` | [policy](https://www.rabobank.com/responsible-disclosure) | — | — | active |

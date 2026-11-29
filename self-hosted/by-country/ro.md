@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-68 programs.
+69 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@
 | `certsign.ro` | — | — | — | expired |
 | `citatepedia.ro` | — | recognition | — | active |
 | `clausweb.ro` | — | — | — | active |
+| `cnas.ro` | — | — | — | active |
 | `cnpp.ro` | — | — | — | active |
 | `comunadezna.ro` | — | — | — | active |
 | `comunadumesti.ro` | — | — | — | active |
