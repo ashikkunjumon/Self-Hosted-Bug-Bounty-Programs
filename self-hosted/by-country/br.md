@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-116 programs.
+117 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@
 | `dermaclub.com.br` | — | recognition | — | active |
 | `digitalatibaia.com.br` | [policy](https://digitalatibaia.com.br/) | — | — | active |
 | `doctoralia.com.br` | — | — | — | active |
+| `douradosnews.com.br` | — | — | — | active |
 | `eventim.com.br` | — | — | — | active |
 | `expedia.com.br` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `fabricadeaplicativos.com.br` | — | — | — | active |
@@ -42,7 +43,7 @@
 | `flashscore.com.br` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `fnpeti.org.br` | — | — | — | active |
 | `forumseguranca.org.br` | [policy](https://icc.gg/polvuln) | monetary | yes | active |
-| `freefiremania.com.br` | [policy](https://www.freefiremania.com.br/politica-de-privacidade.html) | monetary | — | active |
+| `freefiremania.com.br` | [policy](https://www.freefiremania.com.br/politica-de-privacidade.html) | monetary | — | retired |
 | `fundacaodorina.org.br` | — | — | — | active |
 | `geekhunter.com.br` | — | recognition | — | active |
 | `gettyimages.com.br` | — | — | — | retired |

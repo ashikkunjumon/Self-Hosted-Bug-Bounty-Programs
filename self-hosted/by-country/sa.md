@@ -4,4 +4,4 @@
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
-| `five.sa` | [policy](https://five.sa/bug-bounty) | monetary | yes | retired |
+| `five.sa` | [policy](https://five.sa/bug-bounty) | monetary | yes | active |

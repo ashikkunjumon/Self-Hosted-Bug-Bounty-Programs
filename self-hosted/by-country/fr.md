@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-181 programs.
+182 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@
 | `aja.fr` | — | — | — | active |
 | `albi.fr` | — | recognition | — | active |
 | `aliceadsl.fr` | — | — | — | active |
-| `alternativesante.fr` | — | — | — | retired |
+| `alternativesante.fr` | — | — | — | active |
 | `ancestry.fr` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
 | `annuaire-mairie.fr` | — | — | — | active |
 | `anpe.fr` | — | recognition | — | active |
@@ -58,6 +58,7 @@
 | `ekwateur.fr` | — | recognition | — | active |
 | `emse.fr` | — | — | — | active |
 | `ensicaen.fr` | — | — | — | active |
+| `entrevue.fr` | — | — | — | active |
 | `equans.fr` | — | recognition | — | active |
 | `euromaster.fr` | — | recognition | — | active |
 | `evaneos.fr` | [policy](https://vdp.evaneos.com/) | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-140 programs.
+141 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@
 | `coronaria.fi` | — | — | — | active |
 | `csc.fi` | [policy](https://csc.fi/en/security-privacy-data-policy-and-open-source-policy/) | — | — | active |
 | `curve.fi` | — | — | — | active |
-| `dna.fi` | — | — | — | active |
+| `dna.fi` | — | — | — | retired |
 | `dustin.fi` | — | — | — | active |
 | `ebookers.fi` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `elenia.fi` | — | — | — | expired |
@@ -109,6 +109,7 @@
 | `sanoma.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | expired |
 | `satakunnankansa.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `seravo.fi` | — | — | — | active |
+| `ski.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
 | `solita.fi` | [policy](https://www.solita.fi/security-policy.txt) | monetary | — | active |
 | `speedzone.fi` | — | — | — | retired |
 | `spreadshirt.fi` | — | — | — | retired |

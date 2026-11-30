@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-170 programs.
+171 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | `boligsiden.dk` | — | — | — | retired |
 | `bring.dk` | — | — | — | retired |
 | `brk.dk` | — | — | — | expired |
+| `byhistorie.dk` | — | — | — | active |
 | `cochrane.dk` | — | — | — | active |
 | `conferencemanager.dk` | — | — | — | active |
 | `coolstuff.dk` | — | — | — | expired |

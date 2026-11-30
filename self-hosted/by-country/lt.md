@@ -1,12 +1,13 @@
 # Self-hosted programs — LT
 
-19 programs.
+20 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `autoaibe.lt` | — | — | — | active |
 | `barbora.lt` | — | — | — | active |
 | `bite.lt` | [policy](https://www.bite.lt/atsakingas-atskleidimas) | monetary | — | active |
+| `delfi.lt` | — | — | — | active |
 | `enefit.lt` | — | — | — | active |
 | `group.lt` | — | — | — | active |
 | `ignitis.lt` | [policy](https://ignitisgrupe.lt/kontaktai) | — | — | active |

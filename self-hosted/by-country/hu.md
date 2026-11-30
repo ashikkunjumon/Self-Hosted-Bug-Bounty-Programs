@@ -42,7 +42,7 @@
 | `mountex.hu` | [policy](https://www.mountex.hu/security-policy) | — | — | active |
 | `mozibp.hu` | — | — | — | active |
 | `mszp.hu` | — | — | — | active |
-| `muosz.hu` | — | — | — | active |
+| `muosz.hu` | — | — | — | retired |
 | `naih.hu` | — | — | — | active |
 | `notino.hu` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `omv.hu` | — | — | — | active |

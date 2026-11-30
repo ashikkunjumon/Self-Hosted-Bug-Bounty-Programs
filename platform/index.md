@@ -1,6 +1,6 @@
 # Platform-hosted programs
 
-1,142 programs across 37 countries.
+1,143 programs across 37 countries.
 
 | Country | Programs |
 |---|---|
@@ -19,10 +19,10 @@
 | [AT](by-country/at.md) | 13 |
 | [PT](by-country/pt.md) | 13 |
 | [FI](by-country/fi.md) | 11 |
+| [IN](by-country/in.md) | 11 |
 | [IO](by-country/io.md) | 11 |
 | [NO](by-country/no.md) | 11 |
 | [DK](by-country/dk.md) | 10 |
-| [IN](by-country/in.md) | 10 |
 | [JP](by-country/jp.md) | 10 |
 | [TR](by-country/tr.md) | 8 |
 | [CZ](by-country/cz.md) | 7 |

@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-443 programs.
+445 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@
 | `bremgarten.ch` | — | — | — | active |
 | `bs.ch` | — | — | — | expired |
 | `buelach.ch` | — | — | — | active |
-| `burgdorf.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | monetary | — | expired |
+| `burgdorf.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | expired |
 | `bvger.ch` | — | — | — | active |
 | `caravan24.ch` | — | — | — | active |
 | `caritas-regio.ch` | [policy](https://caritas-regio.ch/security-policy) | recognition | — | active |
@@ -90,6 +90,7 @@
 | `ebl.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/ebl-bug-bounty) | monetary | — | active |
 | `ebookers.ch` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `ecole-club.ch` | — | — | — | active |
+| `educa.ch` | — | — | — | active |
 | `educeth.ch` | [policy](https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) | monetary | — | active |
 | `egk.ch` | — | — | — | active |
 | `ekz.ch` | — | — | — | active |
@@ -347,6 +348,7 @@
 | `sps.ch` | — | — | — | active |
 | `srf.ch` | — | — | — | active |
 | `stadt-schaffhausen.ch` | — | — | — | active |
+| `stadt-solothurn.ch` | — | — | — | active |
 | `stadt-zuerich.ch` | — | — | — | active |
 | `stadtaffoltern.ch` | — | — | — | active |
 | `stadtcasinobaden.ch` | — | — | — | active |
@@ -382,7 +384,7 @@
 | `tchibo.ch` | — | — | — | active |
 | `tcs.ch` | — | — | — | active |
 | `tele1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
-| `teleboy.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/teleboy-bug-bounty) | monetary | — | active |
+| `teleboy.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/teleboy-bug-bounty) | monetary | — | retired |
 | `telem1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `telezueri.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `theaterspektakel.ch` | — | — | — | active |
@@ -403,7 +405,7 @@
 | `umb.ch` | — | — | — | active |
 | `uncoded.ch` | — | — | — | active |
 | `unibe.ch` | — | — | — | expired |
-| `unicef.ch` | — | — | — | active |
+| `unicef.ch` | — | — | — | retired |
 | `unil.ch` | — | — | — | active |
 | `unisante.ch` | — | — | — | active |
 | `unisg.ch` | — | — | — | active |

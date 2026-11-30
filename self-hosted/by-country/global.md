@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,514 programs.
+3,523 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -503,6 +503,7 @@
 | `civitai.com` | [policy](https://github.com/civitai/civitai/blob/main/SECURITY.md) | recognition | yes | active |
 | `cjonline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `ckeditor.com` | — | — | — | active |
+| `cla-assistant.io` | — | — | — | active |
 | `claas.com` | — | — | — | retired |
 | `clamxav.com` | [policy](https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt) | — | — | active |
 | `claranet.com` | — | — | — | active |
@@ -525,7 +526,7 @@
 | `clickmeeting.com` | — | — | — | active |
 | `clicktime.com` | [policy](https://www.clicktime.com/policy/security-reward-program) | monetary | — | retired |
 | `clinicalnutritionjournal.com` | — | — | — | active |
-| `clio.com` | — | — | — | active |
+| `clio.com` | — | — | — | retired |
 | `cloro.dev` | — | — | — | active |
 | `cloud.com` | — | — | — | active |
 | `cloudbees.com` | [policy](https://www.cloudbees.com/security-policy) | monetary | — | retired |
@@ -600,7 +601,7 @@
 | `concur.com` | — | — | — | expired |
 | `conductstudio.com` | [policy](https://conductstudio.com/legal/security) | — | yes | active |
 | `conduktor.io` | — | — | — | active |
-| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | — | — | active |
+| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | monetary | — | active |
 | `conferences.center` | [policy](https://www.conferences.center/.well-known/security.txt) | — | yes | active |
 | `confluent.io` | [policy](https://www.confluent.io/trust-and-security/) | monetary | — | active |
 | `confused.com` | [policy](https://www.confused.com/privacy-and-security/security/security-disclosure-policy) | swag | — | active |
@@ -631,6 +632,7 @@
 | `courier-journal.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `courierpostonline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `courierpress.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
+| `courtyard.io` | — | — | — | active |
 | `covestro.com` | [policy](https://www.covestro.com/vulnerability-disclosure) | — | — | retired |
 | `coviqo.com` | [policy](https://coviqo.com/security) | swag | yes | active |
 | `covivio.eu` | — | — | — | active |
@@ -660,7 +662,7 @@
 | `crunchbase.com` | [policy](https://www.crunchbase.com/.well-known/security-policy.html) | — | — | active |
 | `crynetixnova.com` | [policy](https://crynetixnova.com/legal/security) | — | — | retired |
 | `cryptograb.io` | [policy](https://read.cryptograb.wiki/cryptograb-affiliate/legal-info/legal-terms-privacy) | monetary | — | active |
-| `cryptonewsz.com` | [policy](https://www.cryptonewsz.com/privacy-policy/) | — | — | expired |
+| `cryptonewsz.com` | [policy](https://www.cryptonewsz.com/privacy-policy/) | monetary | — | expired |
 | `cside.com` | [policy](https://cside.com/security) | swag | — | active |
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
 | `ctftime.org` | — | — | — | active |
@@ -726,6 +728,7 @@
 | `decos.com` | [policy](https://info.decos.com/en/security) | monetary | — | active |
 | `dedyn.io` | — | — | — | active |
 | `deel.com` | [policy](https://www.deel.com/security) | — | — | active |
+| `deepgram.com` | — | — | — | active |
 | `deepl.com` | [policy](https://dee.pl/vuln-policy) | — | — | active |
 | `defcon.org` | [policy](https://defcon.org/html/links/disclosure-policy.html) | swag | — | expired |
 | `defence-blog.com` | — | — | — | active |
@@ -748,6 +751,7 @@
 | `deployhq.com` | [policy](https://www.deployhq.com/security) | recognition | — | active |
 | `depot.dev` | — | — | — | active |
 | `deputy.com` | [policy](https://www.deputy.com/terms/responsible-disclosure-safe-harbor-policy) | monetary | yes | active |
+| `descript.com` | — | — | — | active |
 | `desec.io` | — | — | — | active |
 | `desertsun.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `designcrowd.com` | — | — | — | active |
@@ -873,10 +877,10 @@
 | `ecommercenews.eu` | — | — | — | active |
 | `ecomverify.com` | [policy](https://ecomverify.com/en/seguridad.php) | recognition | — | retired |
 | `economictimes.com` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
-| `ecosia.org` | [policy](https://support.ecosia.org/article/960-vulnerability-disclosure-policy) | — | yes | expired |
+| `ecosia.org` | [policy](https://support.ecosia.org/article/960-vulnerability-disclosure-policy) | — | yes | active |
 | `ecovacs.com` | [policy](https://security.ecovacs.cn/en/p/rating-standards) | monetary | — | active |
 | `ed.link` | [policy](https://ed.link/docs/legal/bug-bounty-program) | monetary | — | retired |
-| `edas.info` | [policy](https://edas.info/doc/disclosure.html) | recognition | — | active |
+| `edas.info` | [policy](https://edas.info/doc/disclosure.html) | recognition | — | retired |
 | `edublogs.org` | [policy](https://incsub.com/vulnerability-disclosure-policy/) | monetary | — | active |
 | `educaplay.com` | — | — | — | retired |
 | `education.com` | — | — | — | active |
@@ -939,7 +943,7 @@
 | `envato.com` | [policy](https://www.envato.com/lp/vulnerability-disclosure/) | — | — | active |
 | `eon.com` | — | — | — | active |
 | `eos.info` | — | — | — | expired |
-| `ephotozine.com` | — | — | — | active |
+| `ephotozine.com` | — | — | — | retired |
 | `epic.com` | [policy](https://www.epic.com/epic/page/reporting-potential-security-vulnerability/) | — | — | active |
 | `eqs.com` | [policy](https://www.eqs.com/security/public-vulnerability-disclosure-policy/) | — | — | expired |
 | `equinor.com` | — | — | — | active |
@@ -1049,6 +1053,7 @@
 | `filestage.io` | — | — | — | active |
 | `filext.com` | [policy](https://filext.com/terms.html) | monetary | — | active |
 | `filmfreeway.com` | — | — | — | expired |
+| `filmmakers.eu` | [policy](https://www.filmmakers.eu/security-policy) | — | yes | active |
 | `filtron.eu` | — | — | — | active |
 | `financestrategists.com` | — | — | — | expired |
 | `finder.com` | [policy](https://www.finder.com.au/vulnerability-disclosure-policy) | — | — | active |
@@ -1203,7 +1208,7 @@
 | `getaround.com` | — | — | — | active |
 | `getastra.com` | — | — | — | expired |
 | `getblock.io` | — | — | — | active |
-| `getdpd.com` | [policy](https://getdpd.com/legal/security) | recognition | yes | active |
+| `getdpd.com` | [policy](https://getdpd.com/legal/security) | recognition | yes | retired |
 | `getholimo.com` | [policy](https://getholimo.com/security/) | monetary | yes | active |
 | `gethuman.com` | — | — | — | active |
 | `geti2p.net` | [policy](https://i2p.net/en/security-response/) | monetary | — | active |
@@ -1317,8 +1322,9 @@
 | `grsecurity.net` | — | — | — | active |
 | `grvt.io` | [policy](https://help.grvt.io/en/articles/12310634-grvt-bug-bounty-program) | monetary | yes | active |
 | `gsk.com` | — | — | — | active |
-| `gsma.com` | [policy](https://www.gsma.com/aboutus/legal/privacy) | recognition | — | active |
+| `gsma.com` | [policy](https://www.gsma.com/aboutus/legal/privacy) | recognition | — | retired |
 | `gtmetrix.com` | — | — | — | active |
+| `gty.org` | — | — | — | active |
 | `guardian360.net` | [policy](https://guardian360.net/coordinated-vulnerability-disclosure) | swag | — | active |
 | `guardianlife.com` | — | — | — | active |
 | `gucci.com` | [policy](https://vdp.gucci.com) | — | — | active |
@@ -1326,12 +1332,13 @@
 | `guildwars.com` | — | — | — | active |
 | `guildwars2.com` | — | — | — | active |
 | `guilfordjournals.com` | — | — | — | active |
+| `gupy.io` | — | — | — | active |
 | `gymmaster.com` | [policy](https://www.gymmaster.com/vulnerability-disclosure/) | monetary | yes | retired |
 | `hackaday.io` | — | — | — | active |
 | `hadrian.io` | [policy](https://hadrian.io/vulnerability-disclosure-policy) | monetary | — | active |
 | `halaltrip.com` | — | — | — | active |
 | `hallo.eu` | [policy](https://hallo.eu/privacy-policy/) | — | — | active |
-| `halodoc.com` | [policy](https://halodoc.com/security) | monetary | — | active |
+| `halodoc.com` | [policy](https://halodoc.com/security) | monetary | — | retired |
 | `hamiltonwatch.com` | — | — | — | active |
 | `handelsblatt.com` | — | — | — | active |
 | `harman.com` | — | recognition | — | active |
@@ -1707,7 +1714,7 @@
 | `ksl.com` | — | — | — | expired |
 | `kubernetes.io` | [policy](https://github.com/kubernetes/website/blob/main/SECURITY.md) | — | — | active |
 | `kubota.com` | — | — | — | active |
-| `kununu.com` | [policy](https://www.kununu.com/.well-known/rfc-2350.txt) | — | — | active |
+| `kununu.com` | [policy](https://www.kununu.com/.well-known/rfc-2350.txt) | — | — | retired |
 | `kytta.dev` | — | — | — | retired |
 | `labathena.com` | [policy](https://labathena.com/security-center) | — | — | retired |
 | `lafrenchtech.com` | — | — | — | active |
@@ -2196,6 +2203,7 @@
 | `opcfoundation.org` | — | — | — | active |
 | `opednews.com` | — | — | — | active |
 | `open-vsx.org` | [policy](https://open-vsx.org/security) | recognition | — | active |
+| `openalex.org` | [policy](https://help.openalex.org/security/) | recognition | — | active |
 | `openathens.net` | — | — | — | active |
 | `openbookpublishers.com` | — | — | — | retired |
 | `openchamber.dev` | — | — | — | active |
@@ -2213,6 +2221,7 @@
 | `openpolicyagent.org` | [policy](https://www.openpolicyagent.org/security) | — | — | active |
 | `openproject.org` | [policy](https://www.openproject.org/docs/security-and-privacy/statement-on-security/) | monetary | — | active |
 | `openresty.org` | [policy](https://openresty.org/.well-known/security-policy.txt) | monetary | — | active |
+| `openscad.org` | [policy](https://github.com/openscad/openscad/blob/master/SECURITY.md) | — | — | active |
 | `opensourcematters.org` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
 | `openssl.org` | [policy](https://openssl-library.org/policies/general/security-policy/) | — | — | active |
 | `openstate.eu` | [policy](https://openstate.eu/responsible-disclosure/) | recognition | yes | active |
@@ -3117,7 +3126,7 @@
 | `toolglade.com` | [policy](https://toolglade.com/security-policy) | monetary | yes | retired |
 | `toolslib.net` | — | recognition | — | active |
 | `top10vpn.com` | — | recognition | — | active |
-| `topcashback.com` | [policy](https://topcashback.com/vulnerability-disclosure-policy/) | — | — | expired |
+| `topcashback.com` | [policy](https://topcashback.com/vulnerability-disclosure-policy/) | — | — | retired |
 | `topdesk.com` | [policy](https://www.topdesk.com/en/coordinated-vulnerability-disclosure/) | — | — | active |
 | `topdesk.net` | [policy](https://www.topdesk.com/en/coordinated-vulnerability-disclosure/) | — | — | active |
 | `topicus.com` | [policy](https://topicus.nl/disclosure) | — | yes | expired |
@@ -3423,7 +3432,7 @@
 | `woah.org` | — | — | — | active |
 | `wonderhowto.com` | — | — | — | active |
 | `woning-unie.eu` | [policy](https://www.woning-unie.eu/security-policy) | monetary | — | active |
-| `wooclap.com` | [policy](https://www.wooclap.com/en/trust-center/) | monetary | — | active |
+| `wooclap.com` | [policy](https://www.wooclap.com/en/trust-center/) | — | — | active |
 | `woopra.com` | [policy](https://www.appier.com/hubfs/Other%20information/Appier%20Vulnerability%20Disclosure%20Policy.pdf) | monetary | — | active |
 | `wooting.io` | [policy](https://www.wooting.io/policies/legal-notice) | monetary | — | active |
 | `wordfence.com` | [policy](https://www.wordfence.com/security/) | monetary | — | active |

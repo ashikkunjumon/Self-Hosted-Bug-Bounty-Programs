@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-312 programs.
+316 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `aboutyou.be` | — | monetary | — | active |
 | `advocaat-zedenfeiten.be` | — | — | — | active |
 | `alken.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
+| `allianz.be` | — | — | — | active |
 | `altaplana.be` | — | — | — | active |
 | `amacademy.be` | — | — | — | active |
 | `amay.be` | — | — | — | active |
@@ -98,7 +99,7 @@
 | `flandersexpo.be` | — | — | — | active |
 | `flemalle.be` | — | — | — | active |
 | `flixbus.be` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
-| `florealgroup.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | active |
+| `florealgroup.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `fluvius.be` | [policy](https://www.fluvius.be/nl/privacybeleid) | monetary | — | active |
 | `fnac.be` | — | — | — | active |
 | `folderbode.be` | — | — | — | active |
@@ -126,7 +127,7 @@
 | `herstal.be` | — | — | — | active |
 | `heusden-zolder.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `hgr-css.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `holidaysuites.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | active |
+| `holidaysuites.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `hollandandbarrett.be` | [policy](https://vdp.hollandandbarrett.com/) | — | — | active |
 | `hoogewijs.be` | [policy](https://www.hoogewijs.be/en/responsibledisclosure/) | — | — | retired |
 | `hoogstraten.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -147,7 +148,7 @@
 | `kaartje2go.be` | [policy](https://www.kaartje2go.be/responsible-disclosure) | monetary | yes | active |
 | `kaiserkraft.be` | — | — | — | active |
 | `kasterlee.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `kompascamping.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | active |
+| `kompascamping.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `kortenberg.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `kringwinkel.be` | — | — | — | expired |
 | `lahulpe.be` | — | — | — | active |
@@ -163,7 +164,7 @@
 | `lidl.be` | — | — | — | active |
 | `liege.be` | — | — | — | active |
 | `lifewatch.be` | — | — | — | active |
-| `lokeren.be` | [policy](https://lokeren.be/altijdincontact/kwetsbaarheden-melden) | recognition | yes | expired |
+| `lokeren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `lommel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `luminex.be` | — | — | — | active |
 | `madeinasia.be` | — | — | — | active |
@@ -208,7 +209,7 @@
 | `pearle.be` | [policy](https://essilorluxottica.vulnerability-disclosure.com/) | — | — | active |
 | `peer.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `peruwelz.be` | — | — | — | active |
-| `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | active |
+| `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `plantentuinmeise.be` | — | — | — | active |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
@@ -232,7 +233,9 @@
 | `rumst.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `sambreville.be` | — | — | — | active |
 | `samsonite.be` | — | — | — | active |
+| `schouwburgkortrijk.be` | — | — | — | active |
 | `secudoc.be` | [policy](https://www.secudoc.nl/security-policy-for-secudoc) | recognition | — | active |
+| `sentra.be` | — | — | — | active |
 | `sidem.be` | — | — | — | expired |
 | `sint-laureins.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `sint-lievens-houtem.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -255,6 +258,7 @@
 | `steunactie.be` | — | — | — | expired |
 | `stripinfo.be` | — | — | — | active |
 | `studentjob.be` | [policy](https://www.youngcapital.nl/security) | monetary | yes | expired |
+| `sunweb.be` | — | — | — | active |
 | `synaro.be` | — | — | — | active |
 | `taaltelefoon.be` | — | — | — | active |
 | `temse.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |

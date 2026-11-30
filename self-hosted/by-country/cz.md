@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | `1001hry.cz` | — | — | — | active |
 | `100mega.cz` | — | — | — | active |
-| `1url.cz` | — | — | — | active |
+| `1url.cz` | [policy](https://1url.cz/.well-known/policy.txt) | — | — | active |
 | `aboutyou.cz` | — | monetary | — | active |
 | `active24.cz` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | active |
 | `adiktologie.cz` | [policy](https://csirt.cuni.cz/en/incident_reporting) | recognition | — | active |
@@ -14,7 +14,7 @@
 | `agel.cz` | — | — | — | expired |
 | `aiken.cz` | — | — | — | active |
 | `airbank.cz` | — | — | — | active |
-| `aktin.cz` | — | — | — | active |
+| `aktin.cz` | — | — | — | retired |
 | `allwyn.cz` | [policy](https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf) | monetary | — | active |
 | `ambis.cz` | — | — | — | active |
 | `amo.cz` | — | — | — | active |
@@ -148,7 +148,7 @@
 | `holocaust.cz` | — | — | — | active |
 | `homecredit.cz` | — | — | — | active |
 | `hornbach.cz` | — | — | — | active |
-| `hotel.cz` | — | — | — | active |
+| `hotel.cz` | — | — | — | retired |
 | `hotely.cz` | — | — | — | active |
 | `hrad.cz` | — | — | — | active |
 | `hras.cz` | — | — | — | active |
@@ -372,7 +372,7 @@
 | `ujv.cz` | — | — | — | active |
 | `ulekare.cz` | — | — | — | active |
 | `umprum.cz` | — | — | — | active |
-| `usetreno.cz` | — | — | — | active |
+| `usetreno.cz` | — | — | — | retired |
 | `varnsdorf.cz` | — | — | — | active |
 | `vas-hosting.cz` | — | — | — | active |
 | `vedos.cz` | [policy](https://vedos.cz/security-policy) | — | — | active |

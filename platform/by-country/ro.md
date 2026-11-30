@@ -9,12 +9,12 @@
 | `autoscout24.ro` | [policy](https://app.intigriti.com/programs/autoscout/autoscout24-vdp/detail) | monetary | — | active |
 | `avantaje.ro` | — | — | — | expired |
 | `bmw.ro` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
-| `elle.ro` | — | — | — | retired |
+| `elle.ro` | — | — | — | expired |
 | `libertatea.ro` | — | — | — | retired |
 | `libertateapentrufemei.ro` | — | — | — | expired |
 | `momondo.ro` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `toyota.ro` | — | monetary | — | expired |
-| `tvmania.ro` | — | — | — | expired |
+| `tvmania.ro` | — | — | — | retired |
 | `unibet.ro` | — | monetary | — | active |
 | `unica.ro` | — | — | — | expired |
 | `viva.ro` | — | — | — | retired |
