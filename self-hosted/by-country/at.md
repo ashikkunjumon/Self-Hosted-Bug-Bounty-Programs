@@ -1,6 +1,6 @@
 # Self-hosted programs — AT
 
-172 programs.
+173 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@
 | `chipkarte.at` | — | — | — | active |
 | `cookidoo.at` | — | — | — | active |
 | `creditreform.at` | — | — | — | active |
+| `decathlon.at` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dm-drogeriemarkt.at` | — | — | — | active |
 | `dm.at` | — | — | — | active |
 | `dmaa.at` | [policy](https://www.dmaa.at/security-policy) | recognition | — | active |

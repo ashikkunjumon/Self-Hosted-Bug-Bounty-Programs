@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-69 programs.
+70 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@
 | `farmaciata.ro` | — | — | — | active |
 | `flashscore.ro` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `flixbus.ro` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
+| `fortuna-casino.ro` | — | — | — | expired |
 | `galantom.ro` | — | — | — | active |
 | `glami.ro` | — | monetary | — | active |
 | `hornbach.ro` | — | — | — | active |

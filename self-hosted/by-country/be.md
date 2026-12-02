@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-316 programs.
+318 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -166,6 +166,7 @@
 | `lifewatch.be` | — | — | — | active |
 | `lokeren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `lommel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
+| `londerzeel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `luminex.be` | — | — | — | active |
 | `madeinasia.be` | — | — | — | active |
 | `madewithlove.be` | [policy](https://madewithlove.com/privacy-policy/) | recognition | yes | active |
@@ -199,6 +200,7 @@
 | `oostende.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `oostkamp.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `oud-turnhout.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
+| `oudenburg.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `oudsbergen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `oupeye.be` | — | — | — | active |
 | `overijse.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-519 programs.
+521 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -96,7 +96,7 @@
 | `creditreform.de` | — | — | — | active |
 | `ct.de` | [policy](https://heise.de/-7513540) | monetary | — | active |
 | `cure53.de` | — | recognition | — | active |
-| `daad.de` | — | — | — | retired |
+| `daad.de` | — | — | — | active |
 | `darmstadt.de` | — | — | — | active |
 | `dasauge.de` | — | — | — | retired |
 | `dasding.de` | — | — | — | active |
@@ -143,7 +143,7 @@
 | `ekomi.de` | — | — | — | active |
 | `elektronikpraxis.de` | — | — | — | expired |
 | `eon.de` | — | — | — | active |
-| `erasmusplus.de` | — | — | — | retired |
+| `erasmusplus.de` | — | — | — | active |
 | `esslingen.de` | — | — | — | active |
 | `eventim-inhouse.de` | — | — | — | active |
 | `eventim.de` | — | — | — | active |
@@ -201,7 +201,7 @@
 | `gothaer.de` | — | — | — | active |
 | `govdata.de` | — | — | — | active |
 | `gruene-bundestag.de` | — | — | — | active |
-| `gsi.de` | — | — | — | active |
+| `gsi.de` | — | — | — | expired |
 | `gwdg.de` | — | — | — | active |
 | `hagebau.de` | — | — | — | active |
 | `hannover-airport.de` | — | — | — | active |
@@ -242,6 +242,7 @@
 | `in-berlin.de` | — | — | — | active |
 | `ingolstadt.de` | [policy](https://www.ingolstadt.de/Schwachstelle-melden) | monetary | yes | active |
 | `ionos.de` | [policy](https://www.ionos.com/it-security) | — | — | expired |
+| `irbnet.de` | — | — | — | active |
 | `iserv.de` | — | — | — | active |
 | `it-business.de` | — | — | — | expired |
 | `it-recht-kanzlei.de` | — | recognition | — | active |
@@ -340,10 +341,11 @@
 | `password-depot.de` | [policy](https://www.password-depot.de/en/resources/trust-center/vulnerability-disclosure-policy.htm) | monetary | yes | active |
 | `penny.de` | — | — | — | active |
 | `personalausweisportal.de` | — | — | — | active |
-| `ph-freiburg.de` | — | — | — | active |
+| `ph-freiburg.de` | — | monetary | — | active |
 | `phoenix.de` | — | — | — | active |
 | `phpmyfaq.de` | [policy](https://github.com/thorsten/phpMyFAQ/blob/main/SECURITY.md) | — | yes | active |
 | `phpunit.de` | [policy](https://github.com/sebastianbergmann/phpunit-website/blob/main/SECURITY.md) | — | — | active |
+| `pincamp.de` | — | — | — | active |
 | `pixum.de` | — | — | — | active |
 | `planet-schule.de` | — | — | — | active |
 | `pnn.de` | — | — | — | active |
@@ -410,7 +412,7 @@
 | `stadtlindau.de` | — | — | — | active |
 | `statistikportal.de` | — | — | — | active |
 | `strato.de` | [policy](https://www.strato.de/it-security) | monetary | — | active |
-| `study-in-germany.de` | — | — | — | retired |
+| `study-in-germany.de` | — | — | — | active |
 | `stuttgart.de` | — | — | — | active |
 | `stylight.de` | — | recognition | — | retired |
 | `suchhelden.de` | — | — | — | active |
@@ -471,7 +473,7 @@
 | `uni-marburg.de` | — | — | — | active |
 | `uni-muenster.de` | [policy](https://www.uni-muenster.de/CERT/en/incidents/) | recognition | — | active |
 | `uni-oldenburg.de` | — | — | — | active |
-| `uni-osnabrueck.de` | — | — | — | active |
+| `uni-osnabrueck.de` | — | — | — | expired |
 | `uni-paderborn.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | active |
 | `uni-stuttgart.de` | — | — | — | active |
 | `uni-ulm.de` | — | — | — | active |
@@ -482,7 +484,7 @@
 | `united-domains.de` | — | — | — | active |
 | `unternehmertum.de` | [policy](https://www.unternehmertum.de/security-policy) | recognition | — | retired |
 | `uol.de` | — | — | — | active |
-| `uos.de` | — | — | — | active |
+| `uos.de` | — | — | — | expired |
 | `upb.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | active |
 | `usd.de` | [policy](https://www.usd.de/meldung-bug-oder-schwachstelle/) | — | — | active |
 | `utb.de` | — | — | — | active |

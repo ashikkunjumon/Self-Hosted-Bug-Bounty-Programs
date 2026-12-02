@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-195 programs.
+196 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | `benchmark.pl` | — | — | — | active |
 | `bezdroza.pl` | — | — | — | active |
 | `biala.pl` | — | — | — | active |
+| `bitcoin.pl` | — | — | — | active |
 | `bookero.pl` | [policy](https://www.bookero.pl/polityka-zglaszania-podatnosci) | — | — | active |
 | `brainly.pl` | [policy](https://brainly.com/responsible-disclosure-program) | — | — | active |
 | `bricoman.pl` | — | — | — | active |
@@ -146,7 +147,7 @@
 | `radioram.pl` | — | — | — | active |
 | `radiowroclaw.pl` | — | — | — | active |
 | `rankomat.pl` | — | — | — | active |
-| `ratujemyzwierzaki.pl` | [policy](https://fundigic.com/#polityka-komunikacji) | — | — | active |
+| `ratujemyzwierzaki.pl` | [policy](https://fundigic.com/#polityka-komunikacji) | — | — | retired |
 | `rebis.com.pl` | — | — | — | active |
 | `regiodom.pl` | — | — | — | expired |
 | `renault.pl` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |

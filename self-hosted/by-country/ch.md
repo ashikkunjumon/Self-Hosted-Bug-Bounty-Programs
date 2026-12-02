@@ -84,7 +84,7 @@
 | `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
 | `doitgarden.ch` | — | — | — | active |
 | `dq-solutions.ch` | — | — | — | active |
-| `drs.ch` | — | — | — | active |
+| `drs.ch` | — | — | — | expired |
 | `duebendorf.ch` | — | — | — | active |
 | `ebas.ch` | — | — | — | active |
 | `ebl.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/ebl-bug-bounty) | monetary | — | active |
@@ -112,7 +112,7 @@
 | `exlibris.ch` | — | — | — | active |
 | `expedia.ch` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `expertsuisse.ch` | — | — | — | active |
-| `ffhs.ch` | — | — | — | active |
+| `ffhs.ch` | [policy](https://www.ffhs.ch/.well-known/vdp.txt) | — | — | active |
 | `financescout24.ch` | — | — | — | active |
 | `finanzen.ch` | [policy](https://www.finanzen.net/.well-known/bugbounty.txt) | monetary | yes | retired |
 | `finma.ch` | — | — | — | active |
@@ -312,7 +312,7 @@
 | `rosengart.ch` | — | recognition | — | active |
 | `roundshot.ch` | — | — | — | active |
 | `rro.ch` | — | — | — | active |
-| `rtr.ch` | — | — | — | active |
+| `rtr.ch` | — | — | — | expired |
 | `rts.ch` | — | — | — | expired |
 | `ruag.ch` | — | — | — | active |
 | `saint-bernard.ch` | — | — | — | active |
@@ -346,7 +346,7 @@
 | `sportintegrity.ch` | — | — | — | active |
 | `spreadshirt.ch` | — | — | — | retired |
 | `sps.ch` | — | — | — | active |
-| `srf.ch` | — | — | — | active |
+| `srf.ch` | — | — | — | expired |
 | `stadt-schaffhausen.ch` | — | — | — | active |
 | `stadt-solothurn.ch` | — | — | — | active |
 | `stadt-zuerich.ch` | — | — | — | active |

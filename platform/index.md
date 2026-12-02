@@ -1,10 +1,10 @@
 # Platform-hosted programs
 
-1,143 programs across 37 countries.
+1,142 programs across 37 countries.
 
 | Country | Programs |
 |---|---|
-| [GLOBAL](by-country/global.md) | 646 |
+| [GLOBAL](by-country/global.md) | 645 |
 | [CH](by-country/ch.md) | 72 |
 | [BE](by-country/be.md) | 48 |
 | [NL](by-country/nl.md) | 40 |

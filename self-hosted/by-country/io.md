@@ -64,7 +64,7 @@
 | `senseon.io` | [policy](https://www.senseon.io/responsible-disclosure-policy) | recognition | yes | active |
 | `siteconnect.io` | [policy](https://siteconnect.io/security-hall-of-fame/) | recognition | — | retired |
 | `smokescreen.io` | [policy](https://www.smokescreen.io/responsible-disclosure-policy/) | monetary | — | retired |
-| `sociality.io` | [policy](https://sociality.io/security) | monetary | yes | retired |
+| `sociality.io` | [policy](https://sociality.io/security) | monetary | — | active |
 | `synthesia.io` | [policy](https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia) | — | — | retired |
 | `takt.io` | [policy](https://www.takt.io/legal/responsible-disclosure-policy) | — | yes | active |
 | `thelibrarian.io` | [policy](https://thelibrarian.io/vulnerability-disclosure-policy) | recognition | yes | active |

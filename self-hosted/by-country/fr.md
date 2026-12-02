@@ -92,7 +92,7 @@
 | `ionos.fr` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `isover.fr` | — | — | — | active |
 | `kiloutou.fr` | — | — | — | active |
-| `laas.fr` | — | — | — | active |
+| `laas.fr` | — | — | — | expired |
 | `labanquepostale.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `lafranceinsoumise.fr` | — | — | — | expired |
 | `lancome.fr` | — | recognition | — | active |

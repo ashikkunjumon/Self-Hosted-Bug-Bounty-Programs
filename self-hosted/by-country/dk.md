@@ -34,7 +34,7 @@
 | `cykelpartner.dk` | — | — | — | active |
 | `dagbladet-holstebro-struer.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `danishagro.dk` | — | — | — | active |
-| `danskespil.dk` | — | — | — | active |
+| `danskespil.dk` | — | — | — | expired |
 | `dba.dk` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | active |
 | `dbrs.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `denstoredanske.lex.dk` | — | — | — | expired |

@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-407 programs.
+409 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -81,6 +81,7 @@
 | `czu.cz` | — | — | — | active |
 | `dakmoto.cz` | — | — | — | active |
 | `dama.cz` | — | — | — | active |
+| `darka-shop.cz` | — | — | — | active |
 | `darkoviny.cz` | — | — | — | active |
 | `denikn.cz` | — | monetary | — | active |
 | `dewalt-naradi.cz` | — | — | — | active |
@@ -119,10 +120,11 @@
 | `firmy.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `fitmin.cz` | — | — | — | active |
 | `flixbus.cz` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
-| `fnusa.cz` | — | — | — | active |
+| `fnusa.cz` | — | — | — | expired |
 | `footshop.cz` | — | — | — | active |
 | `forendors.cz` | — | — | — | active |
 | `forrest.cz` | — | — | — | active |
+| `fortuna-bonus.cz` | — | — | — | active |
 | `fortuna-hra.cz` | — | — | — | active |
 | `fortuna-promo.cz` | — | — | — | active |
 | `fortuna-recenze.cz` | — | — | — | active |
@@ -158,7 +160,7 @@
 | `i4wifi.cz` | — | — | — | active |
 | `ifortuna.cz` | — | monetary | — | active |
 | `iir.cz` | — | — | — | active |
-| `imago.cz` | [policy](http://www.imago.cz/kontakt) | swag | — | active |
+| `imago.cz` | [policy](http://www.imago.cz/kontakt) | — | — | active |
 | `indian-tv.cz` | [policy](https://indian-tv.cz/zasady) | — | — | active |
 | `infinit.cz` | — | — | — | active |
 | `info-praha.cz` | — | — | — | expired |

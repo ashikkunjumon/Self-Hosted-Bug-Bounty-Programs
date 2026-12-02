@@ -1,6 +1,6 @@
 # Self-hosted programs — GR
 
-31 programs.
+32 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@
 | `masoutis.gr` | — | — | — | expired |
 | `metakomiseis24.gr` | — | — | — | active |
 | `notino.gr` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
+| `opeka.gov.gr` | — | — | — | active |
 | `opeka.gr` | — | — | — | active |
 | `paixnidiaxl.gr` | — | — | — | active |
 | `phantec.gr` | — | — | — | active |

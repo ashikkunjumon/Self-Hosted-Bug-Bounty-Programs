@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-646 programs.
+645 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@
 | `allegion.com` | [policy](https://trust.allegion.com/) | — | — | active |
 | `alllaw.com` | — | — | — | active |
 | `allrecipes.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
+| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | retired |
 | `alphabet.com` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `amazon.com` | [policy](https://hackerone.com/amazonvrp) | — | — | active |
 | `amazonaws.com` | [policy](https://vdp.aws.security/) | — | — | active |
@@ -414,7 +414,6 @@
 | `ory.com` | [policy](https://www.ory.com/docs/ecosystem/security) | — | — | active |
 | `oshrc.gov` | [policy](https://www.oshrc.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `ourfabriq.com` | [policy](https://ourfabriq.com/responsible-disclosure-policy) | monetary | yes | retired |
-| `outbrain.com` | [policy](https://www.outbrain.com/security/bug-bounty/) | monetary | yes | active |
 | `overture.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
 | `ovh.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
 | `ovhcloud.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
@@ -437,11 +436,11 @@
 | `portofantwerp.com` | [policy](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) | — | — | active |
 | `postman.com` | [policy](https://www.postman.com/security/vulnerability-reporting/) | monetary | — | active |
 | `postmarkapp.com` | [policy](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) | monetary | yes | retired |
-| `powerdns.com` | [policy](https://vdp.open-xchange.com/) | — | — | active |
 | `pprune.org` | — | — | — | active |
 | `profitwell.com` | [policy](https://www.paddle.com/vulnerability-disclosure-policy) | recognition | — | active |
 | `public.com` | [policy](https://hackerone.com/public, you need to be part of our bounty our program to see details) | monetary | — | active |
 | `pusher.com` | — | — | — | active |
+| `pyscript.net` | — | — | — | expired |
 | `qantas.com` | — | — | — | active |
 | `quickbase.com` | [policy](https://www.quickbase.com/report-a-security-issue) | — | — | expired |
 | `quidco.com` | [policy](https://bugcrowd.com/engagement_teasers/small-brook-9707) | — | — | active |

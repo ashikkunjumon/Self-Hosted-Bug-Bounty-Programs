@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-581 programs.
+582 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@
 | `billerud.se` | — | — | — | active |
 | `bilprovningen.se` | — | — | — | active |
 | `bio-link.se` | [policy](https://bio-link.se/page/security) | recognition | — | expired |
-| `bjurfors.se` | — | — | — | expired |
+| `bjurfors.se` | — | — | — | active |
 | `bjuv.se` | — | — | — | active |
 | `blocket.se` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | active |
 | `blt.se` | — | — | — | active |
@@ -434,7 +434,7 @@
 | `sigtuna.se` | — | — | — | active |
 | `simrishamn.se` | — | — | — | active |
 | `sjobo.se` | — | — | — | active |
-| `sjoraddning.se` | — | — | — | active |
+| `sjoraddning.se` | — | — | — | expired |
 | `sjv.se` | — | — | — | active |
 | `skandia.se` | [policy](https://www.skandia.se/responsible-disclosure/) | — | — | active |
 | `skara.se` | — | — | — | expired |
@@ -539,6 +539,7 @@
 | `uka.se` | — | — | — | active |
 | `ulricehamn.se` | — | — | — | active |
 | `umo.se` | — | — | — | active |
+| `umu.se` | — | — | — | active |
 | `universityadmissions.se` | — | — | — | active |
 | `upplands-bro.se` | — | — | — | active |
 | `upplandsvasby.se` | — | — | — | active |

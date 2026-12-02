@@ -1,6 +1,6 @@
 # Self-hosted programs — TR
 
-38 programs.
+39 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | `bosch.com.tr` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `boyner.com.tr` | — | — | — | expired |
 | `cagalogluhamami.com.tr` | — | — | — | active |
+| `dacia.com.tr` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `decathlon.com.tr` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `denktas.av.tr` | — | — | — | active |
 | `elle.com.tr` | — | — | — | active |

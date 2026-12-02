@@ -1,6 +1,6 @@
 # Self-hosted programs — ES
 
-109 programs.
+110 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@
 | `redestelecom.es` | — | recognition | — | active |
 | `renault.es` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `sage.es` | [policy](https://www.sage.com/en-gb/trust-security/) | recognition | — | active |
+| `sepaesp.es` | [policy](https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html) | — | — | active |
 | `slid.es` | — | — | — | active |
 | `sodexo.es` | [policy](https://vdp.sodexo.com) | — | — | expired |
 | `solcasino.es` | — | — | — | active |

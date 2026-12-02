@@ -37,7 +37,7 @@
 | `getdot.ai` | [policy](https://docs.getdot.ai/security-and-support/security-and-privacy) | monetary | — | retired |
 | `global.ai` | [policy](https://global.ai/de/sicherheit/) | — | — | retired |
 | `groupize.ai` | [policy](https://groupize.ai/bug-bounty-program/) | monetary | — | retired |
-| `hackzero.ai` | [policy](https://complianceeverywhere.com/legal/security) | recognition | yes | active |
+| `hackzero.ai` | [policy](https://complianceeverywhere.com/legal/security) | monetary | yes | active |
 | `incidentfox.ai` | [policy](https://www.incidentfox.ai/vulnerability.html) | — | yes | retired |
 | `indykite.ai` | [policy](https://indykite.com/responsible-disclosure-policy/) | swag | yes | active |
 | `inqura.ai` | [policy](https://inqura.ai/security) | recognition | yes | active |
