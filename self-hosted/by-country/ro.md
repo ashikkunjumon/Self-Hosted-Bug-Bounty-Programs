@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-70 programs.
+71 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | `aeroportcraiova.ro` | — | recognition | — | active |
 | `ahkrumaenien.ro` | — | — | — | active |
 | `alistmagazine.ro` | — | — | — | active |
+| `ancpi.ro` | — | — | — | active |
 | `antena3.ro` | — | recognition | — | active |
 | `antipa.ro` | — | — | — | active |
 | `avp.ro` | — | — | — | active |

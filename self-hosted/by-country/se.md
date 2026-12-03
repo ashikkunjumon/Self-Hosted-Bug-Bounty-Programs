@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-582 programs.
+584 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -274,6 +274,7 @@
 | `lakemedelsverket.se` | [policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure) | — | — | active |
 | `landskrona.se` | — | — | — | expired |
 | `lansstyrelsen.se` | — | — | — | active |
+| `lantmateriet.se` | — | — | — | active |
 | `ledarna.se` | — | — | — | active |
 | `ledningskollen.se` | — | — | — | expired |
 | `leksand.se` | — | — | — | active |
@@ -422,7 +423,7 @@
 | `salem.se` | — | — | — | active |
 | `sandviken.se` | — | — | — | active |
 | `sas.se` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
-| `sbab.se` | [policy](https://sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) | monetary | — | active |
+| `sbab.se` | [policy](https://sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) | — | — | active |
 | `sbf.se` | — | — | — | active |
 | `scb.se` | — | — | — | active |
 | `scilifelab.se` | — | — | — | active |
@@ -580,6 +581,7 @@
 | `vr.se` | — | — | — | active |
 | `vti.se` | — | — | — | active |
 | `vy.se` | [policy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) | — | yes | active |
+| `webbagenten.se` | — | — | — | active |
 | `websupport.se` | [policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) | — | — | active |
 | `xenit.se` | [policy](https://xenit.se/vdp) | — | — | active |
 | `xn--ob-eka.se` | — | — | — | active |

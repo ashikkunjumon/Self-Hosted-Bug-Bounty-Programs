@@ -32,7 +32,7 @@
 | `allegion.com` | [policy](https://trust.allegion.com/) | — | — | active |
 | `alllaw.com` | — | — | — | active |
 | `allrecipes.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | retired |
+| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `alphabet.com` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `amazon.com` | [policy](https://hackerone.com/amazonvrp) | — | — | active |
 | `amazonaws.com` | [policy](https://vdp.aws.security/) | — | — | active |
@@ -256,7 +256,7 @@
 | `hardware.info` | [policy](https://tweakers.net/info/responsible-disclosure/) | monetary | — | active |
 | `harristeeter.com` | — | — | — | active |
 | `health.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `help.smartling.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
+| `help.smartling.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
 | `henkel-adhesives.com` | — | — | — | active |
 | `heroku.com` | [policy](https://www.heroku.com/policy/security-hall-of-fame/) | recognition | — | retired |
 | `hexagon.com` | [policy](https://hexagon.com/legal/vulnerability) | — | yes | retired |
@@ -268,7 +268,7 @@
 | `hotelfachzeitung.com` | [policy](https://www.hotelfachzeitung.com/hotelnachrichten/fachwissen/computer-hacker-im-hotel-bug-bounty-programme-zur-praevention) | monetary | — | retired |
 | `hotelscombined.com` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `hotpads.com` | [policy](https://hackerone.com/zillowgroup) | recognition | — | retired |
-| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | expired |
+| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | retired |
 | `hotukdeals.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `houseofhr.com` | [policy](https://houseofhr.com/responsible-disclosure-statement) | monetary | — | retired |
 | `hs-sites.com` | [policy](https://hackerone.com/hubspot) | — | — | active |
@@ -290,13 +290,13 @@
 | `innovateuk.org` | [policy](https://www.gov.uk/help/report-vulnerability) | — | — | active |
 | `instacart.com` | [policy](https://hackerone.com/instacart) | — | — | active |
 | `instyle.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `intercom-attachments-1.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
-| `intercom-attachments-7.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
-| `intercom-help.eu` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
-| `intercom.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
-| `intercom.help` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
-| `intercom.io` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
-| `intercomcdn.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
+| `intercom-attachments-1.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `intercom-attachments-7.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `intercom-help.eu` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `intercom.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `intercom.help` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `intercom.io` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `intercomcdn.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
 | `internic.net` | [policy](https://www.icann.org/vulnerabilities) | — | — | retired |
 | `intigriti.com` | [policy](https://app.intigriti.com/programs/intigriti/intigriti) | monetary | — | active |
 | `investopedia.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |

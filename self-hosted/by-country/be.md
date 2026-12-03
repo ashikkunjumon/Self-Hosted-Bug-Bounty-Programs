@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-318 programs.
+319 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 | `alken.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `allianz.be` | — | — | — | active |
 | `altaplana.be` | — | — | — | active |
-| `amacademy.be` | — | — | — | active |
+| `amacademy.be` | — | — | — | retired |
 | `amay.be` | — | — | — | active |
 | `antp.be` | — | recognition | — | active |
 | `antwerpsymphonyorchestra.be` | — | — | — | active |
@@ -121,6 +121,7 @@
 | `grobbendonk.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `groups.be` | [policy](https://www.groups.be/en/responsible-disclosure-policy) | — | — | active |
 | `gyproc.be` | — | — | — | active |
+| `haacht.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `haaltert.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `hamme.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `heist-op-den-berg.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -134,7 +135,7 @@
 | `horecaexpo.be` | — | — | — | active |
 | `hotwin.be` | — | — | — | active |
 | `houthalen-helchteren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `hzs.be` | — | — | — | active |
+| `hzs.be` | — | — | — | retired |
 | `ieper.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `imio.be` | — | — | — | active |
 | `immaterieelerfgoed.be` | [policy](https://www.statik.be/en/responsible-disclosure) | — | yes | active |

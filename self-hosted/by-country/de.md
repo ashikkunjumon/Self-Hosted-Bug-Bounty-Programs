@@ -465,7 +465,7 @@
 | `uni-greifswald.de` | — | — | — | active |
 | `uni-hannover.de` | — | — | — | active |
 | `uni-jena.de` | — | — | — | active |
-| `uni-kassel.de` | — | — | — | active |
+| `uni-kassel.de` | — | — | — | expired |
 | `uni-koblenz.de` | [policy](https://www.uni-koblenz.de/de/universitaet/struktur/stabsstellen/sid) | — | — | active |
 | `uni-koeln.de` | — | — | — | active |
 | `uni-luebeck.de` | — | — | — | active |

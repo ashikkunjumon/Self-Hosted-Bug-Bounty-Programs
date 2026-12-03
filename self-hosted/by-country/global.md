@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,534 programs.
+3,538 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -300,7 +300,7 @@
 | `benq.com` | [policy](https://www.benq.com/.well-known/security-policy-en.html) | recognition | — | active |
 | `bentley.com` | [policy](https://www.bentley.com/legal/bug-bounty-report/) | monetary | — | active |
 | `benzinga.com` | [policy](https://www.benzinga.com/.well-known/security-policy.md) | monetary | — | expired |
-| `bestpractices.dev` | — | recognition | — | active |
+| `bestpractices.dev` | [policy](https://github.com/ossf/best-practices-badge/blob/main/SECURITY.md) | — | — | active |
 | `betterexplained.com` | — | — | — | retired |
 | `betterhelp.com` | — | — | — | active |
 | `betterplace.org` | — | — | — | active |
@@ -497,7 +497,7 @@
 | `cisco.com` | [policy](https://sec.cloudapps.cisco.com/security/center/resources/security_vulnerability_policy.html) | monetary | — | active |
 | `cisecurity.org` | — | — | — | active |
 | `citizen-times.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
-| `citizenwatch.eu` | — | — | — | expired |
+| `citizenwatch.eu` | — | — | — | active |
 | `citrix.com` | [policy](https://www.cloud.com/privacy) | monetary | — | active |
 | `city-data.com` | [policy](https://www.city-data.com/bug-bounty.html) | monetary | — | active |
 | `civitai.com` | [policy](https://github.com/civitai/civitai/blob/main/SECURITY.md) | recognition | yes | active |
@@ -579,12 +579,12 @@
 | `colt.net` | — | — | — | active |
 | `columbiatribune.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `comarch.com` | [policy](https://www.comarch.com/responsible-disclosure/) | monetary | — | retired |
-| `comedywildlifephoto.com` | — | monetary | — | active |
+| `comedywildlifephoto.com` | — | monetary | — | expired |
 | `comgate.eu` | — | — | — | active |
 | `commercialappeal.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `commonlit.org` | [policy](https://www.commonlit.org/security) | — | — | expired |
 | `commonridge.com` | [policy](https://commonridge.com/trust/vulnerability-disclosure) | recognition | yes | active |
-| `commonroom.io` | — | — | — | active |
+| `commonroom.io` | — | — | — | expired |
 | `commons.wikimedia.org` | [policy](https://www.mediawiki.org/wiki/Reporting_security_bugs) | recognition | — | active |
 | `commonsense.org` | — | — | — | active |
 | `commonsensemedia.org` | — | — | — | active |
@@ -601,7 +601,7 @@
 | `concur.com` | — | — | — | expired |
 | `conductstudio.com` | [policy](https://conductstudio.com/legal/security) | — | yes | active |
 | `conduktor.io` | — | — | — | active |
-| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | — | — | active |
+| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | monetary | — | active |
 | `conferences.center` | [policy](https://www.conferences.center/.well-known/security.txt) | — | yes | active |
 | `confluent.io` | [policy](https://www.confluent.io/trust-and-security/) | monetary | — | active |
 | `confused.com` | [policy](https://www.confused.com/privacy-and-security/security/security-disclosure-policy) | swag | — | active |
@@ -628,6 +628,7 @@
 | `coryd.dev` | — | — | — | active |
 | `cos.com` | — | monetary | — | active |
 | `coulisse.com` | [policy](https://www.coulisse.com/americas/en/responsible-disclosure) | — | — | retired |
+| `countercurrents.org` | — | — | — | active |
 | `coupang.com` | [policy](https://www.coupang.com/np/policies/vdp) | recognition | yes | active |
 | `courier-journal.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `courierpostonline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -655,7 +656,7 @@
 | `cronometer.com` | [policy](https://cronometer.com/terms/terms-security.html) | monetary | yes | active |
 | `croptrust.org` | — | — | — | active |
 | `crossref.org` | — | — | — | active |
-| `crowdcast.io` | — | — | — | active |
+| `crowdcast.io` | [policy](https://www.crowdcast.io/security-policy.txt) | monetary | — | active |
 | `crowdin.com` | [policy](https://support.crowdin.com/vulnerability-policy/) | monetary | — | active |
 | `crowdstrike.com` | [policy](https://www.crowdstrike.com/report-a-security-bug/) | — | — | active |
 | `crowneplaza.com` | [policy](https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure) | — | — | active |
@@ -861,7 +862,7 @@
 | `ea.com` | [policy](https://www.ea.com/security/disclosure) | recognition | — | retired |
 | `eac.gov` | [policy](https://www.eac.gov/vulnerability-disclosure-policy) | — | — | retired |
 | `eagleedgesoftware.com` | [policy](https://eagleedgesoftware.com/security) | — | — | active |
-| `eaie.org` | [policy](https://pixl8.com/en/vulnerability-disclosure-policy.html) | — | — | active |
+| `eaie.org` | [policy](https://pixl8.com/vulnerability-disclosure-policy.html) | — | — | active |
 | `eastwestcenter.org` | — | — | — | active |
 | `easydmarc.com` | [policy](https://easydmarc.com/legal/security-policy) | monetary | — | active |
 | `easyfairs.com` | — | — | — | active |
@@ -986,7 +987,7 @@
 | `euroweeklynews.com` | — | — | — | expired |
 | `eve.security` | [policy](https://eve.security/vulnerability-disclosure) | monetary | yes | active |
 | `eventcube.io` | [policy](https://www.eventcube.io/trust-security) | monetary | — | expired |
-| `eventify.io` | — | — | — | active |
+| `eventify.io` | [policy](https://eventify.io/bug-bounty-and-responsible-disclosure) | monetary | — | active |
 | `eventim-light.com` | — | — | — | active |
 | `eveonline.com` | [policy](https://vdp.fenris.com) | — | yes | active |
 | `ever.eu` | [policy](https://ever.eu/security/Polityka-Zglaszania-Podatnosci-i-Incydentow.pdf) | monetary | — | active |
@@ -1481,7 +1482,7 @@
 | `ilo.org` | — | — | — | active |
 | `imaginemodels.com` | [policy](https://imaginemodels.com/terms) | — | — | active |
 | `imagix.tech` | [policy](https://imagix.tech/vdp/) | — | — | active |
-| `imcdb.org` | — | recognition | — | retired |
+| `imcdb.org` | — | recognition | — | active |
 | `imls.gov` | [policy](https://www.imls.gov/vulnerability-disclosure-policy) | monetary | — | retired |
 | `impact.com` | [policy](https://impact.responsibledisclosure.com/hc/en-us) | recognition | — | active |
 | `imply.io` | — | — | — | active |
@@ -1593,6 +1594,7 @@
 | `jahonline.org` | — | — | — | active |
 | `jamesmadison.gov` | [policy](https://www.jamesmadison.gov/vulnerability-disclosure-policy) | monetary | — | retired |
 | `jamf.com` | [policy](https://security.jamf.com/) | — | — | expired |
+| `jamovi.org` | [policy](https://www.jamovi.org/security.html#reporting) | recognition | — | active |
 | `jandonline.org` | — | — | — | active |
 | `janestreet.com` | [policy](https://www.janestreet.com/report-vulnerability/) | — | — | active |
 | `jawapos.com` | — | — | — | active |
@@ -1921,7 +1923,7 @@
 | `mhpbooks.com` | [policy](https://mhpbooks.com/security-policy) | recognition | — | active |
 | `michelin.com` | — | — | — | active |
 | `michelinman.com` | — | — | — | active |
-| `microbiologysociety.org` | [policy](https://pixl8.com/en/vulnerability-disclosure-policy.html) | — | — | active |
+| `microbiologysociety.org` | [policy](https://pixl8.com/vulnerability-disclosure-policy.html) | — | — | active |
 | `microlink.io` | [policy](https://microlink.io/security#responsible-disclosure) | recognition | yes | active |
 | `micron21.com` | [policy](https://www.micron21.com/vulnerability-disclosure-policy) | — | yes | active |
 | `micropower-group.com` | [policy](https://micropower-group.com/vulnerability-disclosure-programme) | recognition | yes | retired |
@@ -1951,7 +1953,7 @@
 | `mobbin.com` | — | recognition | — | active |
 | `mobikwik.com` | [policy](https://www.mobikwik.com/bug-bounty/guidelines) | monetary | — | retired |
 | `mobileworldlive.com` | [policy](https://www.mobileworldlive.com/legal/) | — | — | active |
-| `mod.io` | [policy](https://openbugbounty.org/bugbounty/modiohq/) | recognition | — | active |
+| `mod.io` | [policy](https://mod.io/bugbounty) | — | — | active |
 | `modelcontextprotocol.io` | — | — | — | active |
 | `modernizr.com` | — | — | — | expired |
 | `modrinth.com` | [policy](https://modrinth.com/legal/security) | — | — | active |
@@ -2177,7 +2179,7 @@
 | `ohiosos.gov` | [policy](https://www.ohiosos.gov/vulnerability-disclosure-policy/) | — | — | active |
 | `oikocredit.org` | — | — | — | active |
 | `oklahoman.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
-| `olacabs.com` | [policy](https://whitehat.olacabs.com) | monetary | — | active |
+| `olacabs.com` | [policy](https://whitehat.olacabs.com) | monetary | — | retired |
 | `olivemagazine.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
 | `ollygarden.com` | [policy](https://ollygarden.com/security#vulnerability-disclosure) | recognition | — | active |
 | `olydi.com` | [policy](https://olydi.com/security/vulnerability-disclosure) | monetary | yes | active |
@@ -2303,6 +2305,7 @@
 | `password-generator.tools` | [policy](https://password-generator.tools/security/) | monetary | yes | active |
 | `pasteproof.com` | [policy](https://pasteproof.com/security/vulnerability-disclosure) | monetary | yes | active |
 | `pastes.io` | — | — | — | active |
+| `patch.io` | — | — | — | active |
 | `patchmon.net` | [policy](https://patchmon.net/security/vulnerability-disclosure-policy) | swag | yes | active |
 | `patchstack.com` | [policy](https://patchstack.com/vulnerability-disclosure-policy/) | monetary | yes | retired |
 | `pathao.com` | [policy](https://pathao.com/bug-bounty/) | monetary | — | retired |
@@ -2348,6 +2351,7 @@
 | `perlego.com` | [policy](https://security.perlego.com/VRP.pdf) | monetary | — | active |
 | `permitflow.com` | [policy](https://www.permitflow.com/vulnerability-disclosure-policy) | — | — | active |
 | `personalcreations.com` | — | — | — | expired |
+| `petsmart.com` | — | — | — | active |
 | `peutly.com` | [policy](https://www.peutly.com/legal/security) | monetary | yes | retired |
 | `pexip.com` | [policy](https://www.pexip.com/trust-center/vulnerability-disclosure) | — | — | active |
 | `pfsense.org` | [policy](https://www.netgate.com/security/index.html) | — | — | active |
@@ -2507,7 +2511,7 @@
 | `pypi.org` | [policy](https://pypi.org/security/) | — | — | active |
 | `pyrus.com` | [policy](https://pyrus.com/en/vulnerability-reporting) | monetary | — | retired |
 | `python-course.eu` | — | — | — | active |
-| `python.org` | [policy](https://www.python.org/blogs/) | — | — | active |
+| `python.org` | [policy](https://www.python.org/dev/security/) | — | — | active |
 | `qatm.com` | [policy](https://www.qatm.com/contact-services/product-security/) | monetary | — | retired |
 | `qdrant.tech` | [policy](https://qdrant.tech/security/bug-bounty-program/) | monetary | yes | retired |
 | `qdusa.com` | [policy](https://qdusa.com/company/vulnerability_report_fm.html) | — | — | retired |
@@ -2564,7 +2568,7 @@
 | `raymarine.com` | — | recognition | — | active |
 | `rayspec.dev` | [policy](https://rayspec.dev/docs/security-policy) | — | — | active |
 | `razorpay.com` | [policy](https://razorpay.com/responsible-disclosure/) | monetary | — | expired |
-| `rcpath.org` | [policy](https://pixl8.com/en/vulnerability-disclosure-policy.html) | — | — | active |
+| `rcpath.org` | [policy](https://pixl8.com/vulnerability-disclosure-policy.html) | — | — | active |
 | `rd.com` | — | — | — | active |
 | `readdle.com` | — | — | — | active |
 | `readymag.com` | — | — | — | active |
@@ -2707,7 +2711,7 @@
 | `scrapinghub.com` | [policy](https://www.zyte.com/terms-policies/responsible-disclosure-program/) | recognition | — | retired |
 | `screencast-o-matic.com` | — | — | — | active |
 | `screenconnect.com` | [policy](https://www.connectwise.com/company/trust/security/vulnerability-disclosure-policy) | monetary | yes | active |
-| `screenly.io` | — | — | — | active |
+| `screenly.io` | [policy](https://www.screenly.io/security/vulnerability-disclosure/) | — | yes | active |
 | `screenpal.com` | — | — | — | active |
 | `scribblemaps.com` | [policy](https://help.scribblemaps.com/hc/en-us/articles/360049250211-Vulnerabilities-And-Bounties) | monetary | — | retired |
 | `scryfall.com` | — | — | — | active |
@@ -2967,8 +2971,8 @@
 | `support.quest.com` | [policy](https://support.quest.com/contact-us/report-security-vulnerability) | — | — | retired |
 | `surecloud.com` | [policy](https://www.surecloud.com/responsible-disclosure) | — | — | retired |
 | `surevine.com` | [policy](https://surevine.com/responsible-disclosure-policy) | — | — | retired |
-| `surfshark.com` | [policy](https://surfshark.com/bounty-policy) | — | — | expired |
-| `surfshark.net` | [policy](https://surfshark.net/bounty-policy) | — | — | expired |
+| `surfshark.com` | [policy](https://surfshark.com/bounty-policy) | — | — | active |
+| `surfshark.net` | [policy](https://surfshark.net/bounty-policy) | — | — | active |
 | `surveysparrow.com` | [policy](https://surveysparrow.com/legal/responsible-disclosure-policy/) | monetary | — | retired |
 | `survicate.com` | [policy](https://survicate.com/bug-bounty-program/) | — | — | active |
 | `suse.com` | — | — | — | active |

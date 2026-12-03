@@ -8,7 +8,7 @@
 | `113.nl` | — | — | — | active |
 | `123inkt.nl` | [policy](https://www.123inkt.nl/page/responsible_disclosure.html) | monetary | — | active |
 | `1limburg.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
-| `3fm.nl` | — | recognition | — | active |
+| `3fm.nl` | — | recognition | — | expired |
 | `4daagse.nl` | — | — | — | active |
 | `achmea.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `acm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -111,7 +111,7 @@
 | `debalie.nl` | — | — | — | active |
 | `decathlon.nl` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `decorrespondent.nl` | — | — | — | active |
-| `dedoelen.nl` | — | — | — | retired |
+| `dedoelen.nl` | — | — | — | active |
 | `defensie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `degiro.nl` | [policy](https://www.flatexdegiro.com/security) | — | — | active |
 | `delft.nl` | — | — | — | active |
@@ -144,7 +144,7 @@
 | `emmen.nl` | [policy](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) | recognition | — | active |
 | `encyclo.nl` | — | — | — | active |
 | `eneco.nl` | [policy](https://www.eneco.com/responsible-disclosure/) | — | — | active |
-| `enexis.nl` | — | — | — | expired |
+| `enexis.nl` | — | — | — | active |
 | `enschede.nl` | [policy](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) | — | — | active |
 | `ensie.nl` | — | — | — | active |
 | `eo.nl` | [policy](https://npo.nl/overnpo/privacy-en-security) | — | — | active |
@@ -169,7 +169,7 @@
 | `fontys.nl` | [policy](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) | monetary | yes | retired |
 | `friesland.nl` | — | — | — | active |
 | `ftm.nl` | — | — | — | expired |
-| `funx.nl` | — | recognition | — | active |
+| `funx.nl` | — | recognition | — | expired |
 | `gardenersworldmagazine.nl` | — | — | — | active |
 | `gasunie.nl` | [policy](https://www.gasunie.nl/en/responsible-disclosure) | monetary | yes | active |
 | `gelderland.nl` | — | — | — | active |
@@ -327,12 +327,12 @@
 | `noordhoff.nl` | [policy](https://www.infinitaslearning.com/privacy-policy/) | — | — | active |
 | `nos.nl` | [policy](https://over.nos.nl/wp-content/uploads/2026/06/260615_NOS-Responsible-disclosure-beleid_NE_EN.pdf) | monetary | — | active |
 | `notaris.nl` | [policy](https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons) | recognition | yes | active |
-| `npo.nl` | — | recognition | — | active |
-| `npo3fm.nl` | — | recognition | — | active |
-| `nporadio1.nl` | — | recognition | — | active |
-| `nporadio2.nl` | — | recognition | — | active |
-| `nporadio4.nl` | — | recognition | — | active |
-| `nporadio5.nl` | — | recognition | — | active |
+| `npo.nl` | — | recognition | — | expired |
+| `npo3fm.nl` | — | recognition | — | expired |
+| `nporadio1.nl` | — | recognition | — | expired |
+| `nporadio2.nl` | — | recognition | — | expired |
+| `nporadio4.nl` | — | recognition | — | expired |
+| `nporadio5.nl` | — | recognition | — | expired |
 | `ns.nl` | [policy](https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf) | monetary | — | active |
 | `nsinternational.nl` | [policy](https://www.ns.nl/binaries/_ht_1462869713821/content/assets/ns-en/about-ns/2016/statement-responsible-disclosure-engels-20160428.pdf) | monetary | — | active |
 | `ntvg.nl` | [policy](https://www.ntvg.nl/disclaimer) | — | yes | expired |
@@ -347,7 +347,7 @@
 | `ohra.nl` | [policy](https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm) | — | — | active |
 | `olvg.nl` | [policy](https://olvg.nl/.well-known/Policy) | — | — | active |
 | `om.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `omroep.nl` | — | recognition | — | active |
+| `omroep.nl` | — | recognition | — | expired |
 | `omroepbrabant.nl` | — | — | — | active |
 | `omroepgelderland.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `omroepmax.nl` | [policy](https://www.omroepmax.nl/kwetsbaarheid-melden/) | recognition | yes | active |
@@ -383,7 +383,7 @@
 | `raadvanstate.nl` | [policy](https://www.ncsc.nl/contact/kwetsbaarheid-melden) | monetary | — | active |
 | `rabobank.nl` | [policy](https://www.rabobank.com/responsible-disclosure) | — | — | active |
 | `radboudumc.nl` | [policy](https://www.radboudumc.nl/security/responsible-disclosure) | monetary | yes | active |
-| `radio1.nl` | — | recognition | — | active |
+| `radio1.nl` | — | recognition | — | expired |
 | `rd.nl` | [policy](https://service.erdee.nl/security/responsible-disclosure-policy) | — | yes | active |
 | `rdi.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `rdw.nl` | [policy](https://www.rdw.nl/over-rdw/privacy-en-security/security-operations-center) | — | yes | active |

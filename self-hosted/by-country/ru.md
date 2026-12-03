@@ -22,7 +22,7 @@
 | `farpost.ru` | — | — | — | active |
 | `gosuslugi.ru` | — | — | — | active |
 | `hse.ru` | — | — | — | active |
-| `intel.ru` | [policy](https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html) | monetary | — | expired |
+| `intel.ru` | [policy](https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html) | — | — | active |
 | `ivi.ru` | — | — | — | expired |
 | `kontur.ru` | [policy](https://security.kontur.ru) | — | — | active |
 | `kupibilet.ru` | — | — | — | active |

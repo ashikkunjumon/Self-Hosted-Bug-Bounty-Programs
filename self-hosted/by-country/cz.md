@@ -85,7 +85,7 @@
 | `darkoviny.cz` | — | — | — | active |
 | `denikn.cz` | — | monetary | — | active |
 | `dewalt-naradi.cz` | — | — | — | active |
-| `digizone.cz` | — | — | — | active |
+| `digizone.cz` | — | — | — | retired |
 | `ditekrize.cz` | — | — | — | active |
 | `divadlovceletne.cz` | — | — | — | active |
 | `dm.cz` | — | — | — | active |
@@ -141,7 +141,7 @@
 | `gov.cz` | — | — | — | active |
 | `greenidea.cz` | — | — | — | active |
 | `grisoft.cz` | — | — | — | expired |
-| `grizly.cz` | — | — | — | active |
+| `grizly.cz` | — | — | — | retired |
 | `hatefree.cz` | — | — | — | active |
 | `hecht.cz` | — | — | — | active |
 | `helfstyn.cz` | — | — | — | active |
@@ -270,12 +270,12 @@
 | `o-seznam.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `o2.cz` | — | recognition | — | active |
 | `obuvmusilova.cz` | — | — | — | active |
-| `onlineshop.cz` | — | — | — | active |
+| `onlineshop.cz` | — | — | — | retired |
 | `oriondomacipotreby.cz` | — | — | — | active |
 | `osa.cz` | — | — | — | active |
 | `osu.cz` | — | — | — | active |
 | `paladix.cz` | — | — | — | active |
-| `pamatkovykatalog.cz` | — | — | — | retired |
+| `pamatkovykatalog.cz` | — | — | — | active |
 | `patria.cz` | — | — | — | active |
 | `penzion.cz` | — | — | — | active |
 | `pernikova-chaloupka.cz` | — | — | — | active |

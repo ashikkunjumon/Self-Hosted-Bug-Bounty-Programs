@@ -72,7 +72,7 @@
 | `retano.ai` | [policy](https://retano.ai/coordinated-vulnerability-disclosure-policy/) | swag | yes | retired |
 | `securiti.ai` | [policy](https://securiti.ai/security/) | — | — | active |
 | `silversight.ai` | [policy](https://silversight.ai/vulnerability-disclosure-policy) | monetary | — | active |
-| `smackdab.ai` | [policy](https://smackdab.ai/legal/responsible-disclosure-policy/) | monetary | yes | active |
+| `smackdab.ai` | [policy](https://smackdab.com/legal/responsible-disclosure-policy/) | monetary | yes | active |
 | `spicychat.ai` | [policy](https://docs.spicychat.ai/security-and-vulnerability-reporting) | recognition | yes | retired |
 | `storehouses.ai` | [policy](https://storehouses.ai/security/bug-bounty) | — | — | active |
 | `tibly.ai` | [policy](https://tibly.ai/security) | — | yes | retired |

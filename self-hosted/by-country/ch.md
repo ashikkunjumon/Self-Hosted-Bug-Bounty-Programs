@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-445 programs.
+446 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -306,6 +306,7 @@
 | `reka.ch` | — | — | — | active |
 | `renens.ch` | — | — | — | active |
 | `republik.ch` | — | — | — | expired |
+| `retraitespopulaires.ch` | — | — | — | active |
 | `rhb.ch` | — | — | — | active |
 | `riffraff-houdini.ch` | — | — | — | active |
 | `risch.ch` | — | — | — | active |
