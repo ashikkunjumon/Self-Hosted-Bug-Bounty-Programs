@@ -13,5 +13,5 @@
 | `postkodelotteriet.no` | [policy](https://www.postkodelotteriet.no/ovrigt/responsible-disclosure) | — | — | active |
 | `randstad.no` | [policy](https://www.randstad.com/report-a-security-problem/) | — | — | active |
 | `storebrand.no` | — | recognition | — | active |
-| `timeanddate.no` | [policy](https://hackerone.com/timeanddate) | monetary | — | expired |
+| `timeanddate.no` | [policy](https://hackerone.com/timeanddate) | monetary | — | retired |
 | `toyota.no` | — | monetary | — | expired |

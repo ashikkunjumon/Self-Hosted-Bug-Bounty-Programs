@@ -180,7 +180,7 @@
 | `totalmoney.pl` | — | — | — | active |
 | `trustedshops.pl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
 | `uokik.gov.pl` | [policy](https://csirt.gov.pl/cee/cyber-security-incident-report/978,Cyber-security-incident-reporting.html) | — | — | active |
-| `urbanity.pl` | — | — | — | active |
+| `urbanity.pl` | — | — | — | retired |
 | `verseo.pl` | — | — | — | active |
 | `vezzi.pl` | — | — | — | active |
 | `vichy.pl` | — | recognition | — | active |

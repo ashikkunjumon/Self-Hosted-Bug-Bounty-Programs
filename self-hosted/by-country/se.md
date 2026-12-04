@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-584 programs.
+585 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -557,6 +557,7 @@
 | `varberg.se` | — | — | — | active |
 | `vardforbundet.se` | — | — | — | active |
 | `vardhandboken.se` | — | — | — | active |
+| `varldenshistoria.se` | — | — | — | active |
 | `varmdo.se` | — | — | — | active |
 | `vasteras.se` | — | — | — | active |
 | `vastervik.se` | — | — | — | active |

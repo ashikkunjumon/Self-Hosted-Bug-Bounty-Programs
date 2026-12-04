@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-521 programs.
+522 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@
 | `bht-berlin.de` | — | recognition | — | active |
 | `bibb.de` | — | — | — | expired |
 | `bigdata-insider.de` | — | — | — | expired |
-| `bike-components.de` | — | — | — | active |
+| `bike-components.de` | — | — | — | retired |
 | `billiger-mietwagen.de` | — | — | — | active |
 | `billiger.de` | — | — | — | active |
 | `bioenergie-bamberg.de` | [policy](https://g.co/vrp) | — | — | active |
@@ -233,7 +233,7 @@
 | `hs-koblenz.de` | — | — | — | active |
 | `hs-niederrhein.de` | — | — | — | active |
 | `hu-berlin.de` | [policy](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) | — | — | active |
-| `hwk-muenchen.de` | — | — | — | active |
+| `hwk-muenchen.de` | — | — | — | retired |
 | `hzdr.de` | — | — | — | active |
 | `iab.de` | — | — | — | retired |
 | `ihk.de` | — | — | — | active |
@@ -399,6 +399,7 @@
 | `slub-dresden.de` | — | — | — | active |
 | `sma.de` | [policy](https://www.sma.de/en/cybersecurity/responsible-disclosure) | — | — | active |
 | `snafu.de` | — | — | — | active |
+| `solinger-tageblatt.de` | — | — | — | active |
 | `soscisurvey.de` | [policy](https://www.soscisurvey.de/en/security) | recognition | yes | active |
 | `sparkasse.de` | [policy](https://www.s-communication.de/BugBounty.html) | monetary | — | active |
 | `spdfraktion.de` | — | — | — | retired |
@@ -488,7 +489,7 @@
 | `upb.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | active |
 | `usd.de` | [policy](https://www.usd.de/meldung-bug-oder-schwachstelle/) | — | — | active |
 | `utb.de` | — | — | — | active |
-| `utopia.de` | — | — | — | expired |
+| `utopia.de` | — | — | — | retired |
 | `verbraucherzentrale-energieberatung.de` | — | — | — | expired |
 | `verdi.de` | — | — | — | active |
 | `verivox.de` | — | — | — | expired |

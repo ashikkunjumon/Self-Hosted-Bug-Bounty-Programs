@@ -69,7 +69,7 @@
 | `ckw.ch` | — | — | — | active |
 | `cloudscale.ch` | — | — | — | active |
 | `cocobaden.ch` | — | — | — | active |
-| `concordia.ch` | — | — | — | active |
+| `concordia.ch` | — | — | — | retired |
 | `crans-montana.ch` | [policy](https://www.crans-montana.ch/securitypolicy) | — | yes | active |
 | `css.ch` | — | — | — | active |
 | `cyon.ch` | — | — | — | active |
@@ -384,7 +384,7 @@
 | `sz.ch` | — | — | — | active |
 | `tchibo.ch` | — | — | — | active |
 | `tcs.ch` | — | — | — | active |
-| `tele1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
+| `tele1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `teleboy.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/teleboy-bug-bounty) | monetary | — | retired |
 | `telem1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `telezueri.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
@@ -401,7 +401,7 @@
 | `treatwell.ch` | — | — | — | active |
 | `trustedshops.ch` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
 | `tui.ch` | [policy](https://vdp.tui.com/p/Policy) | — | — | active |
-| `tvo-online.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
+| `tvo-online.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `ubique.ch` | — | — | — | expired |
 | `umb.ch` | — | — | — | active |
 | `uncoded.ch` | — | — | — | active |

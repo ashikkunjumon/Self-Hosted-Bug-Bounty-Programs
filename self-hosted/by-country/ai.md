@@ -77,7 +77,7 @@
 | `storehouses.ai` | [policy](https://storehouses.ai/security/bug-bounty) | — | — | active |
 | `tibly.ai` | [policy](https://tibly.ai/security) | — | yes | retired |
 | `tightknit.ai` | [policy](https://tightknit.ai/legal/responsible-disclosure) | monetary | yes | active |
-| `transglot.ai` | [policy](https://transglot.ai/legal/vulnerability-disclosure) | — | — | active |
+| `transglot.ai` | [policy](https://transglot.ai/legal/vulnerability-disclosure) | recognition | yes | active |
 | `transjt.ai` | [policy](https://transjt.ai/security) | swag | yes | active |
 | `vals.ai` | [policy](https://www.vals.ai/vulnerability-disclosure-program) | recognition | — | active |
 | `vantio.ai` | [policy](https://vantio.ai/security-disclosure) | — | yes | active |

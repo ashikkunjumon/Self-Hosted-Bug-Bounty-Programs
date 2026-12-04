@@ -1,6 +1,6 @@
 # Self-hosted programs — IN
 
-50 programs.
+51 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | `abhs.in` | — | — | — | active |
 | `arattai.in` | [policy](https://bugbounty.zohocorp.com/bb/info) | monetary | — | active |
 | `bbc.in` | — | — | — | active |
+| `bdo.in` | — | — | — | expired |
 | `bosch.in` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `brainly.in` | [policy](https://brainly.com/responsible-disclosure-program) | — | — | active |
 | `capterra.in` | — | — | — | active |
@@ -51,6 +52,6 @@
 | `timesinternet.in` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
 | `twinkl.co.in` | — | — | — | retired |
 | `vistaprint.in` | — | — | — | active |
-| `xfence.in` | [policy](https://xfence.in/security-policy) | monetary | yes | active |
+| `xfence.in` | [policy](https://xfence.in/security-policy) | monetary | yes | retired |
 | `zangler.in` | [policy](https://zangler.in/security) | monetary | — | retired |
 | `zoho.in` | [policy](https://bugbounty.zohocorp.com/bb/info) | monetary | — | active |

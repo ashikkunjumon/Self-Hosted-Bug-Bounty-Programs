@@ -28,7 +28,7 @@
 | `nationalevacaturebank.nl` | — | monetary | — | active |
 | `nederlandseloterij.nl` | [policy](https://www.nederlandseloterij.nl/responsible-disclosure) | — | yes | active |
 | `nu.nl` | — | monetary | — | active |
-| `oudersvannu.nl` | — | monetary | — | active |
+| `oudersvannu.nl` | — | monetary | — | retired |
 | `parool.nl` | — | monetary | — | active |
 | `pzc.nl` | — | monetary | — | active |
 | `qmusic.nl` | — | monetary | — | active |

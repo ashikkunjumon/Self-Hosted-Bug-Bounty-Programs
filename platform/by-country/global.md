@@ -150,7 +150,7 @@
 | `dealabs.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `deere.com` | [policy](https://www.deere.com/en-us/our-company/digital-security/responsible-disclosure-policy) | — | — | retired |
 | `deezer.com` | [policy](https://yeswehack.com/programs/deezer-bug-bounty-program-2019) | monetary | — | expired |
-| `dell.com` | [policy](https://www.dell.com/support/dell-vulnerability-response-policy) | monetary | — | expired |
+| `dell.com` | [policy](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) | monetary | — | active |
 | `deriv.com` | [policy](https://hackerone.com/deriv/safe_harbor) | — | — | active |
 | `deskpro.com` | [policy](https://www.deskpro.com/security/responsible-disclosure) | monetary | — | retired |
 | `devo.com` | [policy](https://www.devo.com/responsible-vulnerability-disclosure-program/) | monetary | yes | retired |
@@ -513,7 +513,7 @@
 | `southernliving.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `speedtest.net` | [policy](https://security.ookla.com) | — | — | active |
 | `speedtestcustom.com` | [policy](https://security.ookla.com) | — | — | active |
-| `splitcoaststampers.com` | — | — | — | active |
+| `splitcoaststampers.com` | — | — | — | retired |
 | `springernature.com` | [policy](https://www.springernature.com/gp/info/disclosure) | recognition | — | retired |
 | `stackexchange.com` | [policy](https://stackexchange.com/about/security) | recognition | — | retired |
 | `stake.com` | — | — | — | expired |

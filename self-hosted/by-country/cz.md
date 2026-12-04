@@ -85,7 +85,7 @@
 | `darkoviny.cz` | — | — | — | active |
 | `denikn.cz` | — | monetary | — | active |
 | `dewalt-naradi.cz` | — | — | — | active |
-| `digizone.cz` | — | — | — | retired |
+| `digizone.cz` | — | — | — | active |
 | `ditekrize.cz` | — | — | — | active |
 | `divadlovceletne.cz` | — | — | — | active |
 | `dm.cz` | — | — | — | active |
@@ -160,7 +160,7 @@
 | `i4wifi.cz` | — | — | — | active |
 | `ifortuna.cz` | — | monetary | — | active |
 | `iir.cz` | — | — | — | active |
-| `imago.cz` | [policy](http://www.imago.cz/kontakt) | — | — | active |
+| `imago.cz` | [policy](http://www.imago.cz/kontakt) | monetary | — | active |
 | `indian-tv.cz` | [policy](https://indian-tv.cz/zasady) | — | — | active |
 | `infinit.cz` | — | — | — | active |
 | `info-praha.cz` | — | — | — | expired |

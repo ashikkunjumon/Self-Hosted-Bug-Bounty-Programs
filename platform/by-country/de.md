@@ -34,7 +34,7 @@
 | `techbook.de` | [policy](https://app.intigriti.com/programs/axelspringerse/nmt/detail) | monetary | — | expired |
 | `telekom.de` | [policy](https://www.telekom.com/bug-bounty-program) | monetary | — | retired |
 | `thalia.de` | [policy](https://yeswehack.com/programs/thalia-bucher-gmbh-bug-bounty-program) | monetary | — | active |
-| `timeanddate.de` | [policy](https://hackerone.com/timeanddate) | monetary | — | expired |
+| `timeanddate.de` | [policy](https://hackerone.com/timeanddate) | monetary | — | retired |
 | `toyota.de` | — | monetary | — | expired |
 | `travelbook.de` | [policy](https://app.intigriti.com/programs/axelspringerse/nmt/detail) | monetary | — | expired |
 | `vinted.de` | — | — | — | active |

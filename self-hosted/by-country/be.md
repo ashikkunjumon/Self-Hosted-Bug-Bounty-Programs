@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-319 programs.
+320 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -183,6 +183,7 @@
 | `mortsel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `mouscron.be` | — | — | — | active |
 | `multipharma.be` | — | — | — | active |
+| `museumpassmusees.be` | [policy](https://www.publiq.be/en/projects/publiq-platform/responsible-disclosure-policy) | recognition | — | active |
 | `myfamily.be` | — | — | — | active |
 | `namur.be` | — | — | — | active |
 | `nassogne.be` | — | — | — | active |

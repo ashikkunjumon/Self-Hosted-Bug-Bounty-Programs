@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-141 programs.
+142 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | `bittiraha.fi` | — | — | — | active |
 | `brie.fi` | — | — | — | active |
 | `caravan-lehti.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
+| `castren.fi` | [policy](https://www.castren.fi/security-policy.txt) | monetary | — | expired |
 | `cert.fi` | — | — | — | active |
 | `cmore.fi` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `coronaria.fi` | — | — | — | active |

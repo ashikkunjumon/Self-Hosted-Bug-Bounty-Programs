@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-71 programs.
+72 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -66,6 +66,7 @@
 | `sezamo.ro` | — | — | — | active |
 | `stiridiaspora.ro` | — | recognition | — | active |
 | `stratosfera.ro` | — | — | — | retired |
+| `tncms.ro` | [policy](https://tncms.ro/politica-de-confidentialitate) | — | — | active |
 | `tonica.ro` | — | — | — | active |
 | `tradeville.ro` | — | — | — | active |
 | `travelminit.ro` | — | — | — | active |

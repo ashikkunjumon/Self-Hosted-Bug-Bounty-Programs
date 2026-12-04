@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-515 programs.
+519 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@
 | `123inkt.nl` | [policy](https://www.123inkt.nl/page/responsible_disclosure.html) | monetary | — | active |
 | `1limburg.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `3fm.nl` | — | recognition | — | expired |
-| `4daagse.nl` | — | — | — | active |
+| `4daagse.nl` | — | monetary | — | active |
 | `achmea.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `acm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | active |
@@ -87,6 +87,7 @@
 | `cbs.nl` | [policy](https://www.cbs.nl/nl-nl/over-ons/website/responsible-disclosure) | — | — | active |
 | `cda.nl` | — | — | — | active |
 | `centraalbeheer.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
+| `circuitzandvoort.nl` | [policy](https://www.onyourmarks.agency/security-policy/) | monetary | — | active |
 | `cito.nl` | [policy](https://cito.nl/over-cito/contact/responsible-disclosure/) | recognition | yes | expired |
 | `ciz.nl` | — | — | — | active |
 | `cjib.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -161,6 +162,7 @@
 | `fietsersbond.nl` | [policy](https://level-level.com/responsible-disclosure/) | monetary | yes | expired |
 | `filmfestival.nl` | — | — | — | active |
 | `filmkrant.nl` | — | — | — | active |
+| `firda.nl` | — | — | — | expired |
 | `fletcher.nl` | — | — | — | active |
 | `flevoland.nl` | [policy](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) | monetary | yes | active |
 | `fme.nl` | — | — | — | active |
@@ -329,6 +331,7 @@
 | `notaris.nl` | [policy](https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons) | recognition | yes | active |
 | `npo.nl` | — | recognition | — | expired |
 | `npo3fm.nl` | — | recognition | — | expired |
+| `npoklassiek.nl` | — | recognition | — | expired |
 | `nporadio1.nl` | — | recognition | — | expired |
 | `nporadio2.nl` | — | recognition | — | expired |
 | `nporadio4.nl` | — | recognition | — | expired |
@@ -375,6 +378,7 @@
 | `pixelbar.nl` | [policy](https://pixelbar.nl/responsibledisclosure/) | — | — | retired |
 | `politie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `pricewise.nl` | — | — | — | active |
+| `primera.nl` | — | — | — | active |
 | `prorail.nl` | [policy](https://www.prorail.nl/responsible-disclosure) | — | yes | active |
 | `provincie-utrecht.nl` | — | — | — | active |
 | `psv.nl` | — | — | — | active |

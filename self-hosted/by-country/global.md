@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,538 programs.
+3,539 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -897,6 +897,7 @@
 | `ejfoundation.org` | [policy](https://ejfoundation.org/security-policy) | recognition | — | active |
 | `ekonty.com` | — | — | — | active |
 | `eksisozluk.com` | — | — | — | retired |
+| `elasticpath.com` | [policy](https://www.elasticpath.com/security-policy.html) | — | — | active |
 | `electroneek.com` | [policy](https://electroneek.com/security/) | — | yes | active |
 | `electronicintifada.net` | — | — | — | expired |
 | `element.io` | [policy](https://element.io/security/security-disclosure-policy/) | recognition | — | expired |
@@ -1115,7 +1116,7 @@
 | `fossil.com` | — | — | — | active |
 | `fosters.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `fotmob.com` | — | — | — | active |
-| `foundation.xyz` | [policy](https://foundation.xyz/responsible-disclosure) | monetary | yes | retired |
+| `foundation.xyz` | [policy](https://foundation.xyz/responsible-disclosure) | monetary | yes | active |
 | `fountain.com` | — | recognition | — | active |
 | `foursquare.com` | [policy](https://app.foursquare.com/about/security) | recognition | — | retired |
 | `fox-it.com` | [policy](https://www.nccgroup.com/us/vulnerability-disclosure-policy/) | monetary | yes | active |
@@ -1354,7 +1355,7 @@
 | `hawaiianairlines.com` | [policy](https://www.alaskaair.com/content/about-us/site-info/report-site-security-issues) | — | — | active |
 | `hawksley.dev` | — | — | — | active |
 | `haydenjames.io` | — | — | — | active |
-| `hcahealthcare.com` | [policy](https://www.hcahealthcare.com/legal/responsible-disclosure) | — | — | active |
+| `hcahealthcare.com` | [policy](https://www.hcahealthcare.com/legal/responsible-disclosure) | — | — | retired |
 | `hcalory.com` | [policy](https://hcalory.com/pages/security?srsltid=AYCX9vKcubNAu0cRfhgTIAdHVFzD36bV9KZrL586LmCob0aH6CwAn7IZ) | monetary | yes | retired |
 | `hckrt.com` | [policy](https://www.hckrt.com/Catalog/Program?alias=hackrate) | — | — | active |
 | `headspin.io` | [policy](https://www.headspin.io/cvd-policy) | — | yes | active |
@@ -1718,7 +1719,7 @@
 | `ksb.com` | [policy](https://www.ksb.com/en-global/product-security) | — | — | active |
 | `ksl.com` | — | — | — | expired |
 | `kubernetes.io` | [policy](https://github.com/kubernetes/website/blob/main/SECURITY.md) | — | — | active |
-| `kubota.com` | — | — | — | active |
+| `kubota.com` | [policy](https://www.kubota.com/products/psirt/data/policy.pdf) | monetary | — | active |
 | `kununu.com` | [policy](https://www.kununu.com/.well-known/rfc-2350.txt) | — | — | retired |
 | `kytta.dev` | — | — | — | retired |
 | `labathena.com` | [policy](https://labathena.com/security-center) | — | — | retired |
@@ -1743,7 +1744,7 @@
 | `leanin.org` | — | — | — | active |
 | `leanix.net` | — | — | — | expired |
 | `leaseweb.com` | [policy](https://www.leaseweb.com/en/about-us/security-certifications/responsible-disclosure) | monetary | — | retired |
-| `lecturio.com` | [policy](https://www.lecturio.com/vulnerability-disclosure) | monetary | yes | active |
+| `lecturio.com` | [policy](https://www.lecturio.com/vulnerability-disclosure) | monetary | yes | retired |
 | `legacy.com` | — | — | — | active |
 | `legalweb.io` | — | — | — | active |
 | `lego.com` | [policy](https://www.lego.com/legal/notices-and-policies/responsible-disclosure-policy/) | monetary | — | active |
@@ -1778,7 +1779,7 @@
 | `linustechtips.com` | — | — | — | active |
 | `linuxblog.io` | — | — | — | active |
 | `linuxserver.io` | [policy](https://github.com/linuxserver/.github/blob/main/SECURITY.md) | — | yes | active |
-| `lioness.io` | [policy](https://lioness.io/pages/security) | monetary | — | retired |
+| `lioness.io` | [policy](https://lioness.io/pages/security) | — | — | active |
 | `liora.io` | — | — | — | active |
 | `liquidweb.com` | [policy](https://www.liquidweb.com/policies/bug-bounty-program/) | monetary | — | retired |
 | `lisk.io` | [policy](https://lisk.com/legal/privacy/) | monetary | yes | active |
@@ -1905,7 +1906,7 @@
 | `meowwolf.com` | — | — | — | active |
 | `mercedes-amg.com` | [policy](https://www.mercedes-benz.com/en/whitehat/) | — | — | retired |
 | `mercedes-benz.com` | [policy](https://www.mercedes-benz.com/en/whitehat/) | — | — | active |
-| `mercor.com` | — | — | — | active |
+| `mercor.com` | — | — | — | retired |
 | `merkle.com` | [policy](https://www.merkle.com/en/disclosure-policy.html) | — | — | retired |
 | `merkleinc.com` | [policy](https://www.merkle.com/en/disclosure-policy.html) | recognition | — | retired |
 | `merriam-webster.com` | — | — | — | active |
@@ -2819,7 +2820,7 @@
 | `skillshare.com` | — | — | — | expired |
 | `skinceuticals.com` | — | recognition | — | active |
 | `skipso.com` | [policy](https://www.skipso.com/responsible-disclosure) | recognition | — | retired |
-| `skribble.com` | [policy](https://www.skribble.com/security/disclosure) | recognition | — | active |
+| `skribble.com` | [policy](https://www.skribble.com/security/disclosure) | monetary | — | active |
 | `skyglass.io` | — | — | — | expired |
 | `skylight.digital` | [policy](https://skylight.digital/company/policies/vulnerability-disclosure/) | — | — | retired |
 | `skylinewebcams.com` | — | — | — | active |
