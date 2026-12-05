@@ -1,6 +1,6 @@
 # Platform-hosted programs — CH
 
-72 programs.
+74 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -25,11 +25,12 @@
 | `chgemeinden.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | active |
 | `derbund.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
 | `ebill.ch` | — | monetary | — | expired |
-| `energieschweiz.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | recognition | yes | active |
+| `energieschweiz.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
 | `ewb.ch` | — | — | — | active |
 | `fait.ch` | [policy](https://hackerone.com/nextcloud) | — | — | active |
 | `fr.airbnb.ch` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
 | `fuw.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
+| `ge.ch` | [policy](https://app.bugbounty.ch/public/engagement/details/677a659f-ae2d-433c-a533-a320dc2616c6) | — | — | active |
 | `indeed.ch` | [policy](https://www.indeed.com/legal?hl=en&from=gnav-homepage#ivrp) | monetary | — | retired |
 | `infomaniak.ch` | [policy](https://infomaniak.vulnerability-disclosure.com) | — | — | active |
 | `jugendundsport.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
@@ -46,6 +47,7 @@
 | `mobiliare.ch` | — | — | — | active |
 | `mobiliere.ch` | — | — | — | active |
 | `momondo.ch` | [policy](https://www.kayak.com/security/) | monetary | — | active |
+| `naz.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | monetary | — | expired |
 | `onedoc.ch` | — | monetary | — | active |
 | `puzzle.ch` | [policy](https://app.bugbounty.ch/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624) | — | — | active |
 | `raiffeisen.ch` | [policy](https://gobugfree.com/programs/raiffeisen-bb) | monetary | — | active |
@@ -56,8 +58,8 @@
 | `sixt.ch` | [policy](https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report) | — | — | active |
 | `sozialesicherheit.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | monetary | — | active |
 | `spiez.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | active |
-| `suisseenergie.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | recognition | yes | active |
-| `svizzeraenergia.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | recognition | yes | active |
+| `suisseenergie.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
+| `svizzeraenergia.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
 | `swissbankers.ch` | — | monetary | — | active |
 | `swissmedic.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | recognition | yes | retired |
 | `swissmint.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |

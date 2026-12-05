@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-522 programs.
+523 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@
 | `a7.de` | [policy](https://a7.de/wiki/security-txt/) | — | — | active |
 | `aachen.de` | — | — | — | active |
 | `abendblatt.de` | — | — | — | active |
-| `abgeordnetenwatch.de` | — | — | — | retired |
+| `abgeordnetenwatch.de` | — | — | — | active |
 | `aboutyou.de` | — | monetary | — | active |
 | `activemind.de` | [policy](https://www.activemind.de/security-policy) | — | yes | active |
 | `adesso.de` | — | — | — | active |
@@ -315,6 +315,7 @@
 | `mvv.de` | — | — | — | active |
 | `my-hammer.de` | — | — | — | expired |
 | `mydays.de` | [policy](https://public-jsmd.s3.eu-central-1.amazonaws.com/Bug-Bounty-Policy-1.3.pdf) | monetary | — | active |
+| `ndr.de` | [policy](https://www.ndr.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `neoshare.de` | [policy](https://www.neoshare.com/responsible-disclosure-program) | recognition | — | active |
 | `netto-online.de` | — | — | — | active |
 | `neuepresse.de` | — | — | — | active |

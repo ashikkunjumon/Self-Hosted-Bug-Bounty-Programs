@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-72 programs.
+73 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@
 | `defenseromania.ro` | — | recognition | — | active |
 | `dictie.ro` | — | — | — | active |
 | `dm.ro` | — | — | — | active |
-| `doctorulzilei.ro` | [policy](https://doctorulzilei.ro/security-policy) | — | — | active |
+| `doctorulzilei.ro` | [policy](https://doctorulzilei.ro/security-policy) | — | — | retired |
 | `ediconnect.ro` | [policy](https://www.ediconnect.ro/contact) | — | — | active |
 | `ejobs.ro` | — | — | — | active |
 | `eon.ro` | — | — | — | active |
@@ -60,6 +60,7 @@
 | `peles.ro` | — | — | — | active |
 | `petrom.ro` | — | — | — | active |
 | `pluxee.ro` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
+| `politiadefrontiera.ro` | — | — | — | active |
 | `posturi.gov.ro` | — | — | — | active |
 | `rompetrol.ro` | — | — | — | active |
 | `senat.ro` | [policy](https://www.senat.ro/juridic.aspx) | — | — | active |

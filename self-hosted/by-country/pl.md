@@ -24,7 +24,7 @@
 | `businessinsider.com.pl` | — | — | — | active |
 | `busko.pl` | — | — | — | active |
 | `carrefour.pl` | [policy](https://carrefour.com/disclosure) | — | — | active |
-| `cdrinfo.pl` | — | — | — | active |
+| `cdrinfo.pl` | — | — | — | retired |
 | `ceneo.pl` | — | — | — | expired |
 | `ceo.com.pl` | — | — | — | active |
 | `cert.pl` | [policy](https://hack.cert.pl/) | monetary | — | active |

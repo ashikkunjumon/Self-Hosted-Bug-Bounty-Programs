@@ -69,7 +69,7 @@
 | `botkyrka.se` | — | — | — | active |
 | `boxer.se` | — | — | — | active |
 | `bra.se` | — | — | — | active |
-| `bring.se` | — | — | — | retired |
+| `bring.se` | — | — | — | active |
 | `bt.se` | — | — | — | active |
 | `bth.se` | — | — | — | active |
 | `burlov.se` | — | — | — | active |
@@ -212,7 +212,7 @@
 | `internetkunskap.se` | [policy](https://internetstiftelsen.se/en/about-this-website/responsible-disclosure/) | — | — | retired |
 | `internetmedicin.se` | — | — | — | active |
 | `internetmuseum.se` | [policy](https://internetstiftelsen.se/en/about-this-website/responsible-disclosure/) | — | — | expired |
-| `internetstiftelsen.se` | [policy](https://internetstiftelsen.se/en/about-this-website/responsible-disclosure/) | — | — | expired |
+| `internetstiftelsen.se` | [policy](https://internetstiftelsen.se/en/about-this-website/responsible-disclosure/) | — | — | retired |
 | `irf.se` | — | — | — | active |
 | `isof.se` | — | — | — | active |
 | `ivl.se` | — | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-182 programs.
+183 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@
 | `albi.fr` | — | recognition | — | active |
 | `aliceadsl.fr` | — | — | — | active |
 | `alternativesante.fr` | — | — | — | retired |
-| `ancestry.fr` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
+| `ancestry.fr` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
 | `annuaire-mairie.fr` | — | — | — | active |
 | `anpe.fr` | — | recognition | — | active |
 | `aphp.fr` | [policy](https://aphp.fr/security-policy) | — | — | expired |
@@ -94,6 +94,7 @@
 | `kiloutou.fr` | — | — | — | active |
 | `laas.fr` | — | — | — | expired |
 | `labanquepostale.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
+| `lafabriquedunet.fr` | — | — | — | active |
 | `lafranceinsoumise.fr` | — | — | — | expired |
 | `lancome.fr` | — | recognition | — | active |
 | `laposte.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |

@@ -181,7 +181,7 @@
 | `paretosec.no` | — | — | — | active |
 | `pilegrimsleden.no` | [policy](https://www.pilegrimsleden.no/security-policy) | recognition | — | active |
 | `politiet.no` | — | — | — | active |
-| `posten.no` | — | — | — | retired |
+| `posten.no` | — | — | — | active |
 | `poweroffice.no` | — | — | — | active |
 | `prisjakt.no` | — | — | — | expired |
 | `ra.no` | — | — | — | expired |

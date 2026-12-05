@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-171 programs.
+172 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@
 | `billigvvs.dk` | — | — | — | expired |
 | `bold.dk` | — | — | — | active |
 | `boligsiden.dk` | — | — | — | retired |
-| `bring.dk` | — | — | — | retired |
+| `bring.dk` | — | — | — | active |
 | `brk.dk` | — | — | — | expired |
 | `byhistorie.dk` | — | — | — | active |
 | `cochrane.dk` | — | — | — | active |
@@ -94,7 +94,7 @@
 | `jubii.dk` | — | — | — | active |
 | `justitsministeriet.dk` | — | — | — | active |
 | `jv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `kilroy.dk` | — | — | — | active |
+| `kilroy.dk` | — | — | — | retired |
 | `kk.dk` | — | — | — | active |
 | `kobenhavnliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `komplett.dk` | — | — | — | expired |
@@ -153,6 +153,7 @@
 | `spreadshirt.dk` | — | — | — | retired |
 | `stiften.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `strawberry.dk` | — | — | — | expired |
+| `sunweb.dk` | — | — | — | active |
 | `superheltenlegetoej.dk` | — | — | — | active |
 | `supersaas.dk` | [policy](https://www.supersaas.com/info/disclosure_policy) | — | — | active |
 | `sydbank.dk` | — | — | — | active |

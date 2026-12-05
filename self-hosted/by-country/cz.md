@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-409 programs.
+410 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -367,6 +367,7 @@
 | `toprecepty.cz` | — | — | — | active |
 | `trhypraha.cz` | — | — | — | active |
 | `tribune.cz` | — | — | — | active |
+| `trigema.cz` | — | — | — | active |
 | `tul.cz` | — | — | — | active |
 | `turistik.cz` | — | — | — | active |
 | `turris.cz` | — | — | — | active |

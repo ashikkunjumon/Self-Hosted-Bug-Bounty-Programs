@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-519 programs.
+521 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@
 | `123inkt.nl` | [policy](https://www.123inkt.nl/page/responsible_disclosure.html) | monetary | — | active |
 | `1limburg.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `3fm.nl` | — | recognition | — | expired |
-| `4daagse.nl` | — | monetary | — | active |
+| `4daagse.nl` | — | — | — | active |
 | `achmea.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `acm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | active |
@@ -70,6 +70,7 @@
 | `bhic.nl` | [policy](https://www.bhic.nl/over-ons/cookies-en-privacy) | — | — | active |
 | `bibliotheek.nl` | — | — | — | expired |
 | `bigregister.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
+| `bij12.nl` | — | — | — | active |
 | `bit.nl` | [policy](https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure-en) | — | — | active |
 | `bitonic.nl` | [policy](https://bitonic.nl/nl/responsible-disclosure) | recognition | — | retired |
 | `bnr.nl` | [policy](https://fdmg.nl/content/uploads/2021/06/Responsible_Disclosure.pdf) | monetary | — | expired |
@@ -346,7 +347,7 @@
 | `nyenrode.nl` | — | — | — | active |
 | `nza.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `odido.nl` | [policy](https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf) | monetary | — | active |
-| `officielebekendmakingen.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
+| `officielebekendmakingen.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | retired |
 | `ohra.nl` | [policy](https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm) | — | — | active |
 | `olvg.nl` | [policy](https://olvg.nl/.well-known/Policy) | — | — | active |
 | `om.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -369,6 +370,7 @@
 | `oranjefonds.nl` | — | — | — | active |
 | `overheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `paleisamsterdam.nl` | — | — | — | expired |
+| `parktheater.nl` | — | — | — | active |
 | `partijvoordedieren.nl` | [policy](https://www.partijvoordedieren.nl/responsible-disclosure) | — | — | expired |
 | `patientenfederatie.nl` | — | — | — | active |
 | `pay.nl` | [policy](https://www.pay.nl/en/responsible-disclosure) | monetary | — | retired |
@@ -421,7 +423,7 @@
 | `sanquin.nl` | [policy](https://www.z-cert.nl/kwetsbaarheid-melden) | — | — | active |
 | `saxion.nl` | [policy](https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure) | recognition | yes | active |
 | `sc-heerenveen.nl` | — | — | — | active |
-| `schiedam.nl` | [policy](https://www.schiedam.nl/kwetsbaarheid-gemeentelijke-systemen) | swag | — | active |
+| `schiedam.nl` | [policy](https://www.schiedam.nl/kwetsbaarheid-gemeentelijke-systemen) | — | yes | active |
 | `schiphol.nl` | [policy](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/) | recognition | — | active |
 | `schooltv.nl` | — | — | — | expired |
 | `scp.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |

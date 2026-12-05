@@ -19,7 +19,7 @@
 | `michelin.co.jp` | — | — | — | active |
 | `mitsubishielectric.co.jp` | [policy](https://www.mitsubishielectric.co.jp/psirt/policy/index.html) | — | — | active |
 | `movabletype.jp` | — | — | — | active |
-| `onecareer.jp` | — | recognition | — | expired |
+| `onecareer.jp` | — | recognition | — | retired |
 | `sakura.ad.jp` | — | — | — | active |
 | `shop-pro.jp` | [policy](https://pepabo.com/contact/vulnerability-reporting/) | monetary | yes | active |
 | `sixapart.jp` | — | — | — | active |
