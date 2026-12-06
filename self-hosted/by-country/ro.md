@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-73 programs.
+74 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@
 | `fortuna-casino.ro` | — | — | — | expired |
 | `galantom.ro` | — | — | — | active |
 | `glami.ro` | — | monetary | — | active |
+| `gorgova.ro` | — | — | — | active |
 | `hornbach.ro` | — | — | — | active |
 | `imobiliare.ro` | — | — | — | active |
 | `infomusic.ro` | — | recognition | — | active |

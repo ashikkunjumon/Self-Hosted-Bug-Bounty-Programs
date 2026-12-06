@@ -9,5 +9,5 @@
 | `kelashack.id` | [policy](https://kelashack.id/vulnerability-disclosure-program) | monetary | — | retired |
 | `kredivo.id` | [policy](https://kredivo.id/en/bug-bounty.html) | monetary | yes | retired |
 | `kynekt.id` | [policy](https://kynekt.id/vulnerability/) | recognition | yes | active |
-| `myinternship.id` | [policy](https://myinternship.id/security-policy) | — | — | active |
+| `myinternship.id` | [policy](https://myinternship.id/security-policy) | — | yes | active |
 | `tangerangselatankota.go.id` | [policy](https://bounty.tangerangselatankota.go.id/) | monetary | — | retired |

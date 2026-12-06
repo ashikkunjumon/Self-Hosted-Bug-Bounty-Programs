@@ -14,7 +14,7 @@
 | `capterra.in` | — | — | — | active |
 | `cleartax.in` | — | — | — | active |
 | `cuh.ac.in` | [policy](https://www.cuh.ac.in/uploads/policies/Clean_ICT_POLICY%5B1%5D.pdf) | — | — | active |
-| `daad.in` | — | — | — | active |
+| `daad.in` | — | — | — | retired |
 | `droom.in` | [policy](https://droom.in/bugbounty) | monetary | — | retired |
 | `enj.in` | [policy](https://enj.in/security) | — | — | active |
 | `expedia.co.in` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |

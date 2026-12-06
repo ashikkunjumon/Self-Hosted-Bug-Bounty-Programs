@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-446 programs.
+450 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@
 | `apfelkiste.ch` | — | — | — | active |
 | `aqua-spa-resorts.ch` | — | — | — | active |
 | `aquaspa.ch` | — | — | — | active |
+| `arbon.ch` | — | — | — | active |
 | `arcinfo.ch` | — | — | — | active |
 | `argovia.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `asa.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
@@ -82,6 +83,7 @@
 | `digitale-gesellschaft.ch` | — | — | — | active |
 | `digitec.ch` | [policy](https://www.digitec.ch/security) | — | yes | active |
 | `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
+| `dnip.ch` | — | — | — | active |
 | `doitgarden.ch` | — | — | — | active |
 | `dq-solutions.ch` | — | — | — | active |
 | `drs.ch` | — | — | — | expired |
@@ -425,6 +427,8 @@
 | `vermoegenszentrum.ch` | — | — | — | active |
 | `vernier.ch` | — | — | — | active |
 | `victorinox.ch` | — | — | — | active |
+| `ville-ge.ch` | — | — | — | active |
+| `ville-geneve.ch` | — | — | — | active |
 | `visana.ch` | — | — | — | active |
 | `viseca.ch` | [policy](https://www.viseca-payment.ch/vulnerability-disclosure) | monetary | yes | active |
 | `vital-it.ch` | — | — | — | expired |

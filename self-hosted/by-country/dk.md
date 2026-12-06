@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-172 programs.
+173 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | `aarhusmotion.dk` | [policy](https://bbtiming.com/page/vulnerability-policy) | — | yes | active |
 | `aes.dk` | — | — | — | active |
 | `aktuelnaturvidenskab.dk` | — | — | — | active |
+| `al-bank.dk` | [policy](https://www.al-bank.dk/security-policy.html) | — | — | expired |
 | `alexandra.dk` | — | — | — | active |
 | `amagerliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `amtsavisen.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
@@ -16,7 +17,7 @@
 | `asb.dk` | — | — | — | active |
 | `au.dk` | — | — | — | active |
 | `avisendanmark.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `bauhaus.dk` | — | — | — | active |
+| `bauhaus.dk` | — | — | — | retired |
 | `bdo.dk` | — | — | — | expired |
 | `bilbasen.dk` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | active |
 | `billedbladet.dk` | — | — | — | expired |
@@ -171,7 +172,7 @@
 | `vafo.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `version2.dk` | — | — | — | active |
 | `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
-| `viborg.dk` | — | — | — | active |
+| `viborg.dk` | — | — | — | retired |
 | `vielskerserier.dk` | — | — | — | expired |
 | `wannafind.dk` | — | — | — | active |
 | `williamdam.dk` | — | recognition | — | retired |

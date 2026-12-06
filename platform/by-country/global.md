@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-647 programs.
+649 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@
 | `allegion.com` | [policy](https://trust.allegion.com/) | — | — | active |
 | `alllaw.com` | — | — | — | active |
 | `allrecipes.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
+| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | retired |
 | `alphabet.com` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `amazon.com` | [policy](https://hackerone.com/amazonvrp) | — | — | active |
 | `amazonaws.com` | [policy](https://vdp.aws.security/) | — | — | active |
@@ -350,6 +350,7 @@
 | `medscape.com` | — | — | — | active |
 | `medscape.org` | — | — | — | active |
 | `medterms.com` | — | — | — | active |
+| `metricool.com` | [policy](https://app.intigriti.com/programs/metricool/metricoolvdp) | monetary | — | active |
 | `midwestliving.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `mixpanel.com` | [policy](https://hackerone.com/mixpanel) | recognition | — | active |
 | `mnn.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -579,6 +580,7 @@
 | `udall.gov` | [policy](https://www.udall.gov/vulnerability-disclosure-policy) | monetary | — | retired |
 | `ui.com` | [policy](https://ui.com/security/) | monetary | — | active |
 | `uipath.com` | [policy](https://hackerone.com/uipath) | — | — | active |
+| `uk.linkedin.com` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
 | `ukg.com` | [policy](https://hackerone.com/ukg_vdp) | — | — | active |
 | `ultimateears.com` | [policy](https://hackerone.com/logitech) | — | — | active |
 | `unesco.org` | [policy](https://www.unesco.org/en/vulnerability-disclosure) | recognition | — | retired |

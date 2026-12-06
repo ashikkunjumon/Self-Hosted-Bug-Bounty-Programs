@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-521 programs.
+524 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@
 | `debalie.nl` | — | — | — | active |
 | `decathlon.nl` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `decorrespondent.nl` | — | — | — | active |
-| `dedoelen.nl` | — | — | — | active |
+| `dedoelen.nl` | — | — | — | retired |
 | `defensie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `degiro.nl` | [policy](https://www.flatexdegiro.com/security) | — | — | active |
 | `delft.nl` | — | — | — | active |
@@ -193,6 +193,7 @@
 | `hccnet.nl` | — | — | — | expired |
 | `heerlen.nl` | [policy](https://www.heerlen.nl/coordinated-vulnerability-disclosure) | — | — | active |
 | `helmond.nl` | — | — | — | expired |
+| `hengelo.nl` | [policy](https://www.hengelo.nl/kwetsbaarheid-melden-cvd) | — | — | active |
 | `hersenstichting.nl` | — | — | — | active |
 | `hetcak.nl` | [policy](https://www.hetcak.nl/kwetsbare-plek-ontdekt/) | — | yes | active |
 | `hetnatuurhistorisch.nl` | — | — | — | active |
@@ -228,6 +229,7 @@
 | `interpolis.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `intratuin.nl` | — | — | — | active |
 | `iphoned.nl` | — | — | — | active |
+| `iplo.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `iss.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | active |
 | `it-notaris.nl` | [policy](https://it-notaris.nl/responsible-disclosure/) | recognition | yes | retired |
 | `iucn.nl` | — | — | — | active |
@@ -427,6 +429,7 @@
 | `schiphol.nl` | [policy](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/) | recognition | — | active |
 | `schooltv.nl` | — | — | — | expired |
 | `scp.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
+| `sgp.nl` | — | — | — | active |
 | `sheerenloo.nl` | [policy](https://www.sheerenloo.nl/over-de-website/coordinated-vulnerability-disclosure) | recognition | — | active |
 | `sidn.nl` | [policy](https://www.sidn.nl/cybersecurity/beveiligingslek-melden) | — | — | active |
 | `sitearchief.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |

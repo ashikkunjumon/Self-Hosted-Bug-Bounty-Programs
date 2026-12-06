@@ -52,7 +52,7 @@
 | `granado.com.br` | — | — | — | active |
 | `grancursosonline.com.br` | — | — | — | active |
 | `guiadopc.com.br` | — | — | — | active |
-| `hallbook.com.br` | [policy](https://hallbook.com.br/static/terms) | — | — | active |
+| `hallbook.com.br` | [policy](https://hallbook.com.br/static/terms) | — | — | expired |
 | `hilab.com.br` | — | — | — | expired |
 | `hubsoft.com.br` | [policy](https://hubsoft.io/politica-de-privacidade/) | — | — | active |
 | `idinheiro.com.br` | [policy](https://www.idinheiro.com.br/politica-de-privacidade/) | — | — | active |

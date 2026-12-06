@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-523 programs.
+524 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@
 | `arbeitsagentur.de` | — | — | — | active |
 | `ard.de` | [policy](https://www.ard.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `ardaudiothek.de` | — | — | — | expired |
+| `ardmediathek.de` | — | — | — | expired |
 | `ardsounds.de` | — | — | — | expired |
 | `aubi-plus.de` | — | — | — | active |
 | `augsburg.de` | — | — | — | active |
@@ -96,7 +97,7 @@
 | `creditreform.de` | — | — | — | active |
 | `ct.de` | [policy](https://heise.de/-7513540) | monetary | — | active |
 | `cure53.de` | — | recognition | — | active |
-| `daad.de` | — | — | — | active |
+| `daad.de` | — | — | — | retired |
 | `darmstadt.de` | — | — | — | active |
 | `dasauge.de` | — | — | — | retired |
 | `dasding.de` | — | — | — | active |
@@ -143,7 +144,7 @@
 | `ekomi.de` | — | — | — | active |
 | `elektronikpraxis.de` | — | — | — | expired |
 | `eon.de` | — | — | — | active |
-| `erasmusplus.de` | — | — | — | active |
+| `erasmusplus.de` | — | — | — | retired |
 | `esslingen.de` | — | — | — | active |
 | `eventim-inhouse.de` | — | — | — | active |
 | `eventim.de` | — | — | — | active |
@@ -414,7 +415,7 @@
 | `stadtlindau.de` | — | — | — | active |
 | `statistikportal.de` | — | — | — | active |
 | `strato.de` | [policy](https://www.strato.de/it-security) | monetary | — | active |
-| `study-in-germany.de` | — | — | — | active |
+| `study-in-germany.de` | — | — | — | retired |
 | `stuttgart.de` | — | — | — | active |
 | `stylight.de` | — | recognition | — | retired |
 | `suchhelden.de` | — | — | — | active |

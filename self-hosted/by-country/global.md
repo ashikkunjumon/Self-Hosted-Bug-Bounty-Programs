@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,544 programs.
+3,549 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -480,7 +480,7 @@
 | `checkpoint.com` | [policy](https://www.checkpoint.com/vulnerability-disclosure-policy/) | monetary | — | active |
 | `chemistryviews.org` | — | — | — | active |
 | `chemrxiv.org` | — | — | — | active |
-| `chess.com` | — | — | — | active |
+| `chess.com` | — | — | — | retired |
 | `chewy.com` | — | — | — | expired |
 | `chieftain.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `chipolo.net` | [policy](https://chipolo.net/security) | — | yes | active |
@@ -880,6 +880,7 @@
 | `ecommercenews.eu` | — | — | — | active |
 | `ecomverify.com` | [policy](https://ecomverify.com/en/seguridad.php) | recognition | — | retired |
 | `economictimes.com` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
+| `economictimes.indiatimes.com` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
 | `ecosia.org` | [policy](https://support.ecosia.org/article/960-vulnerability-disclosure-policy) | — | yes | active |
 | `ecovacs.com` | [policy](https://security.ecovacs.cn/en/p/rating-standards) | monetary | — | active |
 | `ed.link` | [policy](https://ed.link/docs/legal/bug-bounty-program) | monetary | — | retired |
@@ -1548,6 +1549,7 @@
 | `inveya.com` | [policy](https://www.inveya.com/security/) | recognition | yes | active |
 | `invicti.com` | — | — | — | active |
 | `iocto.com` | [policy](https://iocto.com/en/report-a-vulnerability/) | — | — | retired |
+| `iohk.io` | — | — | — | active |
 | `ionic.io` | [policy](https://success.outsystems.com/Support/Security/Vulnerabilities) | — | — | expired |
 | `ionicframework.com` | [policy](https://success.outsystems.com/Support/Security/Vulnerabilities) | — | — | expired |
 | `ionos.com` | [policy](https://www.ionos.com/it-security) | — | — | expired |
@@ -2084,7 +2086,7 @@
 | `newsherald.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `newsleader.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `newsreview.com` | — | — | — | retired |
-| `newtek.com` | [policy](https://www.vizrt.com/legal/vulnerability-disclosure-policy/) | — | — | active |
+| `newtek.com` | [policy](https://www.vizrt.com/legal/vulnerability-disclosure-policy/) | — | — | retired |
 | `nexthink.com` | [policy](https://www.nexthink.com/responsible-disclosure-policy/) | — | yes | active |
 | `nextinpact.com` | — | — | — | active |
 | `ngrok.com` | [policy](https://ngrok.com/security) | monetary | — | active |
@@ -2433,6 +2435,7 @@
 | `polestar.com` | [policy](https://www.polestar.com/global/vulnerability-disclosure/) | recognition | — | active |
 | `policylibrary.gatech.edu` | [policy](https://policylibrary.gatech.edu/information-technology/responsible-disclosure-policy) | — | yes | retired |
 | `politybooks.com` | — | — | — | active |
+| `polymail.io` | [policy](https://help.polymail.io/help/vulnerability-disclosure-program) | — | yes | active |
 | `pon-cat.com` | [policy](https://www.zeppelin.com/de/en/security-disclosure/) | — | yes | active |
 | `ponant.com` | — | — | — | active |
 | `poplico.com` | [policy](https://assoconnect.notion.site/Vulnerability-Reward-Policy-67c26374d35e47cc969121e14bc05e87) | — | — | active |
@@ -2843,6 +2846,7 @@
 | `smarttech-tv.com` | [policy](https://www.smarttech-tv.com/coordinated-vulnerability-disclosure-statement) | recognition | — | retired |
 | `snapdeploy.dev` | [policy](https://snapdeploy.dev/blog/bug-bounty-rewards-report-issues) | monetary | — | retired |
 | `snf.org` | — | — | — | active |
+| `snom.com` | [policy](https://www.snom.com/en/security/vulnerability-disclosure-policy/) | — | yes | active |
 | `snov.io` | — | — | — | active |
 | `snowplow.io` | [policy](https://snowplow.io/vulnerability-disclosure-program) | monetary | — | active |
 | `snowplowanalytics.com` | [policy](https://snowplow.io/vulnerability-disclosure-program) | monetary | — | active |
@@ -3100,7 +3104,7 @@
 | `threatdown.com` | [policy](https://www.threatdown.com/coordinated-vulnerability-disclosure-program/) | monetary | — | active |
 | `thrivecart.com` | [policy](https://thrivecart.com/security) | monetary | — | active |
 | `thuiswinkel.org` | — | — | — | expired |
-| `ti.com` | [policy](https://www.ti.com/support-quality/quality-policies-procedures/report-product-security-vulnerabilities.html) | — | — | active |
+| `ti.com` | [policy](https://www.ti.com/support-quality/quality-policies-procedures/report-product-security-vulnerabilities.html) | monetary | — | active |
 | `tib.eu` | — | — | — | active |
 | `tibco.com` | [policy](https://www.tibco.com/security/vulnerability-disclosure-policy) | — | — | retired |
 | `ticketmatic.com` | — | — | — | active |
@@ -3108,7 +3112,7 @@
 | `tickettailor.com` | [policy](https://drive.google.com/file/d/1lt_cdi1xVoRBXVvY6T470n8T5RJbCyo8/view) | monetary | — | active |
 | `tickin.pro` | [policy](https://tickin.pro/security/disclosure) | — | yes | active |
 | `tidal.com` | — | — | — | active |
-| `tidalcyber.com` | [policy](https://www.tidalcyber.com/vulnerability-reporting-policy) | — | — | active |
+| `tidalcyber.com` | [policy](https://www.tidalcyber.com/vulnerability-reporting-policy) | — | — | retired |
 | `tide.com` | — | — | — | active |
 | `tidelift.com` | [policy](https://tidelift.com/security) | — | — | active |
 | `tidepool.org` | [policy](https://developer.tidepool.org/responsible-disclosure/) | monetary | yes | active |
@@ -3226,6 +3230,7 @@
 | `ubuntu-it.org` | — | recognition | — | active |
 | `ubuntu.com` | [policy](https://ubuntu.com/security/disclosure-policy) | monetary | yes | retired |
 | `uchicagomedicine.org` | — | — | — | active |
+| `udisc.com` | — | — | — | active |
 | `ugg.com` | — | — | — | expired |
 | `uit.stanford.edu` | [policy](https://uit.stanford.edu/security/report-incident) | monetary | — | retired |
 | `ukcop26.org` | [policy](https://vulnerability-reporting.service.security.gov.uk) | recognition | — | active |
@@ -3234,7 +3239,7 @@
 | `ultrakust.com` | [policy](https://www.ultrakust.com/security-policy.html) | — | — | active |
 | `umantis.com` | — | — | — | active |
 | `umbraco.com` | [policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/) | — | — | active |
-| `umg.eu` | [policy](https://uni-goettingen.de/de/document/download/1735dab2dd9867495a264f2f1a9e04fe.pdf/Informationssicherheitsrichtlinie.pdf) | monetary | — | active |
+| `umg.eu` | [policy](https://uni-goettingen.de/de/document/download/1735dab2dd9867495a264f2f1a9e04fe.pdf/Informationssicherheitsrichtlinie.pdf) | — | — | active |
 | `umms.org` | — | — | — | active |
 | `umweltinstitut.org` | — | — | — | active |
 | `un.org` | [policy](https://unite.un.org/en/un-information-security-hall-fame) | recognition | — | retired |

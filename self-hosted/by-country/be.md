@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-320 programs.
+321 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -114,7 +114,7 @@
 | `gettyimages.be` | — | — | — | retired |
 | `gezinsbond.be` | — | — | — | active |
 | `glassdoor.be` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
-| `goed.be` | [policy](https://www.goed.be/nl/algemene-voorwaarden/security) | — | yes | active |
+| `goed.be` | [policy](https://www.goed.be/nl/algemene-voorwaarden/security) | monetary | — | active |
 | `gratoramacasino.be` | — | — | — | active |
 | `grez-doiceau.be` | — | — | — | active |
 | `grimbergen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -241,6 +241,7 @@
 | `secudoc.be` | [policy](https://www.secudoc.nl/security-policy-for-secudoc) | recognition | — | active |
 | `sentra.be` | — | — | — | active |
 | `sidem.be` | — | — | — | expired |
+| `sint-gillis-waas.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `sint-laureins.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `sint-lievens-houtem.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `sint-pieters-leeuw.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
