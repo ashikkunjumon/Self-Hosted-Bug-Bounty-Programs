@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-524 programs.
+527 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -204,6 +204,7 @@
 | `gruene-bundestag.de` | — | — | — | active |
 | `gsi.de` | — | — | — | expired |
 | `gwdg.de` | — | — | — | active |
+| `h-brs.de` | — | — | — | active |
 | `hagebau.de` | — | — | — | active |
 | `hannover-airport.de` | — | — | — | active |
 | `hansemerkur.de` | — | — | — | active |
@@ -309,6 +310,7 @@
 | `mittelbayerische.de` | — | — | — | active |
 | `mittwald.de` | — | — | — | active |
 | `mobile.de` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
+| `monde-diplomatique.de` | — | — | — | active |
 | `morgenpost.de` | — | — | — | active |
 | `mtu.de` | [policy](https://www.mtu.de/it-security/) | — | — | active |
 | `muenchen.de` | — | — | — | active |
@@ -332,6 +334,7 @@
 | `nwzonline.de` | — | — | — | active |
 | `oberhausen.de` | [policy](https://www.oberhausen.de/vdp) | — | — | active |
 | `oekolandbau.de` | — | — | — | active |
+| `ohb.de` | — | — | — | active |
 | `op-marburg.de` | — | — | — | active |
 | `opencode.de` | — | — | — | retired |
 | `openjur.de` | — | — | — | active |

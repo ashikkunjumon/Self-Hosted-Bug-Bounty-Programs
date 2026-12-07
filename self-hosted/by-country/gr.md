@@ -1,6 +1,6 @@
 # Self-hosted programs — GR
 
-32 programs.
+33 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | `bestprice.gr` | — | — | — | active |
 | `businessvoice.gr` | — | — | — | active |
 | `cityofathens.gr` | — | — | — | active |
+| `dithepi.gr` | — | — | — | active |
 | `emathisi.gr` | [policy](https://docs.moodle.org/dev/Moodle_security_procedures) | recognition | — | expired |
 | `emea.gr` | — | — | — | active |
 | `epikaira.gr` | — | — | — | active |

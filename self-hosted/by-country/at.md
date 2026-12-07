@@ -1,6 +1,6 @@
 # Self-hosted programs — AT
 
-173 programs.
+174 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@
 | `inos.at` | — | — | — | expired |
 | `ionos.at` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `iqoqi.at` | — | — | — | active |
+| `jku.at` | — | — | — | active |
 | `jobs.at` | — | — | — | active |
 | `jochen-schweizer.at` | [policy](https://public-jsmd.s3.eu-central-1.amazonaws.com/Bug-Bounty-Policy-1.3.pdf) | monetary | — | active |
 | `karl-voit.at` | — | — | — | active |
@@ -96,7 +97,7 @@
 | `linzag.at` | — | — | — | active |
 | `lions.at` | — | — | — | active |
 | `lionshome.at` | — | — | — | retired |
-| `lknoe.at` | [policy](https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt) | — | — | active |
+| `lknoe.at` | [policy](https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt) | — | — | retired |
 | `lotterien.at` | [policy](https://www.lotterien.at/responsible-disclosure-1-1) | — | — | retired |
 | `meindm.at` | — | — | — | active |
 | `metro.at` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |

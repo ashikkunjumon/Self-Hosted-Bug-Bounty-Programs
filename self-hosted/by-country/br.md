@@ -12,7 +12,7 @@
 | `agricultura.gov.br` | [policy](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/politica-de-seguranca-da-informacao-e-comunicacao-posic) | — | — | active |
 | `averdade.org.br` | — | — | — | active |
 | `b3.com.br` | — | — | — | active |
-| `bancobs2.com.br` | — | — | — | active |
+| `bancobs2.com.br` | — | — | — | expired |
 | `bcb.gov.br` | — | recognition | — | active |
 | `bitrix24.com.br` | — | — | — | active |
 | `bnews.com.br` | — | — | — | active |
@@ -29,7 +29,7 @@
 | `confeitariacolombo.com.br` | — | — | — | active |
 | `correiodoestado.com.br` | — | — | — | active |
 | `costanorte.com.br` | — | — | — | active |
-| `cuponeria.com.br` | — | — | — | expired |
+| `cuponeria.com.br` | — | — | — | active |
 | `cvcrm.com.br` | — | — | — | active |
 | `defesa.gov.br` | [policy](https://www.gov.br/defesa/pt-br/arquivos/legislacao/posin-md-2022.pdf) | — | — | retired |
 | `dermaclub.com.br` | — | recognition | — | active |

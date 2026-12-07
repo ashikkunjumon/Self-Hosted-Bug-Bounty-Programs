@@ -1,6 +1,6 @@
 # Platform-hosted programs — NL
 
-40 programs.
+41 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | `hva.nl` | [policy](https://www.hva.nl/praktische-zaken/verantwoorde-openbaarmaking) | recognition | — | retired |
 | `indebuurt.nl` | — | monetary | — | active |
 | `intermediair.nl` | — | monetary | — | active |
+| `kidsweek.nl` | — | monetary | — | active |
 | `libelle.nl` | — | monetary | — | active |
 | `margriet.nl` | — | monetary | — | active |
 | `moneybird.nl` | [policy](https://www.moneybird.nl/security/) | — | — | retired |

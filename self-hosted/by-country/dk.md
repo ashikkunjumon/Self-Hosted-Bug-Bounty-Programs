@@ -56,7 +56,7 @@
 | `emu.dk` | — | — | — | active |
 | `enavn.dk` | — | — | — | active |
 | `eon.dk` | — | — | — | active |
-| `erhvervplus.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
+| `erhvervplus.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
 | `eroguide.dk` | — | — | — | retired |
 | `evermart.dk` | — | — | — | active |
 | `expedia.dk` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |

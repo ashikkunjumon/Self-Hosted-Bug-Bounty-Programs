@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-196 programs.
+197 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -81,6 +81,7 @@
 | `intel.pl` | [policy](https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html) | — | — | active |
 | `jakdojade.pl` | — | — | — | active |
 | `jastrzabpost.pl` | — | — | — | active |
+| `jastrzebie.pl` | — | — | — | active |
 | `kafeteria.pl` | — | — | — | active |
 | `kalbi.pl` | — | — | — | active |
 | `koleo.pl` | — | — | — | expired |

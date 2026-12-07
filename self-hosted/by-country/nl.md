@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-524 programs.
+525 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -38,11 +38,12 @@
 | `antagonist.nl` | [policy](https://www.antagonist.nl/security/) | — | yes | active |
 | `antenna.nl` | — | — | — | active |
 | `anthura.nl` | [policy](https://www.anthura.nl/en/cybersecurity/reporting-a-security-breach) | — | — | expired |
-| `anwb.nl` | [policy](https://www.anwb.nl/meldpunt-kwetsbaarheden) | — | — | active |
+| `anwb.nl` | [policy](https://www.anwb.nl/meldpunt-kwetsbaarheden) | swag | — | active |
 | `anwbcamping.nl` | — | — | — | active |
 | `aob.nl` | [policy](https://hamaka.nl/contact/) | — | — | active |
 | `apeldoorn.nl` | [policy](https://www.apeldoorn.nl/digitale-klokkenluidersregeling-responsible-disclosure) | monetary | yes | active |
 | `apotheek.nl` | — | — | — | active |
+| `appeltern.nl` | — | — | — | expired |
 | `appostel.nl` | [policy](https://appostel.nl/responsible-disclosure/) | — | yes | retired |
 | `arboportaal.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `architectenweb.nl` | — | recognition | — | active |

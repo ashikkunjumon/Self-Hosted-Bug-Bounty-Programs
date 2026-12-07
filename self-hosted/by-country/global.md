@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,549 programs.
+3,556 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -142,7 +142,7 @@
 | `ams-osram.com` | — | — | — | active |
 | `amsterdamumc.org` | [policy](https://www.amsterdamumc.org/en/responsible-disclosure.htm) | — | — | active |
 | `amwater.com` | — | — | — | retired |
-| `analyticsindiamag.com` | — | — | — | active |
+| `analyticsindiamag.com` | — | — | — | retired |
 | `ancestry.com` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
 | `andrewlock.net` | — | — | — | active |
 | `anduril.com` | — | — | — | active |
@@ -667,6 +667,7 @@
 | `cryptonewsz.com` | [policy](https://www.cryptonewsz.com/privacy-policy/) | monetary | — | expired |
 | `cside.com` | [policy](https://cside.com/security) | swag | — | active |
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
+| `ctek.com` | — | — | — | active |
 | `ctftime.org` | — | — | — | active |
 | `cube.dev` | [policy](https://cube.dev/security) | — | — | active |
 | `cube.exchange` | [policy](https://www.cube.exchange/what-is/bug-bounty) | — | — | active |
@@ -890,6 +891,7 @@
 | `education.com` | — | — | — | active |
 | `eff.org` | [policy](https://www.eff.org/security) | monetary | — | retired |
 | `effiliation.com` | — | — | — | active |
+| `efp.org` | — | — | — | active |
 | `egu.eu` | — | — | — | active |
 | `eharmony.com` | — | — | — | active |
 | `ehaweb.org` | — | — | — | expired |
@@ -959,6 +961,7 @@
 | `ernieball.com` | — | — | — | active |
 | `eroticacams.com` | — | — | — | active |
 | `erstegroup.com` | [policy](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) | — | yes | expired |
+| `es-la.facebook.com` | [policy](https://bugbounty.meta.com/) | monetary | — | active |
 | `es.wikipedia.org` | [policy](https://www.mediawiki.org/wiki/Reporting_security_bugs) | recognition | — | active |
 | `esajournals.org` | — | — | — | active |
 | `esea.net` | — | — | — | expired |
@@ -1710,7 +1713,7 @@
 | `koolmesh.com` | [policy](https://koolmesh.com/vulnerability-disclosure-policy/) | — | yes | active |
 | `korben.info` | — | — | — | active |
 | `korewireless.com` | [policy](https://www.korewireless.com/responsible-disclosure-policy/) | monetary | — | retired |
-| `kosli.com` | [policy](https://www.kosli.com/vulnerability-disclosure/) | monetary | yes | retired |
+| `kosli.com` | [policy](https://www.kosli.com/vulnerability-disclosure/) | monetary | yes | active |
 | `kpn.com` | — | monetary | — | active |
 | `kraftheinz.com` | — | — | — | active |
 | `kraftheinzcompany.com` | — | — | — | active |
@@ -2372,6 +2375,7 @@
 | `philo.com` | — | — | — | active |
 | `philpapers.org` | — | recognition | — | active |
 | `phishdestroy.io` | [policy](https://phishdestroy.io/responsible-disclosure) | recognition | yes | active |
+| `phished.io` | [policy](https://security.phished.io/en/#disclosure) | recognition | — | active |
 | `phnompenhpost.com` | — | — | — | active |
 | `phoenixcontact.com` | — | — | — | active |
 | `photodune.net` | [policy](https://www.envato.com/lp/vulnerability-disclosure/) | — | — | active |
@@ -3022,6 +3026,7 @@
 | `taxhawk.com` | [policy](https://www.taxhawk.com/vulnerability-disclosure-policy) | — | — | active |
 | `taxxor.com` | [policy](https://www.taxxor.com/nl/responsible-disclosure) | — | yes | active |
 | `tcelectronic.com` | [policy](https://empowertribe.com/.well-known/security.txt) | recognition | — | active |
+| `tcgdex.dev` | — | — | — | active |
 | `tcl.com` | [policy](https://www.tcl.com/eu/en/legal/vulnerability-disclosure-policy) | — | yes | active |
 | `tcpalm.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `teacherspayteachers.com` | — | — | — | active |
@@ -3182,7 +3187,7 @@
 | `trezor.io` | [policy](https://trezor.io/support/a/how-to-report-a-security-issue) | monetary | — | active |
 | `tribalfootball.com` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `trigger.dev` | [policy](https://github.com/triggerdotdev/trigger.dev/security/policy) | — | — | active |
-| `tripkoz.com` | [policy](https://www.tripkoz.com/responsible-disclosure) | recognition | yes | active |
+| `tripkoz.com` | [policy](https://www.tripkoz.com/responsible-disclosure) | recognition | yes | retired |
 | `tritarget.org` | [policy](https://tritarget.org/static/Privacy%2520Policy.html) | — | — | active |
 | `trout.software` | [policy](https://www.trout.software/trust-center) | recognition | — | active |
 | `trovit.com` | — | recognition | — | active |
@@ -3234,6 +3239,7 @@
 | `ugg.com` | — | — | — | expired |
 | `uit.stanford.edu` | [policy](https://uit.stanford.edu/security/report-incident) | monetary | — | retired |
 | `ukcop26.org` | [policy](https://vulnerability-reporting.service.security.gov.uk) | recognition | — | active |
+| `ul.waze.com` | [policy](https://g.co/vrp) | — | — | active |
 | `ultimatemember.com` | [policy](https://ultimatemember.com/vulnerability-reward-program/) | monetary | — | retired |
 | `ultrahuman.com` | [policy](https://www.ultrahuman.com/security/vulnerability-disclosure-policy/) | recognition | yes | active |
 | `ultrakust.com` | [policy](https://www.ultrakust.com/security-policy.html) | — | — | active |
@@ -3257,6 +3263,7 @@
 | `universal-robots.com` | [policy](https://www.universal-robots.com/product-security/) | recognition | yes | retired |
 | `unops.org` | — | — | — | active |
 | `unos.org` | — | — | — | active |
+| `unpaywall.org` | [policy](https://help.openalex.org/security/) | recognition | — | active |
 | `unpo.org` | — | — | — | active |
 | `unraid.net` | [policy](https://unraid.net/policies) | monetary | — | active |
 | `unsplash.com` | — | recognition | — | active |

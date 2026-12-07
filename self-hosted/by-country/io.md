@@ -1,6 +1,6 @@
 # Self-hosted programs — IO
 
-71 programs.
+70 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -50,7 +50,6 @@
 | `onpay.io` | [policy](https://onpay.io/responsible-disclosure) | monetary | yes | active |
 | `overblock.io` | [policy](https://overblock.io/security) | recognition | — | expired |
 | `parity.io` | [policy](https://www.parity.io/bug-bounty) | monetary | — | retired |
-| `phished.io` | [policy](https://security.phished.io/en/#disclosure) | recognition | — | active |
 | `pingram.io` | [policy](https://www.pingram.io/vulnerability-disclosure-policy) | — | yes | active |
 | `primer.io` | [policy](https://primer.io/responsible-disclosure) | monetary | yes | retired |
 | `pwnedlabs.io` | [policy](https://pwnedlabs.io/security-policy) | swag | yes | active |

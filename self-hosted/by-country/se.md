@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-585 programs.
+587 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@
 | `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
 | `ange.se` | — | — | — | active |
 | `antagning.se` | — | — | — | active |
+| `apoteket.se` | — | — | — | active |
 | `arbetarbladet.se` | — | — | — | active |
 | `arbetsformedlingen.se` | — | — | — | active |
 | `arbetsgivarverket.se` | — | — | — | expired |
@@ -138,6 +139,7 @@
 | `forex.se` | — | — | — | active |
 | `formas.se` | — | — | — | active |
 | `forsakringskassan.se` | — | — | — | active |
+| `forshaga.se` | — | — | — | active |
 | `forskning.se` | — | — | — | expired |
 | `forsvarsmakten.se` | — | — | — | active |
 | `forte.se` | — | — | — | active |
@@ -480,7 +482,7 @@
 | `stockholmbusinessregion.se` | — | — | — | active |
 | `stodlinjen.se` | — | — | — | active |
 | `strangnas.se` | — | — | — | active |
-| `strategiska.se` | — | — | — | expired |
+| `strategiska.se` | — | — | — | retired |
 | `strawberry.se` | — | — | — | expired |
 | `stromstad.se` | — | — | — | active |
 | `su.se` | — | — | — | active |
