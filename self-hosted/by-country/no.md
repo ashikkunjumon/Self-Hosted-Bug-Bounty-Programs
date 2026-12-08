@@ -1,6 +1,6 @@
 # Self-hosted programs — NO
 
-246 programs.
+247 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -195,6 +195,7 @@
 | `sbm.no` | — | — | — | active |
 | `sikt.no` | [policy](https://www.sikt.no/security-policy) | recognition | yes | active |
 | `siv.no` | [policy](https://www.sykehuspartner.no/siteassets/documents/sikkerhet---regionale-bruksvilkar/no-38---responsible-disclosure-policy-engelsk.pdf) | — | — | active |
+| `sivilrett.no` | — | — | — | active |
 | `skatteetaten.no` | — | — | — | active |
 | `snl.no` | — | — | — | expired |
 | `sor.no` | — | — | — | active |

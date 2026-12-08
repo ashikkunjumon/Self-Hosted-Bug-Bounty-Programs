@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-587 programs.
+588 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -165,7 +165,7 @@
 | `gotlandstrafikskola.se` | — | — | — | active |
 | `government.se` | — | — | — | active |
 | `grandhotel.se` | — | — | — | active |
-| `granngarden.se` | [policy](https://www.granngarden.se/dataskydd/personuppgiftspolicy) | monetary | — | active |
+| `granngarden.se` | [policy](https://www.granngarden.se/dataskydd/personuppgiftspolicy) | monetary | — | expired |
 | `guldfynd.se` | [policy](https://www.viskan.com/en-eu/responsible-disclosure/) | — | yes | active |
 | `gymnastik.se` | — | — | — | active |
 | `habo.se` | — | — | — | active |
@@ -425,6 +425,7 @@
 | `salem.se` | — | — | — | active |
 | `sandviken.se` | — | — | — | active |
 | `sas.se` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
+| `savsjo.se` | — | — | — | expired |
 | `sbab.se` | [policy](https://sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) | — | — | active |
 | `sbf.se` | — | — | — | active |
 | `scb.se` | — | — | — | active |

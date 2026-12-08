@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-527 programs.
+530 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | `ardaudiothek.de` | — | — | — | expired |
 | `ardmediathek.de` | — | — | — | expired |
 | `ardsounds.de` | — | — | — | expired |
+| `aschaffenburg.de` | — | — | — | active |
 | `aubi-plus.de` | — | — | — | active |
 | `augsburg.de` | — | — | — | active |
 | `auswaertiges-amt.de` | — | — | — | active |
@@ -344,6 +345,7 @@
 | `ovgu.de` | — | monetary | — | active |
 | `parship.de` | — | — | — | active |
 | `password-depot.de` | [policy](https://www.password-depot.de/en/resources/trust-center/vulnerability-disclosure-policy.htm) | monetary | yes | active |
+| `pegasus.de` | — | — | — | active |
 | `penny.de` | — | — | — | active |
 | `personalausweisportal.de` | — | — | — | active |
 | `ph-freiburg.de` | — | monetary | — | active |
@@ -416,6 +418,7 @@
 | `srlabs.de` | — | — | — | active |
 | `stadt-koeln.de` | — | — | — | retired |
 | `stadtlindau.de` | — | — | — | active |
+| `staedteregion-aachen.de` | — | — | — | active |
 | `statistikportal.de` | — | — | — | active |
 | `strato.de` | [policy](https://www.strato.de/it-security) | monetary | — | active |
 | `study-in-germany.de` | — | — | — | retired |
@@ -471,7 +474,7 @@
 | `uni-greifswald.de` | — | — | — | active |
 | `uni-hannover.de` | — | — | — | active |
 | `uni-jena.de` | — | — | — | active |
-| `uni-kassel.de` | — | — | — | expired |
+| `uni-kassel.de` | — | — | — | active |
 | `uni-koblenz.de` | [policy](https://www.uni-koblenz.de/de/universitaet/struktur/stabsstellen/sid) | — | — | active |
 | `uni-koeln.de` | — | — | — | active |
 | `uni-luebeck.de` | — | — | — | active |

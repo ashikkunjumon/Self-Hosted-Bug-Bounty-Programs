@@ -87,7 +87,7 @@
 | `maaseuduntulevaisuus.fi` | — | — | — | active |
 | `mnx.fi` | [policy](https://docs.mnx.fi/security/bug-bounty) | monetary | — | active |
 | `mobilepay.fi` | [policy](https://vdp.vippsmobilepay.com) | — | — | active |
-| `motonet.fi` | — | — | — | expired |
+| `motonet.fi` | — | — | — | active |
 | `mtv.fi` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `musiikkitalo.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
 | `nordnet.fi` | [policy](https://www.nordnet.se/security-disclosure) | recognition | — | active |

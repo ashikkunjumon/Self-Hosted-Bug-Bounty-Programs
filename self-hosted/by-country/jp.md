@@ -21,7 +21,7 @@
 | `movabletype.jp` | — | — | — | active |
 | `onecareer.jp` | — | recognition | — | retired |
 | `sakura.ad.jp` | — | — | — | active |
-| `shop-pro.jp` | [policy](https://pepabo.com/contact/vulnerability-reporting/) | monetary | yes | active |
+| `shop-pro.jp` | [policy](https://pepabo.com/contact/vulnerability-reporting/) | monetary | yes | expired |
 | `sixapart.jp` | — | — | — | active |
 | `smarthr.jp` | — | recognition | — | active |
 | `stores.jp` | — | — | — | retired |

@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,556 programs.
+3,561 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -382,6 +382,7 @@
 | `broadwayworld.com` | — | — | — | active |
 | `bron.org` | [policy](https://developer.bron.org/bug-bounty/about) | monetary | — | active |
 | `brontoskylift.com` | [policy](https://brontoskylift.com/us/vulnerability-disclosure-policy-2/) | recognition | yes | retired |
+| `browser-use.com` | [policy](https://trust.browser-use.com) | — | — | active |
 | `browserleaks.com` | — | — | — | active |
 | `bruker.com` | [policy](https://www.bruker.com/en/legal/cyber-resilience.html) | — | — | active |
 | `bsh-group.com` | [policy](https://www.bsh-group.com/us/en/privacy-policy/) | monetary | — | retired |
@@ -793,7 +794,7 @@
 | `disguise.one` | [policy](https://www.disguise.one/security) | recognition | — | active |
 | `dispatch.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `disroot.org` | — | — | — | active |
-| `disti.com` | [policy](https://www.disti.com/security) | — | yes | retired |
+| `disti.com` | [policy](https://www.disti.com/security) | — | yes | active |
 | `distinctful.com` | [policy](https://www.distinctful.com/security#vulnerability-reporting) | — | yes | active |
 | `district09.gent` | [policy](https://district09.gent/nl/responsible-disclosure) | recognition | yes | retired |
 | `distrokid.com` | — | — | — | active |
@@ -1098,7 +1099,7 @@
 | `fluxx.io` | [policy](https://www.fluxx.io/security) | — | — | active |
 | `flyeralarm.com` | — | — | — | active |
 | `flysas.com` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
-| `fold3.com` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
+| `fold3.com` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
 | `followupboss.com` | [policy](https://www.followupboss.com/vulnerability-disclosure-policy/) | — | yes | active |
 | `fontspring.com` | — | — | — | expired |
 | `foodandtravel.com` | [policy](https://foodandtravel.com/security-policy) | recognition | — | active |
@@ -1113,7 +1114,7 @@
 | `forjalibre.eu` | [policy](https://codeberg.org/forgejo/governance/src/branch/main/SECURITY-POLICY.md) | — | — | active |
 | `forsightfinance.com` | [policy](https://forsightfinance.com/security) | — | — | active |
 | `fortinet.com` | [policy](https://www.fortiguard.com/psirt_policy) | — | yes | expired |
-| `fortra.com` | [policy](https://www.fortra.com/security/policy) | — | — | active |
+| `fortra.com` | [policy](https://www.fortra.com/security/policy) | monetary | — | active |
 | `fortran.io` | — | — | — | active |
 | `fortum.com` | — | recognition | — | active |
 | `forwardemail.net` | [policy](https://github.com/forwardemail/.github/blob/main/SECURITY.md) | monetary | — | active |
@@ -1251,7 +1252,7 @@
 | `gizlilik-ilkeleri.hesaplama.net` | [policy](https://gizlilik-ilkeleri.hesaplama.net/) | — | — | active |
 | `glassdoor.com` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
 | `glassnode.com` | — | — | — | active |
-| `gleap.io` | [policy](https://www.gleap.ai/trust) | monetary | — | active |
+| `gleap.io` | [policy](https://www.gleap.ai/trust) | — | — | active |
 | `glencore.com` | [policy](https://www.glencore.com/service/report-vulnerability) | — | yes | active |
 | `glia.com` | [policy](https://www.glia.com/security-bounty) | monetary | yes | active |
 | `glitter-graphics.com` | — | recognition | — | active |
@@ -1305,7 +1306,7 @@
 | `grahamcluley.com` | — | — | — | expired |
 | `grailed.com` | [policy](https://support.grailed.com/hc/en-us/articles/30283214576013-Grailed-s-Bug-Bounty-Program) | monetary | — | retired |
 | `grandlyon.com` | — | — | — | active |
-| `grapheneos.org` | — | — | — | active |
+| `grapheneos.org` | — | monetary | — | active |
 | `graphicriver.net` | [policy](https://www.envato.com/lp/vulnerability-disclosure/) | — | — | active |
 | `graphite.io` | — | — | — | expired |
 | `gravityforms.com` | [policy](https://docs.gravityforms.com/security/) | monetary | — | retired |
@@ -1729,6 +1730,7 @@
 | `kununu.com` | [policy](https://www.kununu.com/.well-known/rfc-2350.txt) | — | — | retired |
 | `kytta.dev` | — | — | — | retired |
 | `labathena.com` | [policy](https://labathena.com/security-center) | — | — | retired |
+| `laerdal.com` | [policy](https://www.laerdal.com/support/customer-service/vulnerability-disclosure/) | — | — | active |
 | `lafrenchtech.com` | — | — | — | active |
 | `laliga.com` | [policy](https://www.laliga.com/informacion-legal/laliga-cvd) | — | — | active |
 | `lancome-usa.com` | — | recognition | — | active |
@@ -1873,6 +1875,7 @@
 | `maptiler.com` | — | — | — | active |
 | `marad.com` | [policy](https://www.marad.com/trust) | — | yes | retired |
 | `mariadb.com` | [policy](https://mariadb.com/security) | monetary | — | retired |
+| `marineboard.eu` | — | — | — | active |
 | `marinespecies.org` | — | — | — | active |
 | `marqeta.com` | [policy](https://www.marqeta.com/responsible-disclosure) | — | — | retired |
 | `mastersteps.com` | [policy](https://mastersteps.com/security) | — | yes | active |
@@ -2117,12 +2120,11 @@
 | `nn-group.com` | [policy](https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm) | — | — | active |
 | `no8.io` | [policy](https://no8.io/zh-tw/privacy-policy) | — | — | active |
 | `noctaracorp.com` | [policy](https://noctaracorp.com/security) | monetary | yes | retired |
-| `noctula.org` | [policy](https://www.noctula.org/security/disclosure) | — | yes | active |
+| `noctula.org` | [policy](https://www.noctula.org/security/disclosure) | monetary | yes | active |
 | `nodea.io` | — | — | — | active |
 | `nokair.com` | — | — | — | active |
 | `nokings.org` | — | — | — | expired |
 | `nolimitcity.com` | [policy](https://evolution.com/vdp-policy) | — | yes | active |
-| `nonkyc.io` | [policy](https://nonkyc.io/legal/terms) | monetary | — | active |
 | `nordangliaeducation.com` | — | — | — | active |
 | `nordics.info` | — | — | — | active |
 | `nordlayer.com` | — | — | — | active |
@@ -2270,6 +2272,7 @@
 | `otrs.com` | [policy](https://otrs.com/vulnerability-disclosure-policy/) | — | — | active |
 | `ottobock.com` | [policy](https://corporate.ottobock.com/en/contact-us) | — | — | active |
 | `oursportscentral.com` | — | — | — | retired |
+| `outbrain.com` | [policy](https://www.outbrain.com/security/bug-bounty/) | monetary | yes | active |
 | `outdoorproject.com` | [policy](https://www.onxmaps.com/security-policy) | — | — | expired |
 | `outsports.com` | — | — | — | active |
 | `outsystems.com` | [policy](https://success.outsystems.com/Support/Security/Vulnerabilities) | — | — | expired |
@@ -3245,7 +3248,7 @@
 | `ultrakust.com` | [policy](https://www.ultrakust.com/security-policy.html) | — | — | active |
 | `umantis.com` | — | — | — | active |
 | `umbraco.com` | [policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/) | — | — | active |
-| `umg.eu` | [policy](https://uni-goettingen.de/de/document/download/1735dab2dd9867495a264f2f1a9e04fe.pdf/Informationssicherheitsrichtlinie.pdf) | — | — | active |
+| `umg.eu` | [policy](https://uni-goettingen.de/de/document/download/1735dab2dd9867495a264f2f1a9e04fe.pdf/Informationssicherheitsrichtlinie.pdf) | monetary | — | active |
 | `umms.org` | — | — | — | active |
 | `umweltinstitut.org` | — | — | — | active |
 | `un.org` | [policy](https://unite.un.org/en/un-information-security-hall-fame) | recognition | — | retired |
@@ -3410,6 +3413,7 @@
 | `welivesecurity.com` | [policy](https://www.eset.com/int/security-vulnerability-reporting/) | — | — | active |
 | `wellfound.com` | — | — | — | active |
 | `westermo.com` | [policy](https://www.westermo.com/us/support/product-security/report-vulnerability) | — | — | retired |
+| `westerndigital.com` | [policy](https://www.westerndigital.com/support/product-security) | — | — | active |
 | `westmarine.com` | [policy](https://westmarine.com/.well-known/vulnerability-disclosure-policy.txt) | monetary | yes | active |
 | `wetlands.org` | [policy](https://level-level.com/responsible-disclosure/) | — | — | active |
 | `wfanet.org` | — | — | — | active |
@@ -3417,6 +3421,7 @@
 | `whatnot.com` | — | — | — | active |
 | `whatruns.com` | [policy](https://www.whatruns.com/bug-bounty) | monetary | — | active |
 | `whatsapp.com` | [policy](https://bugbounty.meta.com/) | monetary | — | active |
+| `whatsapp.net` | [policy](https://bugbounty.meta.com/) | monetary | — | active |
 | `whereby.com` | [policy](https://whereby.com/information/security/vdp/) | monetary | yes | expired |
 | `whispersystems.org` | — | recognition | — | active |
 | `whistic.com` | [policy](https://www.whistic.com/security) | monetary | yes | active |

@@ -31,7 +31,7 @@
 | `bdo.cz` | — | — | — | expired |
 | `bellarose.cz` | — | — | — | active |
 | `bernard.cz` | — | — | — | active |
-| `betano-bonus-cz.cz` | — | — | — | active |
+| `betano-bonus-cz.cz` | — | — | — | retired |
 | `betano-kasino.cz` | — | — | — | active |
 | `betano-recenze.cz` | — | — | — | active |
 | `betano-vstup.cz` | — | — | — | retired |
@@ -218,7 +218,7 @@
 | `makro.cz` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `maminka.cz` | — | — | — | active |
 | `manboxeo.cz` | — | — | — | active |
-| `marketbet.cz` | — | — | — | active |
+| `marketbet.cz` | — | — | — | retired |
 | `martinus.cz` | — | — | — | active |
 | `mastersofrock.cz` | — | — | — | retired |
 | `mediaguru.cz` | — | — | — | active |

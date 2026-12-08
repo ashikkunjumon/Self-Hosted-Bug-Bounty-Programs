@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-321 programs.
+322 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -113,6 +113,7 @@
 | `gemeentepelt.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `gettyimages.be` | — | — | — | retired |
 | `gezinsbond.be` | — | — | — | active |
+| `glabbeek.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `glassdoor.be` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
 | `goed.be` | [policy](https://www.goed.be/nl/algemene-voorwaarden/security) | — | yes | active |
 | `gratoramacasino.be` | — | — | — | active |

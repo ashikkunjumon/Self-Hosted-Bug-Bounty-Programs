@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-75 programs.
+76 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | `brainly.ro` | [policy](https://brainly.com/responsible-disclosure-program) | — | — | active |
 | `brasovcity.ro` | — | — | — | active |
 | `brd.ro` | — | — | — | active |
+| `campuse.ro` | — | — | — | expired |
 | `carrefour.ro` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `certsign.ro` | — | — | — | expired |
 | `citatepedia.ro` | — | recognition | — | active |

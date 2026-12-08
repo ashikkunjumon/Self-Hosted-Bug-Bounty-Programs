@@ -1,6 +1,6 @@
 # Self-hosted programs — PT
 
-49 programs.
+50 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@
 | `uc.pt` | [policy](https://www.uc.pt/protecao-de-dados-e-informacao-administrativa/politica-de-privacidade/) | — | — | active |
 | `uevora.pt` | — | — | — | active |
 | `unipb.pt` | — | monetary | — | expired |
+| `univiseu.pt` | [policy](https://ipv.pt/csirt-ipv/) | — | — | active |
 | `upt.pt` | — | — | — | expired |
 | `virtualdata.pt` | — | — | — | active |
 | `worten.pt` | — | recognition | — | active |
