@@ -1,22 +1,22 @@
 # Self-hosted programs
 
-8,670 programs across 61 countries.
+8,682 programs across 61 countries.
 
 | Country | Programs |
 |---|---|
-| [GLOBAL](by-country/global.md) | 3,561 |
-| [SE](by-country/se.md) | 588 |
-| [DE](by-country/de.md) | 530 |
-| [NL](by-country/nl.md) | 528 |
+| [GLOBAL](by-country/global.md) | 3,568 |
+| [SE](by-country/se.md) | 589 |
+| [DE](by-country/de.md) | 531 |
+| [NL](by-country/nl.md) | 529 |
 | [CH](by-country/ch.md) | 450 |
 | [CZ](by-country/cz.md) | 410 |
-| [BE](by-country/be.md) | 322 |
+| [BE](by-country/be.md) | 323 |
 | [NO](by-country/no.md) | 247 |
 | [PL](by-country/pl.md) | 197 |
 | [FR](by-country/fr.md) | 183 |
 | [AT](by-country/at.md) | 174 |
 | [DK](by-country/dk.md) | 173 |
-| [FI](by-country/fi.md) | 142 |
+| [FI](by-country/fi.md) | 143 |
 | [BR](by-country/br.md) | 117 |
 | [ES](by-country/es.md) | 111 |
 | [AI](by-country/ai.md) | 82 |

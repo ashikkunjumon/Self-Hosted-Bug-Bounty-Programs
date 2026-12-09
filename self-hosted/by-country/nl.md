@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-528 programs.
+529 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@
 | `debalie.nl` | — | — | — | active |
 | `decathlon.nl` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `decorrespondent.nl` | — | — | — | active |
-| `dedoelen.nl` | — | — | — | retired |
+| `dedoelen.nl` | — | — | — | active |
 | `defensie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `degiro.nl` | [policy](https://www.flatexdegiro.com/security) | — | — | active |
 | `delft.nl` | — | — | — | active |
@@ -155,7 +155,7 @@
 | `eo.nl` | [policy](https://npo.nl/overnpo/privacy-en-security) | — | — | active |
 | `eredivisie.nl` | [policy](https://www.onyourmarks.agency/security-policy/) | monetary | — | active |
 | `essent.nl` | [policy](https://www.essent.nl/digitale-veiligheid) | — | — | active |
-| `eur.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | expired |
+| `eur.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | active |
 | `europarcs.nl` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `evenementenhal.nl` | — | — | — | active |
 | `eventim.nl` | — | — | — | active |
@@ -176,6 +176,7 @@
 | `friesland.nl` | — | — | — | active |
 | `ftm.nl` | — | — | — | expired |
 | `funx.nl` | — | recognition | — | expired |
+| `gaiazoo.nl` | — | — | — | active |
 | `gardenersworldmagazine.nl` | — | — | — | active |
 | `gasunie.nl` | [policy](https://www.gasunie.nl/en/responsible-disclosure) | monetary | yes | active |
 | `gelderland.nl` | — | — | — | active |
@@ -233,7 +234,7 @@
 | `intratuin.nl` | — | — | — | active |
 | `iphoned.nl` | — | — | — | active |
 | `iplo.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `iss.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | expired |
+| `iss.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | active |
 | `it-notaris.nl` | [policy](https://it-notaris.nl/responsible-disclosure/) | recognition | yes | retired |
 | `iucn.nl` | — | — | — | active |
 | `ivn.nl` | — | — | — | active |
@@ -248,7 +249,7 @@
 | `kaartje2go.nl` | [policy](https://k2go-assets-fra.s3.eu-central-1.amazonaws.com/Out+of+scope+responsible+disclosure.pdf) | monetary | — | active |
 | `kabk.nl` | — | — | — | active |
 | `kadaster.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `kanker.nl` | — | — | — | retired |
+| `kanker.nl` | — | — | — | expired |
 | `kansspelautoriteit.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `kenniscentrumsportenbewegen.nl` | — | — | — | expired |
 | `kennisnet.nl` | — | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-142 programs.
+143 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | `csc.fi` | [policy](https://csc.fi/en/security-privacy-data-policy-and-open-source-policy/) | — | — | active |
 | `curve.fi` | — | — | — | active |
 | `dna.fi` | — | — | — | retired |
+| `doria.fi` | — | — | — | active |
 | `dustin.fi` | — | — | — | active |
 | `ebookers.fi` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `elenia.fi` | — | — | — | expired |

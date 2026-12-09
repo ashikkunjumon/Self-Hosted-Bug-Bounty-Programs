@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-588 programs.
+589 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -269,7 +269,7 @@
 | `kungsbacka.se` | — | — | — | active |
 | `kungsor.se` | — | — | — | active |
 | `kunskapsstyrningvard.se` | — | — | — | active |
-| `kustbevakningen.se` | — | — | — | expired |
+| `kustbevakningen.se` | — | — | — | active |
 | `laholm.se` | — | — | — | active |
 | `lakareutangranser.se` | — | — | — | active |
 | `lakemedelsboken.se` | [policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure) | — | — | active |
@@ -526,6 +526,7 @@
 | `tjorn.se` | — | — | — | active |
 | `tlv.se` | — | — | — | active |
 | `tomelilla.se` | — | — | — | active |
+| `toreboda.se` | — | — | — | active |
 | `torsby.se` | — | — | — | active |
 | `trafa.se` | — | — | — | expired |
 | `trafikverket.se` | — | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-322 programs.
+323 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -287,6 +287,7 @@
 | `uclouvain.be` | — | — | — | active |
 | `uitinvlaanderen.be` | [policy](https://www.publiq.be/en/projects/publiq-platform/responsible-disclosure-policy) | recognition | — | active |
 | `uitpas.be` | [policy](https://www.publiq.be/en/projects/publiq-platform/responsible-disclosure-policy) | recognition | — | active |
+| `ulb.ac.be` | — | recognition | — | active |
 | `ulb.be` | — | recognition | — | active |
 | `unix-solutions.be` | [policy](https://datacenters.unix-solutions.be/responsibledisclosure) | — | — | active |
 | `vanbreda.be` | [policy](https://www.vanbreda.be/en/legal/vulnerability-report) | monetary | — | active |

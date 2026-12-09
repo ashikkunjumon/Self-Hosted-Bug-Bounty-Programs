@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-650 programs.
+654 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@
 | `awin.com` | — | — | — | active |
 | `aws.amazon.com` | [policy](https://vdp.aws.security/) | — | — | active |
 | `aws.com` | [policy](https://vdp.aws.security/) | — | — | active |
+| `aws.eu` | [policy](https://aws.amazon.com/security/vulnerability-reporting/) | — | — | expired |
 | `awscloud.com` | [policy](https://vdp.aws.security/) | — | — | active |
 | `axelspringer.com` | — | monetary | — | active |
 | `axis.com` | [policy](https://help.axis.com/axis-vulnerability-management-policy) | monetary | — | active |
@@ -109,7 +110,7 @@
 | `cfpb.gov` | [policy](https://www.consumerfinance.gov/vulnerability-disclosure-policy/) | — | — | active |
 | `chat.openai.com` | [policy](https://openai.com/policies/coordinated-vulnerability-disclosure-policy) | monetary | — | active |
 | `chatgpt.com` | [policy](https://openai.com/policies/coordinated-vulnerability-disclosure-policy) | monetary | — | active |
-| `chaturbate.com` | [policy](https://hackerone.com/chaturbate?type=team&view_policy=true) | — | — | active |
+| `chaturbate.com` | [policy](https://hackerone.com/chaturbate?type=team&view_policy=true) | — | — | retired |
 | `cheapflights.com` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `christianriesen.com` | [policy](https://hackerone.com/automattic) | — | — | retired |
 | `classdojo.com` | [policy](https://bugcrowd.com/engagements/classdojo) | monetary | — | expired |
@@ -353,6 +354,7 @@
 | `medterms.com` | — | — | — | active |
 | `metricool.com` | [policy](https://app.intigriti.com/programs/metricool/metricoolvdp) | monetary | — | active |
 | `midwestliving.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
+| `miro.com` | — | — | — | active |
 | `mixpanel.com` | [policy](https://hackerone.com/mixpanel) | recognition | — | active |
 | `mnn.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `modelmayhem.com` | — | — | — | active |
@@ -408,7 +410,7 @@
 | `okta.com` | [policy](https://www.okta.com/vulnerability-reporting-policy/) | — | — | active |
 | `omarchy.org` | [policy](https://omarchy.org/security) | swag | — | active |
 | `ondeck.com` | [policy](https://www.ondeck.com/security-policy) | monetary | — | retired |
-| `oohcams.com` | [policy](https://hackerone.com/chaturbate?type=team&view_policy=true) | — | — | active |
+| `oohcams.com` | [policy](https://hackerone.com/chaturbate?type=team&view_policy=true) | — | — | retired |
 | `ookla.com` | [policy](https://security.ookla.com) | — | — | active |
 | `openai.com` | [policy](https://openai.com/policies/coordinated-vulnerability-disclosure-policy) | monetary | — | active |
 | `opensea.io` | [policy](https://bugcrowd.com/opensea) | monetary | — | active |
@@ -417,6 +419,7 @@
 | `ory.com` | [policy](https://www.ory.com/docs/ecosystem/security) | — | — | active |
 | `oshrc.gov` | [policy](https://www.oshrc.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `ourfabriq.com` | [policy](https://ourfabriq.com/responsible-disclosure-policy) | monetary | yes | retired |
+| `outbrain.com` | [policy](https://www.outbrain.com/security/bug-bounty/) | monetary | yes | active |
 | `overture.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
 | `ovh.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
 | `ovhcloud.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
@@ -506,6 +509,7 @@
 | `slack.com` | [policy](https://hackerone.com/slack/) | — | — | active |
 | `slack.dev` | [policy](https://hackerone.com/slack/) | — | — | active |
 | `slimdevices.com` | [policy](https://hackerone.com/logitech) | — | — | active |
+| `smule.com` | [policy](https://hackerone.com/smule) | — | — | active |
 | `snapchat.com` | [policy](https://hackerone.com/snapchat) | — | — | active |
 | `snapfish.com` | [policy](https://hackerone.com/shutterfly_vdp) | — | — | active |
 | `snowflake.com` | [policy](https://hackerone.com/snowflake) | — | — | active |
@@ -595,7 +599,7 @@
 | `usagm.gov` | [policy](https://www.usagm.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `usitc.gov` | [policy](https://www.usitc.gov/vulnerability-disclosure-policy) | monetary | — | retired |
 | `uspharmacist.com` | — | — | — | active |
-| `va.gov` | [policy](https://www.va.gov/vulnerability-disclosure-policy/) | — | — | expired |
+| `va.gov` | [policy](https://digital.va.gov/vulnerability-disclosure-policy/) | monetary | — | active |
 | `vanguard.com` | [policy](https://investor.vanguard.com/trust-security/vulnerability-disclosure-program) | — | — | retired |
 | `veeam.com` | [policy](https://hackerone.com/veeam?type=team) | — | — | expired |
 | `vercel.com` | [policy](https://security.vercel.com/) | — | — | active |

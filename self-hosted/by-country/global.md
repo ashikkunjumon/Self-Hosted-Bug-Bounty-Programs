@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,561 programs.
+3,568 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -454,6 +454,7 @@
 | `cell.com` | — | — | — | active |
 | `celo.org` | [policy](https://r.xyz/program/clabs-celo) | monetary | — | expired |
 | `celtra.com` | [policy](https://support.celtra.com/vulnerability-disclosure-program) | monetary | yes | active |
+| `cendyne.dev` | — | — | — | active |
 | `centralbank.net` | [policy](https://www.centralbank.net/personal/security/responsible-disclosure/) | monetary | — | retired |
 | `centreon.com` | [policy](https://docs.centreon.com/docs/security/) | — | — | active |
 | `centric.eu` | [policy](https://www.centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/) | — | yes | active |
@@ -464,6 +465,7 @@
 | `certainteed.com` | — | — | — | active |
 | `cetome.com` | [policy](https://cetome.com/security/) | — | yes | active |
 | `cetonix.com` | [policy](https://www.cetonix.com/security.html) | — | yes | active |
+| `cexplorer.io` | — | — | — | active |
 | `cftc.gov` | [policy](https://www.cftc.gov/vulnerability-disclosure-policy) | — | — | retired |
 | `cghjournal.org` | — | — | — | active |
 | `cgi.com` | — | — | — | active |
@@ -477,7 +479,7 @@
 | `chayns.net` | — | — | — | active |
 | `cheaptickets.com` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `checkatrade.com` | — | — | — | active |
-| `checkmk.com` | [policy](https://checkmk.com/responsible-disclosure-policy) | — | — | active |
+| `checkmk.com` | [policy](https://checkmk.com/responsible-disclosure-policy) | monetary | — | active |
 | `checkpoint.com` | [policy](https://www.checkpoint.com/vulnerability-disclosure-policy/) | monetary | — | active |
 | `chemistryviews.org` | — | — | — | active |
 | `chemrxiv.org` | — | — | — | active |
@@ -666,6 +668,7 @@
 | `crynetixnova.com` | [policy](https://crynetixnova.com/legal/security) | — | — | retired |
 | `cryptograb.io` | [policy](https://read.cryptograb.wiki/cryptograb-affiliate/legal-info/legal-terms-privacy) | monetary | — | active |
 | `cryptonewsz.com` | [policy](https://www.cryptonewsz.com/privacy-policy/) | monetary | — | expired |
+| `crystl.dev` | — | — | — | active |
 | `cside.com` | [policy](https://cside.com/security) | swag | — | active |
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
 | `ctek.com` | — | — | — | active |
@@ -869,6 +872,7 @@
 | `eastwestcenter.org` | — | — | — | active |
 | `easydmarc.com` | [policy](https://easydmarc.com/legal/security-policy) | monetary | — | active |
 | `easyfairs.com` | — | — | — | active |
+| `easyship.com` | [policy](https://vdp.easyship.com/) | swag | yes | active |
 | `easywebcamsex.com` | — | — | — | active |
 | `eatbu.com` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `ebf.eu` | — | — | — | retired |
@@ -887,6 +891,7 @@
 | `ecovacs.com` | [policy](https://security.ecovacs.cn/en/p/rating-standards) | monetary | — | active |
 | `ed.link` | [policy](https://ed.link/docs/legal/bug-bounty-program) | monetary | — | retired |
 | `edas.info` | [policy](https://edas.info/doc/disclosure.html) | recognition | — | retired |
+| `edifier.com` | — | — | — | active |
 | `edublogs.org` | [policy](https://incsub.com/vulnerability-disclosure-policy/) | monetary | — | active |
 | `educaplay.com` | — | — | — | retired |
 | `education.com` | — | — | — | active |
@@ -938,7 +943,7 @@
 | `encyclopedia-titanica.org` | — | — | — | active |
 | `endpointry.com` | [policy](https://endpointry.com/security) | monetary | yes | active |
 | `endress.com` | — | — | — | active |
-| `eneco.com` | [policy](https://www.eneco.nl/en/about-us/responsible-disclosure/) | — | — | retired |
+| `eneco.com` | [policy](https://www.eneco.com/responsible-disclosure/) | — | — | active |
 | `engie.com` | [policy](https://vdp.engie.com/) | — | — | active |
 | `enjin.io` | [policy](https://enj.in/security) | — | — | active |
 | `enquirer.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -1521,7 +1526,7 @@
 | `infstones.com` | [policy](https://infstones.com/news/announcements/introducing-the-blocguardians-bug-bounty-program) | monetary | — | retired |
 | `ingeteam.com` | [policy](https://www.ingeteam.com/.well-known/security.txt) | — | — | active |
 | `ingrus.net` | — | — | — | active |
-| `init7.net` | — | — | — | expired |
+| `init7.net` | — | — | — | active |
 | `innomobians.com` | [policy](https://www.innomobians.com/security-policy.html) | recognition | yes | expired |
 | `innovationflow.app` | [policy](https://innovationflow.app/security-policy) | recognition | yes | active |
 | `insanejournal.com` | — | — | — | active |
@@ -1644,7 +1649,7 @@
 | `jsad.com` | — | — | — | active |
 | `jsdelivr.com` | — | — | — | active |
 | `jsonline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
-| `juicer.io` | — | — | — | expired |
+| `juicer.io` | — | — | — | active |
 | `juliusbaer.com` | — | — | — | active |
 | `jumbointeractive.com` | [policy](https://www.jumbointeractive.com/security-reporting/) | monetary | — | retired |
 | `juniper.net` | — | — | — | retired |
@@ -1764,6 +1769,7 @@
 | `lenzfinance.com` | [policy](https://www.lenzfinance.com/security) | monetary | — | retired |
 | `lesfurets.com` | — | — | — | retired |
 | `leshuttle.com` | — | — | — | active |
+| `lesterchan.net` | — | — | — | active |
 | `letgetjob.com` | [policy](https://letgetjob.com/security) | monetary | — | retired |
 | `letras.com` | [policy](https://www.letras.com/security.html) | monetary | — | retired |
 | `letsbuild.com` | [policy](https://www.aproplan.com/responsible-disclosure) | — | — | retired |
@@ -2272,7 +2278,6 @@
 | `otrs.com` | [policy](https://otrs.com/vulnerability-disclosure-policy/) | — | — | active |
 | `ottobock.com` | [policy](https://corporate.ottobock.com/en/contact-us) | — | — | active |
 | `oursportscentral.com` | — | — | — | retired |
-| `outbrain.com` | [policy](https://www.outbrain.com/security/bug-bounty/) | monetary | yes | active |
 | `outdoorproject.com` | [policy](https://www.onxmaps.com/security-policy) | — | — | expired |
 | `outsports.com` | — | — | — | active |
 | `outsystems.com` | [policy](https://success.outsystems.com/Support/Security/Vulnerabilities) | — | — | expired |
@@ -2283,7 +2288,7 @@
 | `owncloud.com` | [policy](https://security.owncloud.com/p/Policy) | — | — | active |
 | `owncloud.org` | [policy](https://security.owncloud.com/p/Policy) | — | — | active |
 | `oxyfi.com` | [policy](https://oxyfi.com/security/) | monetary | yes | retired |
-| `packetstormsecurity.com` | [policy](https://packetstorm.news/help/) | — | — | active |
+| `packetstormsecurity.com` | [policy](https://packetstorm.news/help/) | — | — | retired |
 | `pactum.com` | [policy](https://pactum.com/responsible-disclosure) | — | — | active |
 | `padlet.com` | — | — | — | active |
 | `padlet.org` | — | — | — | active |
@@ -2391,7 +2396,7 @@
 | `piensasolutions.com` | [policy](https://www.piensasolutions.com/it-security) | monetary | — | active |
 | `pika-network.net` | [policy](https://craftigames.net/security) | monetary | — | active |
 | `pilae.com` | [policy](https://pilae.com/trust/disclosure) | recognition | yes | active |
-| `pilz.com` | — | — | — | active |
+| `pilz.com` | — | — | — | retired |
 | `pingcap.com` | [policy](https://www.pingcap.com/security/) | monetary | — | retired |
 | `pingidentity.com` | — | — | — | active |
 | `pipe.com` | [policy](https://pipe.com/responsible-disclosure) | monetary | — | retired |
@@ -2675,6 +2680,7 @@
 | `runearc.com` | [policy](https://runearc.com/security/disclosure) | recognition | yes | active |
 | `runpod.io` | [policy](https://trust.runpod.io) | — | — | active |
 | `runtastic.com` | [policy](https://www.adidas.com/us/responsible-disclosure) | — | — | active |
+| `runtimewire.com` | [policy](https://runtimewire.com/security) | monetary | yes | active |
 | `rust-lang.org` | — | — | — | active |
 | `s-pro.io` | — | — | — | active |
 | `s2.dev` | — | — | — | active |
@@ -2892,6 +2898,7 @@
 | `spacex.com` | — | — | — | active |
 | `spanishdict.com` | — | — | — | active |
 | `spark.io` | [policy](https://www.particle.io/legal/responsible-disclosure/) | monetary | — | active |
+| `sparktoro.com` | [policy](https://sparktoro.com/security) | monetary | — | active |
 | `speakeasy.com` | [policy](https://www.speakeasy.com/legal/security-policy) | — | — | active |
 | `spectreassure.com` | [policy](https://spectreassure.com/security-policy/) | monetary | yes | retired |
 | `spectrocoin.com` | [policy](https://spectrocoin.com/bug-bounty.html) | monetary | — | active |

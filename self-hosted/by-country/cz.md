@@ -147,7 +147,7 @@
 | `helfstyn.cz` | — | — | — | active |
 | `helveti.cz` | — | — | — | active |
 | `herni-kupony.cz` | — | — | — | active |
-| `holocaust.cz` | — | — | — | active |
+| `holocaust.cz` | — | — | — | retired |
 | `homecredit.cz` | — | — | — | active |
 | `hornbach.cz` | — | — | — | active |
 | `hotel.cz` | — | — | — | retired |

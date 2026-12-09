@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-530 programs.
+531 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -87,6 +87,7 @@
 | `caritas-international.de` | [policy](https://www2.carinet.de/security-policy) | — | — | active |
 | `caritas.de` | [policy](https://www2.carinet.de/security-policy) | — | — | active |
 | `ccc.de` | — | — | — | active |
+| `cert-bund.de` | [policy](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | recognition | — | active |
 | `cewe.de` | — | — | — | active |
 | `chaospott.de` | — | — | — | retired |
 | `charite.de` | — | — | — | active |
@@ -98,7 +99,7 @@
 | `creditreform.de` | — | — | — | active |
 | `ct.de` | [policy](https://heise.de/-7513540) | monetary | — | active |
 | `cure53.de` | — | recognition | — | active |
-| `daad.de` | — | — | — | retired |
+| `daad.de` | — | — | — | active |
 | `darmstadt.de` | — | — | — | active |
 | `dasauge.de` | — | — | — | retired |
 | `dasding.de` | — | — | — | active |
@@ -145,7 +146,7 @@
 | `ekomi.de` | — | — | — | active |
 | `elektronikpraxis.de` | — | — | — | expired |
 | `eon.de` | — | — | — | active |
-| `erasmusplus.de` | — | — | — | retired |
+| `erasmusplus.de` | — | — | — | active |
 | `esslingen.de` | — | — | — | active |
 | `eventim-inhouse.de` | — | — | — | active |
 | `eventim.de` | — | — | — | active |
@@ -421,7 +422,7 @@
 | `staedteregion-aachen.de` | — | — | — | active |
 | `statistikportal.de` | — | — | — | active |
 | `strato.de` | [policy](https://www.strato.de/it-security) | monetary | — | active |
-| `study-in-germany.de` | — | — | — | retired |
+| `study-in-germany.de` | — | — | — | active |
 | `stuttgart.de` | — | — | — | active |
 | `stylight.de` | — | recognition | — | retired |
 | `suchhelden.de` | — | — | — | active |
