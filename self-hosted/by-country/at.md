@@ -21,7 +21,7 @@
 | `bdo.at` | — | — | — | active |
 | `bellaflora.at` | — | — | — | active |
 | `bfi-ooe.at` | — | — | — | active |
-| `bks.at` | — | recognition | — | expired |
+| `bks.at` | — | recognition | — | active |
 | `bosch.at` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `bruckneruni.ac.at` | — | — | — | active |
 | `bruckneruni.at` | — | — | — | active |

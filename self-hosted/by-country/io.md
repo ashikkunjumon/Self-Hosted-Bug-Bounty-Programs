@@ -42,7 +42,7 @@
 | `leantime.io` | [policy](https://leantime.io/responsible-disclosure-policy/) | — | — | retired |
 | `ledgerguard.io` | [policy](https://ledgerguard.io/security/responsible-disclosure) | recognition | — | active |
 | `mediaura.io` | [policy](https://mediaura.io/security/disclosure) | recognition | yes | active |
-| `mishmar.io` | [policy](https://mishmar.io/security) | monetary | yes | active |
+| `mishmar.io` | [policy](https://mishmar.io/security) | monetary | yes | retired |
 | `mlaify.io` | [policy](https://mlaify.io/security/) | swag | — | active |
 | `multihub.io` | [policy](https://www.multihub.io/security) | monetary | — | retired |
 | `mydukaan.io` | [policy](https://mydukaan.io/bugbounty/) | monetary | — | retired |

@@ -38,7 +38,7 @@
 | `beringen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `betrouwbaar-casino.be` | [policy](https://betrouwbaar-casino.be/security-policy) | recognition | — | active |
 | `beveren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `bijloke.be` | — | — | — | active |
+| `bijloke.be` | — | — | — | retired |
 | `bilzen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `bloom.be` | [policy](https://www.bloom.be/security-policy) | recognition | — | retired |
 | `bocholt.be` | — | — | — | active |
@@ -51,7 +51,7 @@
 | `carrefour.be` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casinoking.be` | — | — | — | active |
 | `ccbrugge.be` | — | — | — | active |
-| `ccha.be` | — | — | — | active |
+| `ccha.be` | — | — | — | retired |
 | `ccsint-niklaas.be` | — | — | — | active |
 | `century21.be` | — | — | — | active |
 | `ciney.be` | — | — | — | active |
@@ -308,7 +308,7 @@
 | `volero.be` | [policy](https://www.registrarhub.net/.well-known/responsible_disclosure.txt) | — | — | retired |
 | `vrt.be` | [policy](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) | recognition | — | active |
 | `waimes.be` | — | — | — | active |
-| `warande.be` | — | — | — | active |
+| `warande.be` | — | — | — | retired |
 | `waremme.be` | — | — | — | active |
 | `watchfaces.be` | — | — | — | active |
 | `wavre.be` | — | — | — | active |

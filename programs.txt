@@ -1121,6 +1121,7 @@ pewrsr.ch	https://pewrsr.ch/security.txt
 piratenpartei.ch	https://www.piratenpartei.ch/.well-known/security.txt
 plan-les-ouates.ch	https://plan-les-ouates.ch/.well-known/security.txt
 pmodwrc.ch	https://www.pmodwrc.ch/.well-known/security.txt
+pocketpc.ch	https://www.pocketpc.ch/magazin/security-policy/
 pomona.ch	https://pomona.ch/.well-known/security.txt
 porrentruy.ch	https://www.porrentruy.ch/.well-known/security.txt
 post.ch	https://vdp.post.ch/p/Information-Security
@@ -1591,7 +1592,7 @@ nakliceno.cz	https://nakliceno.cz/.well-known/security.txt
 nakluky.cz	https://www.nakluky.cz/.well-known/security.txt
 nanospace.cz	https://nanospace.cz/.well-known/security.txt
 navolnenoze.cz	https://navolnenoze.cz/o-nas/soukromi/
-nejremeslnici.cz	https://www.nejremeslnici.cz/security.txt
+nejremeslnici.cz	https://csirt.saint-gobain.io/.well-known/security.txt
 nethost.cz	https://www.nethost.cz/en/security/
 nhr.cz	https://www.nhr.cz/.well-known/security.txt
 nic.cz	https://nic.cz/.well-known/security.txt
@@ -2116,7 +2117,7 @@ oberhausen.de	https://www.oberhausen.de/vdp
 oekolandbau.de	https://oekolandbau.de/.well-known/security.txt
 ohb.de	https://ohb.de/.well-known/security.txt
 op-marburg.de	https://www.op-marburg.de/.well-known/security.txt
-opencode.de	https://opencode.de/.well-known/security.txt
+opencode.de	https://zendis.dev/cvd
 openjur.de	https://openjur.de/.well-known/security.txt
 osnabrueck.de	https://www.osnabrueck.de/.well-known/security.txt
 ostsee-zeitung.de	https://www.ostsee-zeitung.de/.well-known/security.txt
@@ -2572,6 +2573,7 @@ bitrix24.es	https://www.bitrix24.es/.well-known/security.txt
 blablacar.es	https://www.blablacar.es/.well-known/security.txt
 bmw-motorrad.es	https://www.bmwgroup.com/en/general/Security.html
 bmw.es	https://www.bmwgroup.com/en/general/Security.html
+bureauveritas.es	https://www.bureauveritas.es/.well-known/security.txt
 capterra.es	https://www.capterra.es/.well-known/security.txt
 carrefour.es	https://carrefour.com/disclosure
 casaasia.es	https://casaasia.cat/politica-de-privacidad/
@@ -2761,6 +2763,7 @@ helsinginsanomat.fi	https://www.sanoma.com/en/responsible-disclosure-statement/
 helsinki.fi	https://www.helsinki.fi/.well-known/security.txt
 helsinkikanava.fi	https://helsinkikanava.fi/.well-known/security.txt
 hintaopas.fi	https://hintaopas.fi/.well-known/security.txt
+historianet.fi	https://historianet.fi/.well-known/security.txt
 hs.fi	https://www.sanoma.com/en/responsible-disclosure-statement/
 huoltovarmuuskeskus.fi	https://www.huoltovarmuuskeskus.fi/.well-known/security.txt
 hus.fi	https://www.hus.fi/.well-known/security.txt
@@ -3249,6 +3252,7 @@ amboss.com	https://www.amboss.com/us/legal/privacy-policy-overview
 americananthro.org	https://americananthro.org/.well-known/security.txt
 americansforthearts.org	https://americansforthearts.org/.well-known/security.txt
 amjmed.com	https://amjmed.com/.well-known/security.txt
+amjpathol.org	https://amjpathol.org/.well-known/security.txt
 ammann.com	https://www.ammann.com/security
 ampcode.com	https://ampcode.com/security
 amplify.com	https://amplify.com/report-a-vulnerability
@@ -3627,6 +3631,7 @@ carto.com	https://carto.com/.well-known/security.txt
 cartodb.com	https://carto.com/.well-known/security.txt
 casepoint.com	https://www.casepoint.com/vulnerability-disclosure-policy/
 cbi.eu	https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd
+ccsd.net	https://www.ccsd.net/.well-known/security.txt
 ccv.eu	https://www.ccv.eu/en/about-ccv/responsible-disclosure/
 cdnsciencepub.com	https://cdnsciencepub.com/.well-known/security.txt
 cdprojekt.com	https://www.cdprojekt.com/.well-known/security.txt
@@ -3816,6 +3821,7 @@ conferencebadge.com	https://www.conferencebadge.com/security
 conferences.center	https://www.conferences.center/.well-known/security.txt
 confluent.io	https://www.confluent.io/trust-and-security/
 confused.com	https://www.confused.com/privacy-and-security/security/security-disclosure-policy
+connaissancedesenergies.org	https://www.connaissancedesenergies.org/.well-known/security.txt
 connectwise.com	https://www.connectwise.com/company/trust/security/vulnerability-disclosure-policy
 consensys.io	https://github.com/Consensys-Incorporated/.github/blob/main/SECURITY.md
 consentmanager.net	https://consentmanager.net/security.txt
@@ -3886,6 +3892,7 @@ crowneplaza.com	https://www.ihg.com/content/us/en/customer-care/privacy-and-cook
 crunchbase.com	https://www.crunchbase.com/.well-known/security-policy.html
 crynetixnova.com	https://crynetixnova.com/legal/security
 cryptograb.io	https://read.cryptograb.wiki/cryptograb-affiliate/legal-info/legal-terms-privacy
+cryptomator.org	https://github.com/cryptomator/cryptomator/security/policy
 cryptonewsz.com	https://www.cryptonewsz.com/privacy-policy/
 crystl.dev	https://crystl.dev/.well-known/security.txt
 cside.com	https://cside.com/security
@@ -4321,7 +4328,7 @@ fansly.com	https://fansly.com/.well-known/security.txt
 fareharbor.com	https://fareharbor.com/.well-known/security.txt
 fark.com	https://www.fark.com/farq/faq/#How_do_I_report_a_bug_or_a_security_issue?
 fasebj.org	https://fasebj.org/.well-known/security.txt
-fast.io	https://fast.io/responsible-disclosure/
+fast.io	https://policies.fast.io/responsible-disclosure/
 fastly.com	https://www.fastly.com/security/report-security-issue
 fastmail.com	https://www.fastmail.com/bug-bounty/
 fau.eu	https://www.fau.eu/.well-known/security.txt
@@ -4417,7 +4424,7 @@ forjalibre.eu	https://codeberg.org/forgejo/governance/src/branch/main/SECURITY-P
 forsightfinance.com	https://forsightfinance.com/security
 fortinet.com	https://www.fortiguard.com/psirt_policy
 fortra.com	https://www.fortra.com/security/policy
-fortran.io	https://m.86piabet.com/.well-known/security.txt
+fortran.io	https://m.141piabet.com/.well-known/security.txt
 fortum.com	https://www.fortum.com/.well-known/security.txt
 forwardemail.net	https://github.com/forwardemail/.github/blob/main/SECURITY.md
 forwomeninscience.com	https://www.forwomeninscience.com/.well-known/security.txt
@@ -4578,6 +4585,7 @@ glia.com	https://www.glia.com/security-bounty
 glitter-graphics.com	https://www.glitter-graphics.com/security.txt
 global.com	https://global.com/bug-bounty-policy/
 globalbankingandfinance.com	https://www.globalbankingandfinance.com/privacy-policy/
+globalccsinstitute.com	https://globalccsinstitute.com/.well-known/security.txt
 globaleaks.org	https://github.com/globaleaks/globaleaks-whistleblowing-software/blob/stable/SECURITY.md
 globalgiving.org	https://www.globalgiving.org/.well-known/security.txt
 globalitfirm.net	https://www.globalitfirm.net/security.html
@@ -4942,6 +4950,7 @@ ionic.io	https://success.outsystems.com/Support/Security/Vulnerabilities
 ionicframework.com	https://success.outsystems.com/Support/Security/Vulnerabilities
 ionos.com	https://www.ionos.com/it-security
 iosco.org	https://iosco.org/.well-known/security.txt
+iotex.io	https://github.com/iotexproject/security/blob/main/SECURITY.md
 ipdb.org	https://ipdb.org/.well-known/security.txt
 ipetitions.com	https://www.ipetitions.com/.well-known/security.txt
 ipfire.org	https://www.ipfire.org/docs/devel/security-policy
@@ -5133,6 +5142,7 @@ labathena.com	https://labathena.com/security-center
 laerdal.com	https://www.laerdal.com/support/customer-service/vulnerability-disclosure/
 lafrenchtech.com	https://lafrenchtech.gouv.fr/.well-known/security.txt
 laliga.com	https://www.laliga.com/informacion-legal/laliga-cvd
+lambdalabs.com	https://lambda.com/.well-known/security.txt
 lancome-usa.com	https://www.lancome-usa.com/.well-known/security.txt
 langdock.com	https://langdock.com/vulnerability-disclosure-policy
 langfuse.com	https://langfuse.com/security/responsible-disclosure
@@ -5314,7 +5324,7 @@ maturitas.org	https://maturitas.org/.well-known/security.txt
 maxisciences.com	https://maxisciences.com/.well-known/security.txt
 maybelline.com	https://www.maybelline.com/.well-known/security.txt
 mayoclinicproceedings.org	https://mayoclinicproceedings.org/.well-known/security.txt
-mb8coin.io	https://m.86piabet.com/.well-known/security.txt
+mb8coin.io	https://m.141piabet.com/.well-known/security.txt
 mbari.org	https://mbari.org/.well-known/security.txt
 mckesson.com	https://www.mckesson.com/cybersecurity/coordinated-vulnerability-disclosure/
 mcpbay.pro	https://mcpbay.pro/vulnerability-disclosure.html
@@ -5536,7 +5546,7 @@ netflix.com	https://hackerone.com/netflix
 netflix.io	https://hackerone.com/netflix
 netflix.net	https://hackerone.com/netflix
 netgate.com	https://www.netgate.com/security/index.html
-netgear.com	https://www.netgear.com/about/security/
+netgear.com	https://www.netgear.com/security/product-security/
 netguru.com	https://www.netguru.com/report-a-vulnerability
 netim.com	https://www.netim.com/security.txt
 netmeister.org	https://www.netmeister.org/.well-known/security.txt
@@ -5672,6 +5682,7 @@ odoo.com	https://www.odoo.com/security-report
 offensai.com	https://www.offensai.com/vulnerability-disclosure
 offensive-security.com	https://www.offsec.com/community/bug-bounty/
 offloadsecurity.com	https://offloadsecurity.com/trust/responsible-disclosure
+offrun.dev	https://offrun.dev/.well-known/security.txt
 offsec.com	https://www.offsec.com/community/bug-bounty/
 offshore-analytics.com	https://offshore-analytics.com/security
 ogc.org	https://ogc.org/.well-known/security.txt
@@ -5846,7 +5857,7 @@ paysera.com	https://www.paysera.com/v2/en-RU/safety/bug-bounty-program
 pbgc.gov	https://www.pbgc.gov/about/policies/vulnerability-disclosure
 pbs.org	https://www.pbs.org/.well-known/security.txt
 pbskids.org	https://pbskids.org/.well-known/security.txt
-pbslearningmedia.org	https://www.pbslearningmedia.org/.well-known/security.txt
+pbslearningmedia.org	https://iowa.pbslearningmedia.org/.well-known/security.txt
 pca-cpa.org	https://pca-cpa.org/.well-known/security.txt
 pccomponentes.com	https://www.pccomponentes.com/.well-known/security.txt
 pch.net	https://www.pch.net/about/privacy
@@ -6174,6 +6185,7 @@ rentalcars.com	https://www.rentalcars.com/.well-known/security.txt
 rently.com	https://use.rently.com/responsible-disclosure/
 replicated.com	https://www.replicated.com/security
 reporternews.com	https://www.gannett.com/responsible-disclosure-program/
+repowise.dev	https://repowise.dev/legal/security
 requestfinance.com	https://requestfinance.com/security
 rescuetime.com	https://www.rescuetime.com/.well-known/security.txt
 resend.com	https://resend.com/security
@@ -7943,6 +7955,7 @@ gettyimages.nl	https://www.gettyimages.nl/.well-known/security.txt
 gezondheidsraad.nl	https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd
 gld.nl	https://www.regiogroei.nl/responsible-disclosure
 goda.nl	https://www.goda.nl/.well-known/security.txt
+gouda.nl	https://www.gouda.nl/responsible-disclosure/
 government.nl	https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd
 groningen.nl	https://www.slash2.nl/responsible-disclosure-policy
 groningermuseum.nl	https://www.slash2.nl/responsible-disclosure-policy
@@ -8269,6 +8282,7 @@ vicompany.nl	https://www.vicompany.nl/legal/responsible-disclosure
 vimexx.nl	https://www.vimexx.nl/security/bug-bounty
 vinted.nl	https://www.vinted.nl/.well-known/security.txt
 vitens.nl	https://vitens.nl/Privacy
+vluchtelingenwerk.nl	https://www.vluchtelingenwerk.nl/.well-known/security.txt
 vng.nl	https://www.informatiebeveiligingsdienst.nl/responsible-disclosure-english/
 vno-ncw.nl	https://www.vno-ncw.nl/.well-known/security.txt
 vodafone.nl	https://www.vodafone.nl/over-deze-website/privacy-en-disclaimer/report-security-leak.shtml
@@ -8515,7 +8529,7 @@ sbanken.no	https://sbanken.no/.well-known/security.txt
 sbm.no	https://www.sbm.no/.well-known/security.txt
 sikt.no	https://www.sikt.no/security-policy
 siv.no	https://www.sykehuspartner.no/siteassets/documents/sikkerhet---regionale-bruksvilkar/no-38---responsible-disclosure-policy-engelsk.pdf
-sivilrett.no	https://www.sivilrett.no/.well-known/security.txt
+sivilrett.no	https://sivilrett.no/.well-known/security.txt
 skatteetaten.no	https://www.skatteetaten.no/.well-known/security.txt
 snl.no	https://snl.no/.well-known/security.txt
 sor.no	https://www.sparebankennorge.no/.well-known/security.txt
@@ -8609,6 +8623,7 @@ ceo.com.pl	https://ceo.com.pl/.well-known/security.txt
 cert.pl	https://hack.cert.pl/
 certum.pl	https://www.certum.pl/.well-known/vdp.pdf
 chatazagadek.pl	https://chatazagadek.pl/.well-known/security.txt
+columbusenergy.pl	https://columbusenergy.pl/.well-known/security.txt
 decathlon.pl	https://vdp.decathlon.net
 denley.pl	https://iai-sa.com/.well-known/security.txt
 dietly.pl	https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail
@@ -9646,6 +9661,7 @@ biano.sk	https://www.biano.sk/.well-known/security.txt
 biznisweb.sk	https://www.biznisweb.sk/security.txt
 bux.sk	https://security.etnetera.cz/.well-known/security.txt
 csfd.sk	https://www.csfd.cz/vyvojari/
+decathlon.sk	https://vdp.decathlon.net
 dennikn.sk	https://dennikn.sk/.well-known/security.txt
 donio.sk	https://donio.sk/.well-known/security.txt
 etipos.sk	https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf

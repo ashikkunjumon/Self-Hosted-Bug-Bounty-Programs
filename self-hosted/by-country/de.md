@@ -338,7 +338,7 @@
 | `oekolandbau.de` | — | — | — | active |
 | `ohb.de` | — | — | — | active |
 | `op-marburg.de` | — | — | — | active |
-| `opencode.de` | — | — | — | retired |
+| `opencode.de` | [policy](https://zendis.dev/cvd) | recognition | — | active |
 | `openjur.de` | — | — | — | active |
 | `osnabrueck.de` | — | — | — | active |
 | `ostsee-zeitung.de` | — | — | — | active |

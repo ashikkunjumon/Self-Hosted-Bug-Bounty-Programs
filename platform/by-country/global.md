@@ -142,7 +142,7 @@
 | `crawler.ninja` | [policy](https://crawler.ninja/files/security-txt-values.txt) | monetary | yes | retired |
 | `creditkarma.com` | [policy](https://hackerone.com/creditkarma) | — | — | active |
 | `criminaldefenselawyer.com` | — | — | — | active |
-| `csosa.gov` | [policy](https://www.csosa.gov/vulnerability-disclosure-policy/) | — | — | active |
+| `csosa.gov` | [policy](https://www.csosa.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `cybereason.com` | [policy](https://www.levelblue.com/legal/privacy-policy) | — | — | active |
 | `cybersecurityventures.com` | [policy](https://cybersecurityventures.com/bug-bounty-blog/) | monetary | — | retired |
 | `dailypaws.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -543,7 +543,7 @@
 | `sysaid.com` | [policy](https://www.sysaid.com/responsible-disclosure) | — | — | retired |
 | `teamsnap.com` | [policy](https://www.teamsnap.com/responsible-disclosure-policy) | — | — | retired |
 | `teamviewer.com` | — | monetary | — | active |
-| `telekom.com` | [policy](https://www.telekom.com/bug-bounty-program) | monetary | — | active |
+| `telekom.com` | [policy](https://www.telekom.com/bug-bounty-program) | monetary | yes | active |
 | `telerik.com` | [policy](https://www.progress.com/security) | — | — | active |
 | `tenable.com` | [policy](https://www.tenable.com/security/report) | recognition | — | active |
 | `thebalance.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |

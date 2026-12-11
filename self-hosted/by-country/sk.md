@@ -1,6 +1,6 @@
 # Self-hosted programs — SK
 
-51 programs.
+52 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | `biznisweb.sk` | — | — | — | active |
 | `bux.sk` | — | — | — | active |
 | `csfd.sk` | [policy](https://www.csfd.cz/vyvojari/) | — | — | active |
+| `decathlon.sk` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dennikn.sk` | — | monetary | — | retired |
 | `donio.sk` | — | — | — | active |
 | `etipos.sk` | [policy](https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf) | monetary | — | active |

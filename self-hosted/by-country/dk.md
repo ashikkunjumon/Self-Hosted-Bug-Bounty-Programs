@@ -27,7 +27,7 @@
 | `bold.dk` | — | — | — | active |
 | `boligsiden.dk` | — | — | — | retired |
 | `bring.dk` | — | — | — | active |
-| `brk.dk` | — | — | — | expired |
+| `brk.dk` | — | — | — | active |
 | `byhistorie.dk` | — | — | — | active |
 | `cochrane.dk` | — | — | — | active |
 | `conferencemanager.dk` | — | — | — | active |
@@ -106,7 +106,7 @@
 | `luxplus.dk` | — | — | — | active |
 | `mascot.dk` | — | — | — | active |
 | `mensa.dk` | — | — | — | active |
-| `mitsdu.dk` | — | — | — | active |
+| `mitsdu.dk` | — | — | — | retired |
 | `mobilepay.dk` | [policy](https://vdp.vippsmobilepay.com) | — | — | active |
 | `netsite.dk` | — | — | — | active |
 | `nhl-data.dk` | — | — | — | active |
@@ -142,7 +142,7 @@
 | `sas.dk` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
 | `scannet.dk` | — | — | — | active |
 | `sciencemuseerne.dk` | — | — | — | active |
-| `sdunet.dk` | — | — | — | active |
+| `sdunet.dk` | — | — | — | retired |
 | `seoghoer.dk` | — | — | — | expired |
 | `sjfbank.dk` | — | — | — | active |
 | `skjernbank.dk` | — | — | — | active |

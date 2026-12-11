@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-143 programs.
+144 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | `helsinki.fi` | — | — | — | active |
 | `helsinkikanava.fi` | — | — | — | active |
 | `hintaopas.fi` | — | — | — | expired |
+| `historianet.fi` | — | — | — | active |
 | `hs.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `huoltovarmuuskeskus.fi` | — | — | — | expired |
 | `hus.fi` | — | — | — | active |

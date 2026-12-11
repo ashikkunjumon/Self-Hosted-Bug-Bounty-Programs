@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-197 programs.
+198 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@
 | `cert.pl` | [policy](https://hack.cert.pl/) | monetary | — | active |
 | `certum.pl` | [policy](https://www.certum.pl/.well-known/vdp.pdf) | monetary | — | active |
 | `chatazagadek.pl` | — | — | — | active |
+| `columbusenergy.pl` | — | — | — | active |
 | `decathlon.pl` | [policy](https://vdp.decathlon.net) | — | — | retired |
 | `denley.pl` | — | — | — | active |
 | `dns.pl` | — | — | — | active |
@@ -160,7 +161,7 @@
 | `rossmann.pl` | — | — | — | active |
 | `rybnik.com.pl` | — | — | — | active |
 | `sensus.pl` | — | — | — | active |
-| `siepomaga.pl` | [policy](https://fundigic.com/#polityka-komunikacji) | — | — | active |
+| `siepomaga.pl` | [policy](https://fundigic.com/#polityka-komunikacji) | — | — | retired |
 | `skapiec.pl` | — | — | — | active |
 | `skupszop.pl` | — | — | — | active |
 | `somfy.pl` | [policy](https://vdp.somfy-group.com/) | — | — | active |

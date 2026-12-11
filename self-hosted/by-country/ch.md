@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-450 programs.
+451 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -284,6 +284,7 @@
 | `piratenpartei.ch` | — | — | — | active |
 | `plan-les-ouates.ch` | — | — | — | active |
 | `pmodwrc.ch` | — | — | — | expired |
+| `pocketpc.ch` | [policy](https://www.pocketpc.ch/magazin/security-policy/) | — | — | active |
 | `pomona.ch` | — | — | — | active |
 | `porrentruy.ch` | — | — | — | active |
 | `post.ch` | [policy](https://vdp.post.ch/p/Information-Security) | — | — | active |
@@ -405,7 +406,7 @@
 | `tui.ch` | [policy](https://vdp.tui.com/p/Policy) | — | — | active |
 | `tvo-online.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `ubique.ch` | — | — | — | expired |
-| `umb.ch` | — | — | — | active |
+| `umb.ch` | — | — | — | expired |
 | `uncoded.ch` | — | — | — | active |
 | `unibe.ch` | — | — | — | expired |
 | `unicef.ch` | — | — | — | retired |
@@ -444,12 +445,12 @@
 | `wohlen.ch` | — | — | — | active |
 | `workzeitung.ch` | — | — | — | active |
 | `woz.ch` | — | — | — | active |
-| `wwz.ch` | [policy](https://github.com/wwz-ag/security-policy) | — | yes | retired |
+| `wwz.ch` | [policy](https://github.com/wwz-ag/security-policy) | — | yes | active |
 | `zellerag.ch` | — | — | — | active |
 | `zg.ch` | — | — | — | active |
 | `zhaw.ch` | — | — | — | expired |
 | `zhbluzern.ch` | — | — | — | active |
-| `zkb.ch` | [policy](https://www.zkb.ch/reporting-security-vulnerabilities) | monetary | yes | expired |
+| `zkb.ch` | [policy](https://www.zkb.ch/reporting-security-vulnerabilities) | monetary | yes | active |
 | `zofingen.ch` | — | — | — | active |
 | `zuerich.ch` | — | — | — | active |
 | `zugerkb.ch` | — | — | — | active |

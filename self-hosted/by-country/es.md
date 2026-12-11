@@ -1,6 +1,6 @@
 # Self-hosted programs — ES
 
-111 programs.
+112 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | `betway.es` | — | — | — | expired |
 | `bigmat.es` | — | — | — | active |
 | `bitrix24.es` | — | — | — | active |
+| `bureauveritas.es` | — | — | — | active |
 | `capterra.es` | — | — | — | active |
 | `carrefour.es` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casaasia.es` | [policy](https://casaasia.cat/politica-de-privacidad/) | — | — | expired |
@@ -85,7 +86,7 @@
 | `redestelecom.es` | — | recognition | — | active |
 | `renault.es` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `sage.es` | [policy](https://www.sage.com/en-gb/trust-security/) | recognition | — | active |
-| `sepaesp.es` | [policy](https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html) | — | — | active |
+| `sepaesp.es` | [policy](https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html) | monetary | — | active |
 | `slid.es` | — | — | — | active |
 | `sodexo.es` | [policy](https://vdp.sodexo.com) | — | — | expired |
 | `solcasino.es` | — | — | — | active |
