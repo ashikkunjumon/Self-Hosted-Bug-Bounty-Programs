@@ -1,6 +1,6 @@
 # Self-hosted programs — UA
 
-63 programs.
+65 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@
 | `grmu.com.ua` | — | — | — | active |
 | `id.gov.ua` | — | — | — | active |
 | `irbis-nbuv.gov.ua` | — | — | — | active |
-| `japan-cars.com.ua` | — | — | — | active |
+| `japan-cars.com.ua` | — | — | — | retired |
 | `jetsetter.ua` | — | — | — | retired |
 | `kg.ua` | [policy](https://kg.ua/sc_txt/security-policy.html) | — | — | active |
 | `kontramarka.ua` | — | — | — | active |
@@ -65,5 +65,7 @@
 | `vkksu.gov.ua` | [policy](https://www.vkksu.gov.ua/userfiles/doc/sec/secpolicy.txt) | recognition | — | active |
 | `vntu.edu.ua` | [policy](https://vntu.edu.ua/files/security.html) | monetary | — | active |
 | `vodiy.ua` | — | — | — | retired |
+| `work.ua` | [policy](https://www.work.ua/bounty.txt) | — | — | active |
+| `yaware.com.ua` | — | — | — | active |
 | `zntu.edu.ua` | — | — | — | active |
 | `zp.edu.ua` | — | — | — | active |

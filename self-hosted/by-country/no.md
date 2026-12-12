@@ -1,6 +1,6 @@
 # Self-hosted programs — NO
 
-247 programs.
+248 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -243,6 +243,7 @@
 | `vestfoldfylke.no` | — | recognition | — | expired |
 | `vestlandfylke.no` | [policy](https://www.vestlandfylke.no/security-policy) | — | — | expired |
 | `vestreviken.no` | [policy](https://www.sykehuspartner.no/siteassets/documents/sikkerhet---regionale-bruksvilkar/no-38---responsible-disclosure-policy-engelsk.pdf) | — | — | active |
+| `vetinst.no` | — | — | — | active |
 | `vg.no` | [policy](https://www.schibsted.com/about/security-in-schibsted/schibsted-security-policy/) | — | — | active |
 | `viivilla.no` | — | — | — | active |
 | `vikingtidsmuseet.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |

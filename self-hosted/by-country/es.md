@@ -1,13 +1,13 @@
 # Self-hosted programs — ES
 
-112 programs.
+113 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `1and1.es` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `2kgam.es` | — | — | — | active |
 | `99designs.es` | — | — | — | active |
-| `active24.es` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | active |
+| `active24.es` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | retired |
 | `adeje.es` | — | — | — | active |
 | `albastar.es` | — | — | — | active |
 | `arsys.es` | [policy](https://www.arsys.es/it-security) | monetary | — | active |
@@ -86,6 +86,7 @@
 | `redestelecom.es` | — | recognition | — | active |
 | `renault.es` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `sage.es` | [policy](https://www.sage.com/en-gb/trust-security/) | recognition | — | active |
+| `selectra.es` | — | — | — | active |
 | `sepaesp.es` | [policy](https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html) | monetary | — | active |
 | `slid.es` | — | — | — | active |
 | `sodexo.es` | [policy](https://vdp.sodexo.com) | — | — | expired |

@@ -94,7 +94,7 @@
 | `jppol.dk` | — | — | — | active |
 | `jubii.dk` | — | — | — | active |
 | `justitsministeriet.dk` | — | — | — | active |
-| `jv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
+| `jv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
 | `kilroy.dk` | — | — | — | retired |
 | `kk.dk` | — | — | — | active |
 | `kobenhavnliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-531 programs.
+532 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@
 | `4daagse.nl` | — | — | — | active |
 | `achmea.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `acm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | active |
+| `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | retired |
 | `ad-academie.nl` | [policy](https://www.ad-academie.nl/privacystatement/responsible-disclosure) | — | yes | retired |
 | `aedes.nl` | — | — | — | active |
 | `afas.nl` | [policy](https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure) | — | yes | active |
@@ -513,6 +513,7 @@
 | `werkenvoornederland.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `werkspot.nl` | — | — | — | expired |
 | `wikikids.nl` | — | — | — | active |
+| `wikiwijs.nl` | — | — | — | active |
 | `windesheim.nl` | [policy](https://www.windesheim.com/getmedia/e3e30de8-6c9b-4db5-9a68-5998d52b4d8b/Responsible-disclosure-policy-Windesheim.pdf) | — | — | active |
 | `wodc.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `woonbond.nl` | — | — | — | active |

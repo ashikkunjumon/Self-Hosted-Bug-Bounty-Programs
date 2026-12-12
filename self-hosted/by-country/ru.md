@@ -38,7 +38,7 @@
 | `photographer.ru` | — | recognition | — | active |
 | `privetmir.ru` | — | — | — | retired |
 | `rgs.ru` | — | — | — | active |
-| `rus-buket.ru` | — | — | — | active |
+| `rus-buket.ru` | — | — | — | retired |
 | `saby.ru` | — | monetary | — | active |
 | `sbis.ru` | — | monetary | — | active |
 | `sravni.ru` | — | — | — | retired |

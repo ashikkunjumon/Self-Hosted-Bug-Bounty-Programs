@@ -313,7 +313,7 @@
 | `market.se` | — | — | — | active |
 | `matsmart.se` | — | — | — | expired |
 | `mau.se` | — | — | — | active |
-| `max.se` | — | — | — | active |
+| `max.se` | — | — | — | retired |
 | `mcf.se` | — | — | — | active |
 | `mdh.se` | — | — | — | expired |
 | `mdu.se` | — | — | — | expired |
@@ -352,7 +352,7 @@
 | `nordiskamuseet.se` | — | — | — | expired |
 | `nordnet.se` | [policy](https://www.nordnet.se/security-disclosure) | recognition | — | active |
 | `norrkoping.se` | — | — | — | active |
-| `norrtalje.se` | — | — | — | expired |
+| `norrtalje.se` | — | — | — | retired |
 | `norrteljetidning.se` | — | — | — | active |
 | `notino.se` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `nrm.se` | — | — | — | active |
@@ -461,7 +461,7 @@
 | `smp.se` | — | — | — | active |
 | `smt.se` | — | — | — | active |
 | `socialdemokraterna.se` | — | — | — | active |
-| `socialstyrelsen.se` | — | — | — | active |
+| `socialstyrelsen.se` | — | — | — | retired |
 | `soderhamn.se` | — | — | — | active |
 | `soderkoping.se` | — | — | — | active |
 | `sodersjukhuset.se` | — | — | — | active |

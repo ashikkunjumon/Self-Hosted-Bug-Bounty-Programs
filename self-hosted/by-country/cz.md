@@ -375,7 +375,7 @@
 | `ujv.cz` | — | — | — | active |
 | `ulekare.cz` | — | — | — | active |
 | `umprum.cz` | — | — | — | active |
-| `usetreno.cz` | — | — | — | retired |
+| `usetreno.cz` | — | — | — | active |
 | `varnsdorf.cz` | — | — | — | active |
 | `vas-hosting.cz` | — | — | — | active |
 | `vedos.cz` | [policy](https://vedos.cz/security-policy) | — | — | active |

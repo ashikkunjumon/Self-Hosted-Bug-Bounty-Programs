@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-531 programs.
+532 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@
 | `desy.de` | — | monetary | — | active |
 | `deutsche-bank.de` | — | — | — | active |
 | `deutsche-rentenversicherung.de` | — | — | — | active |
-| `dfb.de` | — | recognition | — | active |
+| `dfb.de` | [policy](https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung) | recognition | — | active |
 | `dfg.de` | — | — | — | active |
 | `dfs.de` | — | — | — | active |
 | `dguv.de` | — | — | — | active |
@@ -245,6 +245,7 @@
 | `immowelt.de` | — | — | — | active |
 | `in-berlin.de` | — | — | — | active |
 | `ingolstadt.de` | [policy](https://www.ingolstadt.de/Schwachstelle-melden) | monetary | yes | active |
+| `inside-digital.de` | — | — | — | active |
 | `ionos.de` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `irbnet.de` | — | — | — | active |
 | `iserv.de` | — | — | — | active |
@@ -440,7 +441,7 @@
 | `th-deg.de` | — | — | — | active |
 | `th-wildau.de` | — | — | — | expired |
 | `tha.de` | — | — | — | active |
-| `thi.de` | — | — | — | retired |
+| `thi.de` | — | — | — | active |
 | `thomann.de` | — | — | — | active |
 | `thueringer-allgemeine.de` | — | — | — | active |
 | `thws.de` | — | — | — | active |
@@ -484,7 +485,7 @@
 | `uni-muenster.de` | [policy](https://www.uni-muenster.de/CERT/en/incidents/) | recognition | — | active |
 | `uni-oldenburg.de` | — | — | — | active |
 | `uni-osnabrueck.de` | — | — | — | expired |
-| `uni-paderborn.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | active |
+| `uni-paderborn.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | expired |
 | `uni-stuttgart.de` | — | — | — | active |
 | `uni-ulm.de` | — | — | — | active |
 | `uni-vechta.de` | — | — | — | active |
@@ -495,7 +496,7 @@
 | `unternehmertum.de` | [policy](https://www.unternehmertum.de/security-policy) | recognition | — | retired |
 | `uol.de` | — | — | — | active |
 | `uos.de` | — | — | — | expired |
-| `upb.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | active |
+| `upb.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | expired |
 | `usd.de` | [policy](https://www.usd.de/meldung-bug-oder-schwachstelle/) | — | — | active |
 | `utb.de` | — | — | — | active |
 | `utopia.de` | — | — | — | retired |

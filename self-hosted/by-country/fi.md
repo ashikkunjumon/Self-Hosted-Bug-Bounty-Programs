@@ -108,7 +108,7 @@
 | `rakennuslehti.fi` | — | recognition | — | active |
 | `rakennustieto.fi` | — | — | — | active |
 | `rakentaja.fi` | — | — | — | active |
-| `risingshadow.fi` | — | — | — | active |
+| `risingshadow.fi` | — | — | — | retired |
 | `sanoma.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | expired |
 | `satakunnankansa.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `seravo.fi` | — | — | — | active |

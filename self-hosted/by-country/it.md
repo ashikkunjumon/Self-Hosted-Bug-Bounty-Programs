@@ -61,7 +61,7 @@
 | `peacelink.it` | [policy](https://www.peacelink.it/peacelink/sicurezza) | recognition | yes | active |
 | `pixartprinting.it` | — | — | — | active |
 | `privacylab.it` | — | — | — | active |
-| `radioradicale.it` | — | — | — | active |
+| `radioradicale.it` | — | — | — | retired |
 | `rhoss.it` | [policy](https://www.rhoss.it/cyber-resilience-act/) | — | — | retired |
 | `richslots.it` | — | — | — | retired |
 | `riello-solartech.it` | [policy](https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure) | monetary | — | active |

@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-654 programs.
+656 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -106,6 +106,7 @@
 | `capital.com` | [policy](https://app.intigriti.com/programs/capitalcom/capitalcom/detail) | monetary | — | active |
 | `carsdirect.com` | — | — | — | active |
 | `casepoint.com` | [policy](https://www.casepoint.com/vulnerability-disclosure-policy/) | — | — | retired |
+| `cat.com` | [policy](https://www.cat.com/en_US/support/maintenance/c/report-potential-information-security-vulnerabilities.html) | monetary | — | active |
 | `cengage.com` | — | recognition | — | expired |
 | `cfpb.gov` | [policy](https://www.consumerfinance.gov/vulnerability-disclosure-policy/) | — | — | active |
 | `chat.openai.com` | [policy](https://openai.com/policies/coordinated-vulnerability-disclosure-policy) | monetary | — | active |
@@ -382,6 +383,7 @@
 | `nautadutilh.com` | [policy](https://www.nautadutilh.com/en/responsible-disclosure) | — | — | active |
 | `ncua.gov` | [policy](https://ncua.gov/vulnerability-disclosure-policy) | monetary | — | retired |
 | `nedap.com` | [policy](https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy) | — | yes | active |
+| `neon.com` | [policy](https://neon.com/docs/security/security-reporting) | monetary | — | active |
 | `netflix.com` | [policy](https://hackerone.com/netflix) | — | — | active |
 | `netflix.io` | [policy](https://hackerone.com/netflix) | — | — | active |
 | `netflix.net` | [policy](https://hackerone.com/netflix) | — | — | active |
@@ -419,10 +421,10 @@
 | `ory.com` | [policy](https://www.ory.com/docs/ecosystem/security) | — | — | active |
 | `oshrc.gov` | [policy](https://www.oshrc.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `ourfabriq.com` | [policy](https://ourfabriq.com/responsible-disclosure-policy) | monetary | yes | retired |
-| `outbrain.com` | [policy](https://www.outbrain.com/security/bug-bounty/) | monetary | yes | active |
 | `overture.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
 | `ovh.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
 | `ovhcloud.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
+| `ox.io` | [policy](https://vdp.open-xchange.com/) | — | — | expired |
 | `paddle.com` | [policy](https://www.paddle.com/vulnerability-disclosure-policy) | recognition | — | active |
 | `pagerduty.com` | [policy](https://www.pagerduty.com/security/disclosure/) | monetary | yes | retired |
 | `parents.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -475,7 +477,7 @@
 | `ring.com` | [policy](https://hackerone.com/ring) | — | — | active |
 | `robinhood.com` | [policy](https://hackerone.com/robinhood) | — | — | active |
 | `roche.com` | [policy](https://hackerone.com/roche?view_policy=true) | — | — | active |
-| `rockstargames.com` | [policy](https://hackerone.com/rockstargames?type=team) | — | — | expired |
+| `rockstargames.com` | [policy](https://hackerone.com/rockstargames?type=team) | — | — | active |
 | `rohde-schwarz.com` | — | — | — | active |
 | `rolls-roycemotorcars.com` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `rubyonrails.org` | [policy](https://rubyonrails.org/security) | swag | — | active |
