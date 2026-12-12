@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-532 programs.
+533 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -173,6 +173,7 @@
 | `focus.de` | [policy](https://www.burda-forward.de/en/security/) | recognition | — | active |
 | `foerderdatenbank.de` | — | — | — | expired |
 | `foodsharing.de` | [policy](https://foodsharing.network/content?sub=security) | — | — | expired |
+| `fosbury-tech.de` | [policy](https://fosbury-tech.de/en/sicherheit.html) | recognition | yes | active |
 | `fragdenstaat.de` | — | — | — | active |
 | `freelancermap.de` | — | — | — | active |
 | `freenet.de` | — | — | — | active |

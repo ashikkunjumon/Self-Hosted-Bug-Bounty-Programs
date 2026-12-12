@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-117 programs.
+118 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -102,6 +102,7 @@
 | `sescpr.com.br` | [policy](https://www.sescpr.com.br/politica-de-privacidade) | — | — | active |
 | `sistemafiep.org.br` | — | — | — | active |
 | `softplan.com.br` | — | — | — | active |
+| `softwarepublico.gov.br` | — | — | — | active |
 | `spdiario.com.br` | — | — | — | active |
 | `tacontratado.com.br` | — | — | — | active |
 | `tche.br` | — | — | — | expired |

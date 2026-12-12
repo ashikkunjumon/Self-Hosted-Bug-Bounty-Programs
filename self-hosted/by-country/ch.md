@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-451 programs.
+454 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | `abuse.ch` | — | — | — | active |
 | `adfinis-sygroup.ch` | — | — | — | retired |
 | `adliswil.ch` | — | — | — | active |
+| `aeis.ch` | — | — | — | active |
 | `ajour.ch` | — | — | — | active |
 | `allianceswisspass.ch` | — | recognition | — | active |
 | `alltron.ch` | — | — | — | active |
@@ -165,6 +166,7 @@
 | `hin.ch` | — | — | — | active |
 | `holz-bois-legno.ch` | — | — | — | active |
 | `homegate.ch` | — | — | — | active |
+| `horgen.ch` | — | — | — | active |
 | `hornbach.ch` | — | — | — | active |
 | `hostpoint.ch` | [policy](https://www.hostpoint.ch/bugbounty/) | monetary | — | active |
 | `hotelleriesuisse.ch` | — | — | — | active |
@@ -225,6 +227,7 @@
 | `localsearch.ch` | — | monetary | — | active |
 | `locarnofestival.ch` | — | — | — | active |
 | `lqj.ch` | — | — | — | active |
+| `lu.ch` | [policy](https://informatik.lu.ch/vdp) | — | yes | active |
 | `luks.ch` | — | recognition | — | active |
 | `lups.ch` | — | — | — | expired |
 | `luzern.ch` | [policy](https://informatik.lu.ch/vdp) | — | yes | active |
@@ -337,7 +340,7 @@
 | `sihf.ch` | — | — | — | active |
 | `sion.ch` | — | — | — | active |
 | `siwf.ch` | — | — | — | active |
-| `sky.ch` | — | — | — | expired |
+| `sky.ch` | — | — | — | retired |
 | `slotcoordination.ch` | — | — | — | active |
 | `smgv.ch` | — | — | — | active |
 | `smood.ch` | — | — | — | active |
@@ -389,8 +392,8 @@
 | `tcs.ch` | — | — | — | active |
 | `tele1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `teleboy.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/teleboy-bug-bounty) | monetary | — | retired |
-| `telem1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
-| `telezueri.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
+| `telem1.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
+| `telezueri.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `theaterspektakel.ch` | — | — | — | active |
 | `theaterwissenschaft.ch` | — | — | — | expired |
 | `thomannmusic.ch` | — | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — IO
 
-70 programs.
+78 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -21,6 +21,8 @@
 | `clubhouse.io` | [policy](https://www.shortcut.com/disclosure/) | recognition | — | retired |
 | `cncf.io` | [policy](https://contribute.cncf.io/security/) | swag | — | retired |
 | `complify.io` | [policy](https://complify.io/security/disclosure) | recognition | yes | active |
+| `crewkit.io` | [policy](https://crewkit.io/security) | — | — | active |
+| `crossell.io` | [policy](https://www.crossell.io/security) | — | yes | active |
 | `customer.io` | [policy](https://customer.io/legal/reporting-vulnerability) | swag | — | retired |
 | `d-card.io` | [policy](https://d-card.io/security) | — | — | active |
 | `disclose.io` | [policy](https://disclose.io/security/) | recognition | yes | active |
@@ -28,7 +30,9 @@
 | `docs.szns.io` | [policy](https://docs.szns.io/smart-contracts/bug-bounty) | monetary | — | retired |
 | `flagon.io` | [policy](https://www.flagon.io/security) | — | yes | retired |
 | `flanks.io` | [policy](https://www.flanks.io/responsible-disclosure) | — | — | active |
+| `gitbook.io` | [policy](https://yubit.gitbook.io/yubit/other-help/yubit-bug-bounty-program) | monetary | — | active |
 | `gitpod.io` | [policy](https://ona.com/docs/ona/security/report) | — | yes | retired |
+| `gladia.io` | [policy](https://www.gladia.io/bug-bounty) | monetary | yes | active |
 | `hackhq.io` | [policy](https://hackhq.io/security) | — | yes | active |
 | `honeycomb.io` | [policy](https://docs.honeycomb.io/security-compliance/bug-bounty-program) | monetary | — | retired |
 | `hrpartner.io` | [policy](https://www.hrpartner.io/security.html) | — | — | retired |
@@ -47,6 +51,7 @@
 | `multihub.io` | [policy](https://www.multihub.io/security) | monetary | — | retired |
 | `mydukaan.io` | [policy](https://mydukaan.io/bugbounty/) | monetary | — | retired |
 | `netrisk.io` | [policy](https://www.netrisk.io/responsible-disclosure) | — | — | retired |
+| `nex-flow.io` | [policy](https://www.nex-flow.io/security/policy.html) | monetary | yes | active |
 | `onpay.io` | [policy](https://onpay.io/responsible-disclosure) | monetary | yes | active |
 | `overblock.io` | [policy](https://overblock.io/security) | recognition | — | expired |
 | `parity.io` | [policy](https://www.parity.io/bug-bounty) | monetary | — | retired |
@@ -64,6 +69,7 @@
 | `siteconnect.io` | [policy](https://siteconnect.io/security-hall-of-fame/) | recognition | — | retired |
 | `smokescreen.io` | [policy](https://www.smokescreen.io/responsible-disclosure-policy/) | monetary | — | retired |
 | `sociality.io` | [policy](https://sociality.io/security) | monetary | — | active |
+| `subimage.io` | [policy](https://www.subimage.io/trust/vulnerability-disclosure) | monetary | yes | active |
 | `synthesia.io` | [policy](https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia) | — | — | retired |
 | `takt.io` | [policy](https://www.takt.io/legal/responsible-disclosure-policy) | — | yes | active |
 | `thelibrarian.io` | [policy](https://thelibrarian.io/vulnerability-disclosure-policy) | recognition | yes | active |
@@ -71,6 +77,8 @@
 | `unloq.io` | [policy](https://unloq.io/security) | — | — | retired |
 | `vakilat.io` | [policy](https://www.vakilat.io/security) | recognition | — | active |
 | `validateemail.io` | [policy](https://validateemail.io/security) | monetary | yes | active |
+| `veesion.io` | [policy](https://veesion.io/en/report-a-vulnerability/) | monetary | yes | active |
 | `vikingqa.io` | [policy](https://vikingqa.io/security/responsible-disclosure) | recognition | yes | retired |
 | `webdisk.io` | [policy](https://webdisk.io/vdp) | recognition | yes | active |
 | `whalebone.io` | [policy](https://www.whalebone.io/vulnerability-disclosure-policy) | — | yes | retired |
+| `xygeni.io` | [policy](https://xygeni.io/security/) | — | — | active |

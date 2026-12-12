@@ -1,6 +1,6 @@
 # Self-hosted programs — TR
 
-40 programs.
+41 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -43,4 +43,5 @@
 | `turkegitimsen.org.tr` | — | — | — | retired |
 | `turmob.org.tr` | — | — | — | active |
 | `ufuk.edu.tr` | — | — | — | active |
+| `urly.tr` | [policy](https://urly.tr/security) | — | yes | active |
 | `yandex.com.tr` | [policy](https://ya.cc/t/1cSZixjB3gkSva) | monetary | — | active |

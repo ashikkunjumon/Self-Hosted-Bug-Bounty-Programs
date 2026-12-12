@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-532 programs.
+535 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -273,6 +273,7 @@
 | `leergeld.nl` | [policy](https://www.platecms.com/responsible-disclosure) | recognition | yes | active |
 | `leeuwarden.nl` | [policy](https://www.leeuwarden.nl/nl/responsible-disclosure) | monetary | — | active |
 | `leiden.nl` | [policy](https://gemeente.leiden.nl/formulieren/melding-van-een-beveiligingslek-of-ict-probleem/) | — | — | active |
+| `leidenuniv.nl` | [policy](https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf) | monetary | — | expired |
 | `letsserve.nl` | [policy](https://www.letsserve.nl/over-ons/responsible-disclosure-beleid/) | — | — | expired |
 | `lhv.nl` | — | — | — | expired |
 | `liander.nl` | [policy](https://www.alliander.com/nl/coordinated-vulnerability-disclosure/) | swag | yes | active |
@@ -282,6 +283,7 @@
 | `loketgezondleven.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `longfonds.nl` | — | — | — | active |
 | `lumc.nl` | [policy](https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/) | recognition | yes | active |
+| `lumero.nl` | [policy](https://lumero.nl/en/security/) | recognition | yes | active |
 | `maasschilder-limburg.nl` | — | — | — | active |
 | `maastrichtuniversity.nl` | — | — | — | active |
 | `makro.nl` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
@@ -304,8 +306,9 @@
 | `movisie.nl` | — | — | — | active |
 | `mr-online.nl` | — | — | — | active |
 | `mumc.nl` | — | — | — | active |
-| `muziekgebouw.nl` | — | — | — | retired |
+| `muziekgebouw.nl` | — | — | — | active |
 | `muziekschatten.nl` | — | — | — | active |
+| `myclusters.nl` | [policy](https://www.myclusters.nl/policy/vulnerability-disclosure) | — | yes | active |
 | `nationaalarchief.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `nationaleombudsman.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `naturalis.nl` | [policy](https://www.naturalis.nl/en/responsible-disclosure) | — | — | retired |
@@ -471,7 +474,7 @@
 | `trustedshops.nl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
 | `tudelft.nl` | [policy](https://www.tudelft.nl/responsible-disclosure-van-kwetsbaarheden) | monetary | yes | active |
 | `tue.nl` | [policy](https://assets.w3.tue.nl/w/fileadmin/content/universiteit/diensten/IMS/RFC2350_1.10.pdf) | monetary | — | active |
-| `tvblik.nl` | — | monetary | — | active |
+| `tvblik.nl` | — | monetary | — | retired |
 | `tweedekamer.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `umcutrecht.nl` | [policy](https://z-cert.nl/cvd-melden/) | recognition | — | active |
 | `unesco.nl` | — | — | — | active |

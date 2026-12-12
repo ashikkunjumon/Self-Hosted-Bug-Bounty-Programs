@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-589 programs.
+591 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -146,6 +146,7 @@
 | `fortum.se` | — | recognition | — | active |
 | `fredriksdal.se` | — | — | — | active |
 | `fysioterapeuterna.se` | — | — | — | active |
+| `gallivare.se` | — | — | — | active |
 | `gavle.se` | — | — | — | active |
 | `gd.se` | — | — | — | active |
 | `gear4music.se` | — | — | — | active |
@@ -417,6 +418,7 @@
 | `rikshandboken-bhv.se` | — | — | — | active |
 | `riksrevisionen.se` | — | — | — | active |
 | `rmv.se` | — | — | — | active |
+| `robertsfors.se` | — | — | — | active |
 | `ronneby.se` | — | — | — | active |
 | `royalcourt.se` | — | — | — | active |
 | `rvn.se` | — | — | — | active |
@@ -489,7 +491,7 @@
 | `su.se` | — | — | — | active |
 | `sundbyberg.se` | — | — | — | active |
 | `sundsvall.se` | — | — | — | active |
-| `sunet.se` | — | recognition | — | active |
+| `sunet.se` | — | recognition | — | retired |
 | `sunne.se` | — | — | — | active |
 | `suntarbetsliv.se` | — | — | — | active |
 | `svalov.se` | — | — | — | active |

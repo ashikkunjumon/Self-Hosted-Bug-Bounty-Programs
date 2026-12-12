@@ -52,7 +52,7 @@
 | `casinoking.be` | — | — | — | active |
 | `ccbrugge.be` | — | — | — | active |
 | `ccha.be` | — | — | — | retired |
-| `ccsint-niklaas.be` | — | — | — | active |
+| `ccsint-niklaas.be` | — | — | — | retired |
 | `century21.be` | — | — | — | active |
 | `ciney.be` | — | — | — | active |
 | `clickx.be` | — | — | — | active |
@@ -95,7 +95,7 @@
 | `facts.be` | — | — | — | active |
 | `fedustria.be` | — | — | — | expired |
 | `fixpart.be` | — | — | — | active |
-| `flagey.be` | — | — | — | active |
+| `flagey.be` | — | — | — | retired |
 | `flandersexpo.be` | — | — | — | active |
 | `flemalle.be` | — | — | — | active |
 | `flixbus.be` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
@@ -215,7 +215,7 @@
 | `peer.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
-| `plantentuinmeise.be` | — | — | — | active |
+| `plantentuinmeise.be` | — | — | — | retired |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `pluxee.be` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -238,7 +238,7 @@
 | `rumst.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `sambreville.be` | — | — | — | active |
 | `samsonite.be` | — | — | — | active |
-| `schouwburgkortrijk.be` | — | — | — | active |
+| `schouwburgkortrijk.be` | — | — | — | retired |
 | `secudoc.be` | [policy](https://www.secudoc.nl/security-policy-for-secudoc) | recognition | — | active |
 | `sentra.be` | — | — | — | active |
 | `sidem.be` | — | — | — | expired |

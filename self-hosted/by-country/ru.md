@@ -1,6 +1,6 @@
 # Self-hosted programs — RU
 
-46 programs.
+47 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@
 | `tbank.ru` | — | — | — | active |
 | `tutu.ru` | — | — | — | active |
 | `vl.ru` | — | — | — | active |
+| `volsu.ru` | — | — | — | active |
 | `vstu.ru` | [policy](https://docs.moodle.org/dev/Moodle_security_procedures) | — | — | expired |
 | `wikiznanie.ru` | — | — | — | active |
 | `x5.ru` | — | — | — | retired |

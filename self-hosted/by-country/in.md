@@ -1,6 +1,6 @@
 # Self-hosted programs — IN
 
-51 programs.
+52 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | `telco.in` | — | — | — | retired |
 | `timesinternet.in` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
 | `twinkl.co.in` | — | — | — | retired |
+| `virg.in` | — | — | — | active |
 | `vistaprint.in` | — | — | — | active |
 | `xfence.in` | [policy](https://xfence.in/security-policy) | monetary | yes | retired |
 | `zangler.in` | [policy](https://zangler.in/security) | monetary | — | retired |

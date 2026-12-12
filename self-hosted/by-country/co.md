@@ -1,12 +1,13 @@
 # Self-hosted programs — CO
 
-16 programs.
+17 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `coda.co` | [policy](https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy/) | monetary | — | retired |
 | `deps.co` | [policy](https://www.deps.co/security/) | — | yes | retired |
 | `doulado.co` | [policy](https://doulado.co/security-vulnerability-disclosure-policy/) | — | yes | retired |
+| `elogic.co` | [policy](https://elogic.co/risk-register/) | monetary | yes | active |
 | `halocard.co` | [policy](https://halocard.co/security) | — | yes | active |
 | `mural.co` | [policy](https://www.mural.co/terms/bug-bounty-program) | monetary | — | retired |
 | `oceanbottle.co` | [policy](https://your.oceanbottle.co/responsible-disclosure-policy) | — | — | active |

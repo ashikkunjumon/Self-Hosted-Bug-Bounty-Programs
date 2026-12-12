@@ -1,6 +1,6 @@
 # Platform-hosted programs — NL
 
-42 programs.
+43 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@
 | `parool.nl` | — | monetary | — | active |
 | `pzc.nl` | — | monetary | — | active |
 | `qmusic.nl` | — | monetary | — | active |
+| `regiobank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `rtlxl.nl` | — | monetary | — | active |
 | `snsbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `sportnieuws.nl` | — | monetary | — | active |

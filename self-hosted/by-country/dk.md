@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-173 programs.
+174 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@
 | `eroguide.dk` | — | — | — | retired |
 | `evermart.dk` | — | — | — | active |
 | `expedia.dk` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
-| `faa.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
+| `faa.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `familiejournal.dk` | — | — | — | expired |
 | `fe-ddis.dk` | [policy](https://fe-ddis.dk/vulnerability-disclosure.txt) | — | — | active |
 | `feddit.dk` | — | — | — | active |
@@ -70,7 +70,7 @@
 | `folkebladetlemvig.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `frdb.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `frederiksbergliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
+| `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `get2net.dk` | — | — | — | active |
 | `gettyimages.dk` | — | — | — | retired |
 | `gigahost.dk` | — | — | — | active |
@@ -169,9 +169,10 @@
 | `tv2.dk` | [policy](https://omtv2.tv2.dk/media/126365/tv_2_responsible_disclosure.pdf) | — | — | active |
 | `uddannelsesstatistik.dk` | — | — | — | active |
 | `udeoghjemme.dk` | — | — | — | expired |
+| `ugeavisen.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `vafo.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `version2.dk` | — | — | — | active |
-| `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
+| `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `viborg.dk` | — | — | — | active |
 | `vielskerserier.dk` | — | — | — | expired |
 | `wannafind.dk` | — | — | — | active |

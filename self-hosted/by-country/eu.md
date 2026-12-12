@@ -1,6 +1,6 @@
 # Self-hosted programs — EU
 
-17 programs.
+18 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `ginkgo-leaf.eu` | [policy](https://ginkgo-leaf.eu/responsible-disclosure/) | swag | — | active |
 | `idura.eu` | [policy](https://idura.eu/legal/vulnerability-disclosure-policy) | monetary | — | active |
 | `jd-services.eu` | [policy](https://jd-services.eu/vdp/) | monetary | yes | active |
+| `lithus.eu` | [policy](https://lithus.eu/security) | — | yes | active |
 | `medcite.eu` | [policy](https://medcite.eu/us/responsible-disclosure) | monetary | yes | retired |
 | `noveu.eu` | [policy](https://noveu.eu/nl/juridisch/kwetsbaarheid-melden) | — | yes | active |
 | `remoteengineer.eu` | [policy](https://www.remoteengineer.eu/en/solutions/safety-and-security/report-a-vulnerability/) | — | yes | retired |

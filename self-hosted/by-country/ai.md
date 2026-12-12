@@ -1,6 +1,6 @@
 # Self-hosted programs — AI
 
-82 programs.
+87 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `aurexara.ai` | [policy](https://www.aurexara.ai/security) | — | — | retired |
 | `automedha.ai` | [policy](https://automedha.ai/security/) | — | — | retired |
 | `bankerly.ai` | [policy](https://bankerly.ai/security) | — | yes | retired |
+| `blackline.ai` | [policy](https://blackline.ai/resources/policies/responsible-disclosure/) | — | — | active |
 | `bogart.ai` | [policy](https://bogart.ai/vulnerability-disclosure-policy/) | — | — | retired |
 | `burna.ai` | [policy](https://burna.ai/responsible-disclosure) | monetary | yes | active |
 | `ciso360.ai` | [policy](https://ciso360.ai/legal/security) | monetary | — | active |
@@ -47,6 +48,7 @@
 | `junowealth.ai` | [policy](https://junowealth.ai/security) | recognition | yes | active |
 | `kavion.ai` | [policy](https://www.kavion.ai/responsible-disclosure-policy) | recognition | yes | retired |
 | `kayiq.ai` | [policy](https://kayiq.ai/security) | — | — | retired |
+| `keenable.ai` | [policy](https://keenable.ai/security) | monetary | yes | active |
 | `kindo.ai` | [policy](https://kindo.ai/vulnerability-disclosure-program) | monetary | yes | active |
 | `kontent.ai` | [policy](https://kontent.ai/vulnerability-disclosure-policy) | monetary | yes | active |
 | `l4is.ai` | [policy](https://l4is.ai/security) | monetary | yes | active |
@@ -54,6 +56,7 @@
 | `lvrg.ai` | [policy](https://tryleverage.ai/vdp) | — | yes | retired |
 | `morasel.ai` | [policy](https://morasel.ai/security) | — | — | retired |
 | `naitra.ai` | [policy](https://naitra.ai/security) | — | — | retired |
+| `nashos.ai` | [policy](https://nashos.ai/security) | monetary | — | active |
 | `neogenic.ai` | [policy](https://neogenic.ai/security/) | — | yes | active |
 | `netcore.ai` | [policy](https://netcore.ai/responsible-disclosure/) | recognition | — | retired |
 | `nexusdsp.ai` | [policy](https://nexusdsp.ai/security.html) | — | — | retired |
@@ -63,6 +66,7 @@
 | `orbitforms.ai` | [policy](https://useorbitcrm.ai/security) | monetary | yes | active |
 | `overtheroad.ai` | [policy](https://overtheroad.ai/security) | — | — | active |
 | `persistentcompute.ai` | [policy](https://persistentcompute.ai/security/vulnerability-disclosure) | monetary | yes | active |
+| `plexicus.ai` | [policy](https://www.plexicus.ai/legal/vulnerability-disclosure/) | monetary | yes | active |
 | `pokee.ai` | [policy](https://pokee.ai/bug-bounty) | monetary | yes | active |
 | `portal26.ai` | [policy](https://portal26.ai/vulnerability-disclosure) | — | yes | active |
 | `praesidia.ai` | [policy](https://praesidia.ai/security/vulnerability-disclosure) | — | — | active |
@@ -73,6 +77,7 @@
 | `securiti.ai` | [policy](https://securiti.ai/security/) | — | — | active |
 | `silversight.ai` | [policy](https://silversight.ai/vulnerability-disclosure-policy) | monetary | — | active |
 | `smackdab.ai` | [policy](https://smackdab.com/legal/responsible-disclosure-policy/) | monetary | yes | active |
+| `smartmemory.ai` | [policy](https://www.smartmemory.ai/security) | recognition | yes | active |
 | `spicychat.ai` | [policy](https://docs.spicychat.ai/security-and-vulnerability-reporting) | recognition | yes | retired |
 | `storehouses.ai` | [policy](https://storehouses.ai/security/bug-bounty) | — | — | active |
 | `tibly.ai` | [policy](https://tibly.ai/security) | — | yes | retired |
