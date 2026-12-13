@@ -4,8 +4,8 @@
 
 | Country | Programs |
 |---|---|
-| [GLOBAL](by-country/global.md) | 661 |
-| [CH](by-country/ch.md) | 74 |
+| [GLOBAL](by-country/global.md) | 660 |
+| [CH](by-country/ch.md) | 75 |
 | [BE](by-country/be.md) | 48 |
 | [NL](by-country/nl.md) | 43 |
 | [DE](by-country/de.md) | 39 |

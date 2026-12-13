@@ -14,7 +14,7 @@
 | `backmarket.es` | — | — | — | active |
 | `bauhaus.es` | — | — | — | active |
 | `bdo.es` | — | — | — | expired |
-| `betbrothers.es` | — | — | — | active |
+| `betbrothers.es` | — | — | — | retired |
 | `betway.es` | — | — | — | expired |
 | `bigmat.es` | — | — | — | active |
 | `bitrix24.es` | — | — | — | active |
@@ -81,7 +81,7 @@
 | `onlineprinters.es` | — | — | — | active |
 | `periodicodeibiza.es` | — | — | — | active |
 | `pixartprinting.es` | — | — | — | active |
-| `pressdigital.es` | — | — | — | active |
+| `pressdigital.es` | — | — | — | retired |
 | `rae.es` | — | — | — | active |
 | `redestelecom.es` | — | recognition | — | active |
 | `renault.es` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |

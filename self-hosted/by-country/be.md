@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-323 programs.
+324 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@
 | `carrefour.be` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casinoking.be` | — | — | — | active |
 | `ccbrugge.be` | — | — | — | active |
-| `ccha.be` | — | — | — | retired |
+| `ccha.be` | — | — | — | active |
 | `ccsint-niklaas.be` | — | — | — | retired |
 | `century21.be` | — | — | — | active |
 | `ciney.be` | — | — | — | active |
@@ -69,7 +69,7 @@
 | `dendermonde.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `designmuseumgent.be` | [policy](https://www.designmuseumgent.be/security-policy) | — | — | retired |
 | `desingel.be` | — | — | — | active |
-| `despil.be` | — | — | — | active |
+| `despil.be` | — | — | — | retired |
 | `dewatergroep.be` | [policy](https://www.dewatergroep.be/nl-be/security) | — | — | expired |
 | `dnsbelgium.be` | [policy](https://www.dnsbelgium.be/responsible-disclosure-policy) | — | — | active |
 | `doccle.be` | — | — | — | expired |
@@ -95,7 +95,7 @@
 | `facts.be` | — | — | — | active |
 | `fedustria.be` | — | — | — | expired |
 | `fixpart.be` | — | — | — | active |
-| `flagey.be` | — | — | — | retired |
+| `flagey.be` | — | — | — | active |
 | `flandersexpo.be` | — | — | — | active |
 | `flemalle.be` | — | — | — | active |
 | `flixbus.be` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
@@ -166,6 +166,7 @@
 | `lidl.be` | — | — | — | active |
 | `liege.be` | — | — | — | active |
 | `lifewatch.be` | — | — | — | active |
+| `lille.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `lokeren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `lommel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `londerzeel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -215,7 +216,7 @@
 | `peer.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
-| `plantentuinmeise.be` | — | — | — | retired |
+| `plantentuinmeise.be` | — | — | — | active |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `pluxee.be` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -308,7 +309,7 @@
 | `volero.be` | [policy](https://www.registrarhub.net/.well-known/responsible_disclosure.txt) | — | — | retired |
 | `vrt.be` | [policy](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) | recognition | — | active |
 | `waimes.be` | — | — | — | active |
-| `warande.be` | — | — | — | retired |
+| `warande.be` | — | — | — | active |
 | `waremme.be` | — | — | — | active |
 | `watchfaces.be` | — | — | — | active |
 | `wavre.be` | — | — | — | active |

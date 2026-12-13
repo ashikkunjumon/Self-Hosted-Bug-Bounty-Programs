@@ -1,6 +1,6 @@
 # Platform-hosted programs — CH
 
-74 programs.
+75 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@
 | `derbund.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
 | `ebill.ch` | — | monetary | — | expired |
 | `energieschweiz.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
+| `estv.admin.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
 | `ewb.ch` | — | — | — | active |
 | `fait.ch` | [policy](https://hackerone.com/nextcloud) | — | — | active |
 | `fr.airbnb.ch` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-144 programs.
+145 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -75,6 +75,7 @@
 | `kiln.fi` | [policy](https://www.kiln.fi/vulnerability-disclosure-policy) | monetary | — | active |
 | `kodinkuvalehti.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `koneviesti.fi` | — | — | — | active |
+| `kuntarahoitus.fi` | — | — | — | active |
 | `kuntarekry.fi` | — | — | — | active |
 | `kyberturvallisuuskeskus.fi` | — | — | — | active |
 | `lahitapiola.fi` | — | — | — | active |

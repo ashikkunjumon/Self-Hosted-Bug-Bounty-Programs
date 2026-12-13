@@ -14,7 +14,7 @@
 | `aurexara.ai` | [policy](https://www.aurexara.ai/security) | — | — | retired |
 | `automedha.ai` | [policy](https://automedha.ai/security/) | — | — | retired |
 | `bankerly.ai` | [policy](https://bankerly.ai/security) | — | yes | retired |
-| `blackline.ai` | [policy](https://blackline.ai/resources/policies/responsible-disclosure/) | — | — | active |
+| `blackline.ai` | [policy](https://blackline.ai/resources/policies/responsible-disclosure) | — | — | active |
 | `bogart.ai` | [policy](https://bogart.ai/vulnerability-disclosure-policy/) | — | — | retired |
 | `burna.ai` | [policy](https://burna.ai/responsible-disclosure) | monetary | yes | active |
 | `ciso360.ai` | [policy](https://ciso360.ai/legal/security) | monetary | — | active |
@@ -48,7 +48,7 @@
 | `junowealth.ai` | [policy](https://junowealth.ai/security) | recognition | yes | active |
 | `kavion.ai` | [policy](https://www.kavion.ai/responsible-disclosure-policy) | recognition | yes | retired |
 | `kayiq.ai` | [policy](https://kayiq.ai/security) | — | — | retired |
-| `keenable.ai` | [policy](https://keenable.ai/security) | monetary | yes | active |
+| `keenable.ai` | [policy](https://app.keenable.ai/security.md) | — | yes | active |
 | `kindo.ai` | [policy](https://kindo.ai/vulnerability-disclosure-program) | monetary | yes | active |
 | `kontent.ai` | [policy](https://kontent.ai/vulnerability-disclosure-policy) | monetary | yes | active |
 | `l4is.ai` | [policy](https://l4is.ai/security) | monetary | yes | active |

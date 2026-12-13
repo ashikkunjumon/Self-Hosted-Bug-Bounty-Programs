@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-454 programs.
+455 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -374,6 +374,7 @@
 | `supsi.ch` | — | — | — | active |
 | `sursee.ch` | — | — | — | active |
 | `suva.ch` | — | — | — | active |
+| `swica.ch` | [policy](https://www.swica.ch/en/about-swica/portrait/overview/data-privacy/vdp) | — | yes | active |
 | `swiss-athletics.ch` | — | — | — | active |
 | `swissbanking.ch` | — | — | — | expired |
 | `swisscard.ch` | — | — | — | active |

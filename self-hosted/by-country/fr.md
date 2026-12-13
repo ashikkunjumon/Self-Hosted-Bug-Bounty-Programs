@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-183 programs.
+185 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | `bosch.fr` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `bpce.fr` | — | — | — | expired |
 | `brgm.fr` | — | recognition | — | active |
+| `bureauveritas.fr` | — | — | — | active |
 | `butagaz.fr` | — | — | — | active |
 | `capterra.fr` | — | — | — | active |
 | `carrefour.fr` | [policy](https://carrefour.com/disclosure) | — | — | active |
@@ -97,6 +98,7 @@
 | `lafabriquedunet.fr` | — | — | — | active |
 | `lafranceinsoumise.fr` | — | — | — | expired |
 | `lancome.fr` | — | recognition | — | active |
+| `lannuaire.service-public.gouv.fr` | — | — | — | active |
 | `laposte.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `laroche-posay.fr` | — | recognition | — | active |
 | `ledenicheur.fr` | — | — | — | expired |

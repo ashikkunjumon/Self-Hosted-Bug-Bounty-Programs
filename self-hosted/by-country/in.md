@@ -1,6 +1,6 @@
 # Self-hosted programs — IN
 
-52 programs.
+53 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@
 | `mayocl.in` | — | — | — | active |
 | `mdcomputers.in` | — | — | — | active |
 | `michaelpage.co.in` | — | — | — | expired |
+| `michelin.in` | — | — | — | active |
 | `mirchi.in` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
 | `nadiazillaparishad.in` | — | — | — | active |
 | `newaymsw.in` | [policy](https://www.agitex.africa.com/chinh-sach-bao-mat/) | — | — | retired |

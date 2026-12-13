@@ -22,7 +22,7 @@
 | `cncf.io` | [policy](https://contribute.cncf.io/security/) | swag | — | retired |
 | `complify.io` | [policy](https://complify.io/security/disclosure) | recognition | yes | active |
 | `crewkit.io` | [policy](https://crewkit.io/security) | — | — | active |
-| `crossell.io` | [policy](https://www.crossell.io/security) | — | yes | active |
+| `crossell.io` | [policy](https://www.crossell.io/security#responsible-disclosure) | — | yes | active |
 | `customer.io` | [policy](https://customer.io/legal/reporting-vulnerability) | swag | — | retired |
 | `d-card.io` | [policy](https://d-card.io/security) | — | — | active |
 | `disclose.io` | [policy](https://disclose.io/security/) | recognition | yes | active |
@@ -51,7 +51,7 @@
 | `multihub.io` | [policy](https://www.multihub.io/security) | monetary | — | retired |
 | `mydukaan.io` | [policy](https://mydukaan.io/bugbounty/) | monetary | — | retired |
 | `netrisk.io` | [policy](https://www.netrisk.io/responsible-disclosure) | — | — | retired |
-| `nex-flow.io` | [policy](https://www.nex-flow.io/security/policy.html) | monetary | yes | active |
+| `nex-flow.io` | [policy](https://www.nex-flow.io/security/policy) | monetary | yes | active |
 | `onpay.io` | [policy](https://onpay.io/responsible-disclosure) | monetary | yes | active |
 | `overblock.io` | [policy](https://overblock.io/security) | recognition | — | expired |
 | `parity.io` | [policy](https://www.parity.io/bug-bounty) | monetary | — | retired |

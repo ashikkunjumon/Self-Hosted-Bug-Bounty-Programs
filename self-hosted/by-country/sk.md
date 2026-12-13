@@ -1,6 +1,6 @@
 # Self-hosted programs — SK
 
-52 programs.
+53 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | `biano.sk` | — | — | — | retired |
 | `biznisweb.sk` | — | — | — | active |
 | `bux.sk` | — | — | — | active |
+| `cottoncloud.sk` | — | — | — | active |
 | `csfd.sk` | [policy](https://www.csfd.cz/vyvojari/) | — | — | active |
 | `decathlon.sk` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dennikn.sk` | — | monetary | — | retired |

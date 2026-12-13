@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-533 programs.
+534 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@
 | `ccc.de` | — | — | — | active |
 | `cert-bund.de` | [policy](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | recognition | — | active |
 | `cewe.de` | — | — | — | active |
+| `chaosdorf.de` | — | — | — | active |
 | `chaospott.de` | — | — | — | retired |
 | `charite.de` | — | — | — | active |
 | `cherry.de` | — | — | — | active |
@@ -173,7 +174,7 @@
 | `focus.de` | [policy](https://www.burda-forward.de/en/security/) | recognition | — | active |
 | `foerderdatenbank.de` | — | — | — | expired |
 | `foodsharing.de` | [policy](https://foodsharing.network/content?sub=security) | — | — | expired |
-| `fosbury-tech.de` | [policy](https://fosbury-tech.de/en/sicherheit.html) | recognition | yes | active |
+| `fosbury-tech.de` | [policy](https://fosbury-tech.de/sicherheit.html) | recognition | yes | active |
 | `fragdenstaat.de` | — | — | — | active |
 | `freelancermap.de` | — | — | — | active |
 | `freenet.de` | — | — | — | active |
@@ -340,7 +341,7 @@
 | `oekolandbau.de` | — | — | — | active |
 | `ohb.de` | — | — | — | active |
 | `op-marburg.de` | — | — | — | active |
-| `opencode.de` | [policy](https://zendis.dev/cvd) | recognition | — | active |
+| `opencode.de` | [policy](https://zendis.dev/cvd) | recognition | — | retired |
 | `openjur.de` | — | — | — | active |
 | `osnabrueck.de` | — | — | — | active |
 | `ostsee-zeitung.de` | — | — | — | active |
