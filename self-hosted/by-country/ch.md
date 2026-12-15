@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-455 programs.
+457 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | `centrepatronal.ch` | — | — | — | active |
 | `cern.ch` | [policy](https://security.web.cern.ch/home/en/cvd.shtml) | — | — | active |
 | `chaeserrugg.ch` | — | — | — | active |
+| `cham.ch` | — | — | — | active |
 | `chateaudeprangins.ch` | — | — | — | active |
 | `chur.ch` | — | — | — | active |
 | `chuv.ch` | — | — | — | active |
@@ -134,6 +135,7 @@
 | `galaxyweb.ch` | — | — | — | active |
 | `gameswelt.ch` | — | — | — | active |
 | `gastrojournal.ch` | — | — | — | expired |
+| `ge.ch` | [policy](https://app.signalfisher.com/public/engagement/details/677a659f-ae2d-433c-a533-a320dc2616c6) | — | — | active |
 | `gemeindedavos.ch` | — | — | — | active |
 | `geneve.ch` | — | — | — | active |
 | `gettyimages.ch` | — | — | — | retired |

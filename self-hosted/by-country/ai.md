@@ -62,7 +62,7 @@
 | `nexusdsp.ai` | [policy](https://nexusdsp.ai/security.html) | — | — | retired |
 | `nullify.ai` | [policy](https://docs.nullify.ai/more-info/security) | — | yes | retired |
 | `occludra.ai` | [policy](https://occludra.ai/security) | monetary | — | active |
-| `odin.ai` | [policy](https://0din.ai/policy) | monetary | — | active |
+| `odin.ai` | [policy](https://0din.ai/policy) | monetary | — | retired |
 | `orbitforms.ai` | [policy](https://useorbitcrm.ai/security) | monetary | yes | active |
 | `overtheroad.ai` | [policy](https://overtheroad.ai/security) | — | — | active |
 | `persistentcompute.ai` | [policy](https://persistentcompute.ai/security/vulnerability-disclosure) | monetary | yes | active |

@@ -1,11 +1,11 @@
 # Public Bug Bounty Programs — Self-Hosted & Off-Platform
 
-**A list of 9,967 public bug bounty programs and vulnerability
+**A list of 9,984 public bug bounty programs and vulnerability
 disclosure programs run by the organisations themselves — not on HackerOne,
 Bugcrowd or Intigriti.**
 
 Built from `/.well-known/security.txt` files and published disclosure policies,
-indexed by country, and rebuilt daily. 8,803 of these are
+indexed by country, and rebuilt daily. 8,819 of these are
 self-hosted VDP and bug bounty programs, which is the half that platform
 directories do not list.
 
@@ -13,15 +13,15 @@ directories do not list.
 
 | Metric | Count |
 |---|---|
-| **Total Programs** | 9,967 |
-| **Self-hosted** | 8,803 |
-| **Platform-hosted** | 1,164 |
-| **Active** | 7,716 |
+| **Total Programs** | 9,984 |
+| **Self-hosted** | 8,819 |
+| **Platform-hosted** | 1,165 |
+| **Active** | 7,741 |
 | **Offering a reward** | 2,923 |
-| **Stating safe harbour** | 1,208 |
+| **Stating safe harbour** | 1,220 |
 | **Countries** | 63 |
 
-*Last Updated: December 13, 2026 at 22:58 UTC*
+*Last Updated: December 15, 2026 at 03:55 UTC*
 
 ## Find public bug bounty programs by country
 
@@ -37,14 +37,14 @@ region or a jurisdiction.
 
 Every row records whether the policy offers a reward — `monetary`, `swag` or
 `recognition` — and whether it explicitly states safe harbour. 2,923
-programs offer some reward; only 1,208 state safe harbour outright, which
+programs offer some reward; only 1,220 state safe harbour outright, which
 is the number worth checking before you test anything.
 
 ## security.txt and disclosure policy URLs
 
 `programs.txt` gives a domain and a URL per line: the disclosure policy where
 one is published, and the `/.well-known/security.txt` file otherwise. Every one
-of the 9,967 entries carries a URL, so it loads straight into a
+of the 9,984 entries carries a URL, so it loads straight into a
 recon pipeline.
 
 ## Data files
@@ -58,7 +58,7 @@ A directory of organisations that accept vulnerability reports, built from what
 those organisations publish about themselves — their `/.well-known/security.txt`
 and their disclosure policy pages.
 
-Most of it is **self-hosted**: 8,803 of 9,967 programs run their own
+Most of it is **self-hosted**: 8,819 of 9,984 programs run their own
 disclosure process rather than sitting on a platform. Those are the hard ones to
 find. Programs on HackerOne, Bugcrowd and Intigriti are already indexed
 everywhere; a company that quietly published a security.txt is not.
@@ -73,7 +73,7 @@ everywhere; a company that quietly published a security.txt is not.
 | `live` | whether the domain still resolves and serves |
 | `policy_dead` | the policy URL was published but no longer loads |
 
-Only 1,208 of 9,967 programs state safe harbour explicitly. That is the
+Only 1,220 of 9,984 programs state safe harbour explicitly. That is the
 single most important column here, and the number is low.
 
 ### Before you test anything

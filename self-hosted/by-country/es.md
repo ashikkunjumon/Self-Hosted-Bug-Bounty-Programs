@@ -93,7 +93,7 @@
 | `solcasino.es` | — | — | — | active |
 | `somfy.es` | [policy](https://vdp.somfy-group.com/) | — | — | active |
 | `spreadshirt.es` | — | — | — | retired |
-| `studentjob.es` | [policy](https://www.youngcapital.nl/security) | monetary | yes | expired |
+| `studentjob.es` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |
 | `teatroreal.es` | — | — | — | active |
 | `thomann.es` | — | — | — | active |
 | `ticpymes.es` | — | recognition | — | active |

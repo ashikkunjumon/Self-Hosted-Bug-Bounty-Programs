@@ -10,6 +10,7 @@
 | `admin.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
 | `ag.ch` | — | — | — | active |
 | `airbnb.ch` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
+| `allschwil.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | active |
 | `baloise.ch` | [policy](https://app.bugbounty.ch/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141) | — | — | active |
 | `baz.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
 | `bazonline.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
@@ -31,7 +32,6 @@
 | `fait.ch` | [policy](https://hackerone.com/nextcloud) | — | — | active |
 | `fr.airbnb.ch` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
 | `fuw.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
-| `ge.ch` | [policy](https://app.bugbounty.ch/public/engagement/details/677a659f-ae2d-433c-a533-a320dc2616c6) | — | — | active |
 | `indeed.ch` | [policy](https://www.indeed.com/legal?hl=en&from=gnav-homepage#ivrp) | monetary | — | retired |
 | `infomaniak.ch` | [policy](https://infomaniak.vulnerability-disclosure.com) | — | — | active |
 | `jugendundsport.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |

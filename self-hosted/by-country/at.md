@@ -144,7 +144,7 @@
 | `spreadshirt.at` | — | — | — | retired |
 | `spusu.at` | — | — | — | active |
 | `stopptdierechten.at` | — | — | — | active |
-| `studentjob.at` | [policy](https://www.youngcapital.nl/security) | monetary | yes | expired |
+| `studentjob.at` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |
 | `stylight.at` | — | — | — | active |
 | `svs.at` | — | — | — | active |
 | `tchibo.at` | — | — | — | active |

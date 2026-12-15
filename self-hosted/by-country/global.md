@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,632 programs.
+3,639 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -611,7 +611,7 @@
 | `concur.com` | — | — | — | expired |
 | `conductstudio.com` | [policy](https://conductstudio.com/legal/security) | — | yes | active |
 | `conduktor.io` | — | — | — | active |
-| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | — | — | active |
+| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | monetary | — | active |
 | `conferences.center` | [policy](https://www.conferences.center/.well-known/security.txt) | — | yes | active |
 | `confluent.io` | [policy](https://www.confluent.io/trust-and-security/) | monetary | — | active |
 | `confused.com` | [policy](https://www.confused.com/privacy-and-security/security/security-disclosure-policy) | swag | — | active |
@@ -682,6 +682,7 @@
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
 | `csx.com` | [policy](https://csx.com/csx-responsible-disclosure-policy) | recognition | — | active |
 | `ctek.com` | — | — | — | active |
+| `ctfd.io` | — | — | — | active |
 | `ctftime.org` | — | — | — | active |
 | `cube.dev` | [policy](https://cube.dev/security) | — | — | active |
 | `cube.exchange` | [policy](https://www.cube.exchange/what-is/bug-bounty) | — | — | active |
@@ -869,7 +870,7 @@
 | `dutchreview.com` | — | recognition | — | retired |
 | `dwservice.net` | — | — | — | retired |
 | `dynatrace.com` | [policy](https://docs.dynatrace.com/docs/manage/data-privacy-and-security/data-security/report-a-security-related-concern) | monetary | — | active |
-| `dynocortex.com` | [policy](https://www.dynocortex.com/trust/vulnerability-disclosure/) | — | — | active |
+| `dynocortex.com` | [policy](https://www.dynocortex.com/trusted/vulnerability-disclosure/) | — | — | active |
 | `dyspatch.io` | — | — | — | active |
 | `e-fellows.net` | — | — | — | active |
 | `e-unwto.org` | — | — | — | active |
@@ -1072,7 +1073,7 @@
 | `feedbackfruits.com` | [policy](https://feedbackfruits.com/disclosure-policy) | swag | — | retired |
 | `feedly.com` | — | — | — | active |
 | `fema.gov` | [policy](https://www.fema.gov/about/website-information/vulnerability-disclosure-policy) | — | — | retired |
-| `fendi.com` | [policy](https://www.fendi.com/.well-known/responsible-disclosure/) | monetary | — | active |
+| `fendi.com` | [policy](https://www.fendi.com/.well-known/responsible-disclosure/) | — | — | active |
 | `fertstert.org` | — | — | — | active |
 | `feyenoord.com` | — | — | — | active |
 | `fhfaoig.gov` | [policy](https://www.fhfaoig.gov/vulnerability-disclosure-policy) | — | — | retired |
@@ -1297,6 +1298,7 @@
 | `goat-robotics.com` | [policy](https://goat-robotics.com/security) | recognition | yes | active |
 | `goatcounter.com` | — | — | — | active |
 | `goauthentik.io` | — | — | — | expired |
+| `gocardless.com` | [policy](https://gocardless.com/faq/merchants/security/) | — | — | active |
 | `godotengine.org` | [policy](https://github.com/godotengine/.github/blob/master/SECURITY.md) | — | — | active |
 | `goerie.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `gofiber.io` | — | — | — | active |
@@ -1431,7 +1433,7 @@
 | `historyextra.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
 | `hitachi.com` | [policy](https://www.hitachi.com/en/hirt/) | monetary | — | active |
 | `hitachienergy.com` | [policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch) | — | — | active |
-| `hitachivantara.com` | [policy](https://www.hitachivantara.com/en-us/security#section-vulnerability-disclosure-policy) | — | — | active |
+| `hitachivantara.com` | [policy](https://www.hitachivantara.com/en-us/security#section-vulnerability-disclosure-policy) | — | — | retired |
 | `hivenet.com` | [policy](https://www.hivenet.com/bug-bounty) | monetary | yes | retired |
 | `hkbn.net` | [policy](https://community.cyberbay.tech/bounty/detail/OY7oR8pqq_lCyvOShGib) | monetary | — | active |
 | `hma.eu` | — | — | — | active |
@@ -1461,6 +1463,7 @@
 | `hoplr.com` | [policy](https://www.hoplr.com/nl/responsible-disclosure) | — | — | retired |
 | `hornetsecurity.com` | [policy](https://www.hornetsecurity.com/en/vulnerability-disclosure/) | — | yes | active |
 | `hostboard.com` | — | recognition | — | active |
+| `hotelindigo.com` | [policy](https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure) | — | — | active |
 | `hotfrog.com` | — | — | — | retired |
 | `hotwire.com` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `houmatoday.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -1551,7 +1554,7 @@
 | `init7.net` | — | — | — | active |
 | `innomobians.com` | [policy](https://www.innomobians.com/security-policy.html) | recognition | yes | expired |
 | `innovationflow.app` | [policy](https://innovationflow.app/security-policy) | recognition | yes | active |
-| `insanejournal.com` | — | — | — | active |
+| `insanejournal.com` | — | — | — | retired |
 | `insforge.dev` | — | — | — | active |
 | `insightly.com` | — | — | — | retired |
 | `instant-gaming.com` | [policy](https://www.instant-gaming.com/en/docs/bugbounty/) | monetary | yes | retired |
@@ -1998,6 +2001,7 @@
 | `mjhnyc.org` | — | — | — | active |
 | `mlb.com` | [policy](https://www.mlb.com/official-information/terms-of-use) | — | — | active |
 | `mndassociation.org` | — | — | — | active |
+| `mnemonic.io` | — | — | — | active |
 | `mobbin.com` | — | recognition | — | active |
 | `mobikwik.com` | [policy](https://www.mobikwik.com/bug-bounty/guidelines) | monetary | — | retired |
 | `mobileworldlive.com` | [policy](https://www.mobileworldlive.com/legal/) | — | — | active |
@@ -2791,6 +2795,7 @@
 | `sculpteo.com` | — | — | — | active |
 | `scvotes.gov` | [policy](https://scvotes.gov/resources/vulnerability-disclosure-program/) | monetary | — | retired |
 | `se.com` | [policy](https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy/) | — | — | active |
+| `se.trustpilot.com` | — | — | — | active |
 | `seacoastonline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `seafarers.pro` | [policy](https://seafarers.pro/security) | — | yes | active |
 | `seafile.com` | [policy](https://www.seafile.com/en/privacy_policy/) | monetary | — | active |
@@ -3011,6 +3016,7 @@
 | `step.org` | [policy](https://www.step.org/about-step/privacy-notice) | — | — | active |
 | `stipulex.com` | [policy](https://www.stipulex.com/security) | recognition | yes | active |
 | `stoatify.com` | [policy](https://www.stoatify.com/vulnerability-disclosure) | monetary | yes | active |
+| `stobox.io` | — | — | — | active |
 | `stockanalysis.com` | — | — | — | active |
 | `stockholmresilience.org` | — | — | — | active |
 | `stonex.com` | — | — | — | active |
@@ -3255,7 +3261,7 @@
 | `trezor.io` | [policy](https://trezor.io/support/a/how-to-report-a-security-issue) | monetary | — | active |
 | `tribalfootball.com` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `trigger.dev` | [policy](https://github.com/triggerdotdev/trigger.dev/security/policy) | — | — | active |
-| `tripkoz.com` | [policy](https://www.tripkoz.com/responsible-disclosure) | recognition | yes | retired |
+| `tripkoz.com` | [policy](https://www.tripkoz.com/responsible-disclosure) | recognition | yes | active |
 | `tritarget.org` | [policy](https://tritarget.org/static/Privacy%2520Policy.html) | — | — | active |
 | `trout.software` | [policy](https://www.trout.software/trust-center) | recognition | — | retired |
 | `trovit.com` | — | recognition | — | active |
@@ -3548,6 +3554,7 @@
 | `workup.health` | [policy](https://www.workup.health/security) | — | — | retired |
 | `workwise.io` | — | — | — | active |
 | `world4you.com` | [policy](https://www.world4you.com/unternehmen/it-sicherheit) | monetary | — | active |
+| `worldcoffeeresearch.org` | [policy](https://worldcoffeeresearch.org/security-policy) | recognition | — | active |
 | `worlddancesport.org` | — | — | — | active |
 | `worldline.com` | [policy](https://financial-services.developer.worldline.com/responsible-disclosure-program) | recognition | yes | retired |
 | `worldskills.org` | — | — | — | active |

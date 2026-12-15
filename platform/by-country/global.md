@@ -100,6 +100,7 @@
 | `bugcrowd.com` | [policy](https://bugcrowd.com/bugcrowd) | monetary | — | active |
 | `bumble.com` | [policy](https://hackerone.com/bumble?view_policy) | — | — | active |
 | `byrdie.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
+| `ca.linkedin.com` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
 | `cal.com` | [policy](https://cal.com/security) | — | — | active |
 | `campaignmonitor.com` | [policy](https://www.campaignmonitor.com/policies/) | monetary | yes | expired |
 | `canva.com` | [policy](https://canva.com/security/vulnerability-disclosure) | monetary | — | active |
@@ -243,7 +244,6 @@
 | `global.com` | [policy](https://global.com/bug-bounty-policy/) | monetary | yes | retired |
 | `globalsign.com` | — | — | — | expired |
 | `globalstar.com` | — | — | — | active |
-| `gocardless.com` | [policy](https://gocardless.com/faq/merchants/security/) | monetary | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |

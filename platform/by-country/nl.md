@@ -1,6 +1,6 @@
 # Platform-hosted programs — NL
 
-43 programs.
+44 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@
 | `parool.nl` | — | monetary | — | active |
 | `pzc.nl` | — | monetary | — | active |
 | `qmusic.nl` | — | monetary | — | active |
+| `randstad.nl` | [policy](https://app.intigriti.com/programs/randstad/randstad/detail) | monetary | — | active |
 | `regiobank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `rtlxl.nl` | — | monetary | — | active |
 | `snsbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |

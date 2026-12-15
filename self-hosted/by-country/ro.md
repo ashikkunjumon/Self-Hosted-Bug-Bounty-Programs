@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-76 programs.
+77 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@
 | `rompetrol.ro` | — | — | — | active |
 | `senat.ro` | [policy](https://www.senat.ro/juridic.aspx) | — | — | active |
 | `sezamo.ro` | — | — | — | active |
+| `sibiu.ro` | [policy](https://www.sibiu.ro/primaria/protectia_datelor_detail/6401) | — | — | active |
 | `stiridiaspora.ro` | — | recognition | — | active |
 | `stratosfera.ro` | — | — | — | retired |
 | `tncms.ro` | [policy](https://tncms.ro/politica-de-confidentialitate) | — | — | active |

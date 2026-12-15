@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-410 programs.
+411 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -184,6 +184,7 @@
 | `kasarnakarlin.cz` | — | recognition | — | active |
 | `kb.cz` | — | — | — | active |
 | `ketodiet.cz` | — | — | — | expired |
+| `kinolucerna.cz` | — | — | — | active |
 | `klaus.cz` | — | — | — | expired |
 | `klicek.cz` | — | — | — | active |
 | `klik.cz` | [policy](https://www.klik.cz/security-policy.txt) | — | — | active |
@@ -199,7 +200,7 @@
 | `kraj-lbc.cz` | — | — | — | active |
 | `kraloveskoly.cz` | — | — | — | active |
 | `krimi-plzen.cz` | — | — | — | active |
-| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | active |
+| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | retired |
 | `kvaltex.cz` | — | — | — | active |
 | `lacollezione.cz` | — | — | — | active |
 | `laskakit.cz` | — | — | — | active |

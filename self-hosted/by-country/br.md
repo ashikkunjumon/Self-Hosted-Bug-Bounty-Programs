@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-118 programs.
+120 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | `bcb.gov.br` | — | recognition | — | active |
 | `bitrix24.com.br` | — | — | — | active |
 | `bnews.com.br` | — | — | — | active |
+| `bnewssaopaulo.com.br` | — | — | — | active |
 | `bosch.com.br` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `brainly.com.br` | [policy](https://brainly.com/responsible-disclosure-program) | — | — | active |
 | `cakto.com.br` | [policy](https://www.cakto.com.br/politica-de-privacidade) | — | — | active |
@@ -27,6 +28,7 @@
 | `cesan.com.br` | — | — | — | retired |
 | `cirurgicabrasil.com.br` | — | — | — | active |
 | `confeitariacolombo.com.br` | — | — | — | active |
+| `controlid.com.br` | — | — | — | active |
 | `correiodoestado.com.br` | — | — | — | active |
 | `costanorte.com.br` | — | — | — | active |
 | `cuponeria.com.br` | — | — | — | active |

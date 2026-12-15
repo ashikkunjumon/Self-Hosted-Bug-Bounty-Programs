@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-324 programs.
+327 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@
 | `beringen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `betrouwbaar-casino.be` | [policy](https://betrouwbaar-casino.be/security-policy) | recognition | — | active |
 | `beveren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `bijloke.be` | — | — | — | retired |
+| `bijloke.be` | — | — | — | active |
 | `bilzen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `bloom.be` | [policy](https://www.bloom.be/security-policy) | recognition | — | retired |
 | `bocholt.be` | — | — | — | active |
@@ -69,7 +69,7 @@
 | `dendermonde.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `designmuseumgent.be` | [policy](https://www.designmuseumgent.be/security-policy) | — | — | retired |
 | `desingel.be` | — | — | — | active |
-| `despil.be` | — | — | — | retired |
+| `despil.be` | — | — | — | active |
 | `dewatergroep.be` | [policy](https://www.dewatergroep.be/nl-be/security) | — | — | expired |
 | `dnsbelgium.be` | [policy](https://www.dnsbelgium.be/responsible-disclosure-policy) | — | — | active |
 | `doccle.be` | — | — | — | expired |
@@ -129,6 +129,7 @@
 | `herstal.be` | — | — | — | active |
 | `heusden-zolder.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `hgr-css.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
+| `hockey.be` | [policy](https://www.statik.be/en/responsible-disclosure) | — | yes | active |
 | `holidaysuites.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `hollandandbarrett.be` | [policy](https://vdp.hollandandbarrett.com/) | — | — | active |
 | `hoogewijs.be` | [policy](https://www.hoogewijs.be/en/responsibledisclosure/) | — | — | retired |
@@ -182,6 +183,7 @@
 | `michaelpage.be` | — | — | — | expired |
 | `michelin.be` | — | — | — | active |
 | `mondialrelay.be` | [policy](https://vdp.inpost.pl/p/Policy?lang=en-gb) | — | — | active |
+| `morlanwelz.be` | — | — | — | active |
 | `mortsel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `mouscron.be` | — | — | — | active |
 | `multipharma.be` | — | — | — | active |
@@ -237,9 +239,10 @@
 | `roularta.be` | — | — | — | expired |
 | `rtbf.be` | [policy](https://security.rtbf.be/cvdp.txt) | — | — | active |
 | `rumst.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
+| `saint-ghislain.be` | — | — | — | active |
 | `sambreville.be` | — | — | — | active |
 | `samsonite.be` | — | — | — | active |
-| `schouwburgkortrijk.be` | — | — | — | retired |
+| `schouwburgkortrijk.be` | — | — | — | active |
 | `secudoc.be` | [policy](https://www.secudoc.nl/security-policy-for-secudoc) | recognition | — | active |
 | `sentra.be` | — | — | — | active |
 | `sidem.be` | — | — | — | expired |
@@ -264,7 +267,7 @@
 | `stavelot.be` | — | — | — | active |
 | `steunactie.be` | — | — | — | expired |
 | `stripinfo.be` | — | — | — | active |
-| `studentjob.be` | [policy](https://www.youngcapital.nl/security) | monetary | yes | expired |
+| `studentjob.be` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |
 | `sunweb.be` | — | — | — | active |
 | `synaro.be` | — | — | — | active |
 | `taaltelefoon.be` | — | — | — | active |
