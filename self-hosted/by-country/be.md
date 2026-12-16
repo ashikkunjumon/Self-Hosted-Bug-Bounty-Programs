@@ -275,7 +275,7 @@
 | `tervuren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `thomasmore.be` | [policy](https://security.thomasmore.be) | — | yes | active |
 | `thuin.be` | — | — | — | active |
-| `ticketswap.be` | [policy](https://www.ticketswap.com/content/responsible-disclosure) | — | — | active |
+| `ticketswap.be` | [policy](https://www.ticketswap.com/content/responsible-disclosure) | recognition | — | active |
 | `toerismeieper.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `tongeren-borgloon.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `totalenergies.be` | [policy](https://totalenergies.com/cert) | — | — | active |

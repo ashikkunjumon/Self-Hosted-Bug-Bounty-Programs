@@ -153,7 +153,7 @@
 | `nmh.no` | [policy](https://nmh.no/security-policy) | recognition | — | active |
 | `nordicchoicehotels.no` | — | — | — | expired |
 | `nordlandssykehuset.no` | — | — | — | active |
-| `nordnet.no` | [policy](https://www.nordnet.se/security-disclosure) | recognition | — | active |
+| `nordnet.no` | [policy](https://www.nordnet.se/security-disclosure) | monetary | — | active |
 | `norges-bank.no` | — | — | — | active |
 | `norgeshistorie.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |
 | `norgesnasjonalparker.no` | — | — | — | retired |
@@ -183,7 +183,7 @@
 | `politiet.no` | — | — | — | active |
 | `posten.no` | — | — | — | active |
 | `poweroffice.no` | — | — | — | active |
-| `prisjakt.no` | — | — | — | expired |
+| `prisjakt.no` | — | — | — | active |
 | `ra.no` | — | — | — | expired |
 | `riksantikvaren.no` | — | — | — | expired |
 | `riksteatret.no` | — | — | — | active |

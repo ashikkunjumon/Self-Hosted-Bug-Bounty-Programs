@@ -7,7 +7,7 @@
 | `coda.co` | [policy](https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy/) | monetary | — | retired |
 | `deps.co` | [policy](https://www.deps.co/security/) | — | yes | retired |
 | `doulado.co` | [policy](https://doulado.co/security-vulnerability-disclosure-policy/) | — | yes | retired |
-| `elogic.co` | [policy](https://elogic.co/risk-register/) | monetary | yes | active |
+| `elogic.co` | [policy](https://elogic.co/risk-register/) | monetary | yes | retired |
 | `halocard.co` | [policy](https://halocard.co/security) | — | yes | active |
 | `mural.co` | [policy](https://www.mural.co/terms/bug-bounty-program) | monetary | — | retired |
 | `oceanbottle.co` | [policy](https://your.oceanbottle.co/responsible-disclosure-policy) | — | — | active |

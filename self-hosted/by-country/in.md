@@ -1,6 +1,6 @@
 # Self-hosted programs — IN
 
-53 programs.
+54 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,11 +14,12 @@
 | `capterra.in` | — | — | — | active |
 | `cleartax.in` | — | — | — | active |
 | `cuh.ac.in` | [policy](https://www.cuh.ac.in/uploads/policies/Clean_ICT_POLICY%5B1%5D.pdf) | — | — | active |
-| `daad.in` | — | — | — | active |
+| `daad.in` | — | — | — | retired |
 | `droom.in` | [policy](https://droom.in/bugbounty) | monetary | — | retired |
 | `enj.in` | [policy](https://enj.in/security) | — | — | active |
 | `expedia.co.in` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `flashscore.in` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
+| `fssai.gov.in` | — | — | — | active |
 | `garnier.in` | — | recognition | — | active |
 | `gettyimages.in` | — | — | — | retired |
 | `gillette.co.in` | — | — | — | active |

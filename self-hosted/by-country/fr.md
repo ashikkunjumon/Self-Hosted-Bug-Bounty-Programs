@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-185 programs.
+186 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | `evaneos.fr` | [policy](https://vdp.evaneos.com/) | — | — | active |
 | `expedia.fr` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `ffvl.fr` | — | — | — | active |
+| `fichier-pdf.fr` | [policy](https://www.fichier-pdf.fr/securite/#divulgation) | — | — | active |
 | `fip.fr` | — | — | — | active |
 | `flashscore.fr` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `flixbus.fr` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
@@ -101,7 +102,7 @@
 | `lannuaire.service-public.gouv.fr` | — | — | — | active |
 | `laposte.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `laroche-posay.fr` | — | recognition | — | active |
-| `ledenicheur.fr` | — | — | — | expired |
+| `ledenicheur.fr` | — | — | — | active |
 | `lefigaro.fr` | — | — | — | active |
 | `lelivrescolaire.fr` | — | — | — | expired |
 | `lemagit.fr` | [policy](https://www.techtarget.com/privacy-policy-fr/) | — | — | active |

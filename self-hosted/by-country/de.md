@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-534 programs.
+535 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@
 | `creditreform.de` | — | — | — | active |
 | `ct.de` | [policy](https://heise.de/-7513540) | monetary | — | active |
 | `cure53.de` | — | recognition | — | active |
-| `daad.de` | — | — | — | active |
+| `daad.de` | — | — | — | retired |
 | `darmstadt.de` | — | — | — | active |
 | `dasauge.de` | — | — | — | retired |
 | `dasding.de` | — | — | — | active |
@@ -147,7 +147,7 @@
 | `ekomi.de` | — | — | — | active |
 | `elektronikpraxis.de` | — | — | — | expired |
 | `eon.de` | — | — | — | active |
-| `erasmusplus.de` | — | — | — | active |
+| `erasmusplus.de` | — | — | — | retired |
 | `esslingen.de` | — | — | — | active |
 | `eventim-inhouse.de` | — | — | — | active |
 | `eventim.de` | — | — | — | active |
@@ -190,6 +190,7 @@
 | `gameswelt.de` | — | — | — | active |
 | `gdata.de` | [policy](https://www.gdata.de/en/privacy/vulnerability-disclosure) | recognition | yes | active |
 | `gelsenkirchen.de` | — | — | — | active |
+| `gematik.de` | — | — | — | active |
 | `germany4ukraine.de` | — | — | — | active |
 | `gettyimages.de` | — | — | — | retired |
 | `giessen.de` | — | — | — | active |
@@ -235,11 +236,11 @@
 | `hs-coburg.de` | — | — | — | active |
 | `hs-fulda.de` | [policy](https://it-sicherheit.hs-fulda.de/vorfall_melden/schwachstelle/index.html) | recognition | — | active |
 | `hs-furtwangen.de` | — | — | — | active |
-| `hs-heilbronn.de` | — | — | — | active |
+| `hs-heilbronn.de` | — | — | — | retired |
 | `hs-koblenz.de` | — | — | — | active |
 | `hs-niederrhein.de` | — | — | — | active |
 | `hu-berlin.de` | [policy](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) | — | — | active |
-| `hwk-muenchen.de` | — | — | — | retired |
+| `hwk-muenchen.de` | — | — | — | active |
 | `hzdr.de` | — | — | — | active |
 | `iab.de` | — | — | — | retired |
 | `ihk.de` | — | — | — | active |
@@ -425,7 +426,7 @@
 | `staedteregion-aachen.de` | — | — | — | active |
 | `statistikportal.de` | — | — | — | active |
 | `strato.de` | [policy](https://www.strato.de/it-security) | monetary | — | active |
-| `study-in-germany.de` | — | — | — | active |
+| `study-in-germany.de` | — | — | — | retired |
 | `stuttgart.de` | — | — | — | active |
 | `stylight.de` | — | recognition | — | retired |
 | `suchhelden.de` | — | — | — | active |

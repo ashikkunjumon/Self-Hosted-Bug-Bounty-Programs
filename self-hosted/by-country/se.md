@@ -351,7 +351,7 @@
 | `nordanstig.se` | — | — | — | active |
 | `nordicchoicehotels.se` | — | — | — | expired |
 | `nordiskamuseet.se` | — | — | — | expired |
-| `nordnet.se` | [policy](https://www.nordnet.se/security-disclosure) | recognition | — | active |
+| `nordnet.se` | [policy](https://www.nordnet.se/security-disclosure) | monetary | — | active |
 | `norrkoping.se` | — | — | — | active |
 | `norrtalje.se` | — | — | — | retired |
 | `norrteljetidning.se` | — | — | — | active |

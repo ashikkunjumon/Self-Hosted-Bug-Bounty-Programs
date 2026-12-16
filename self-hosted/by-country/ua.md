@@ -17,7 +17,7 @@
 | `cvk.gov.ua` | — | — | — | active |
 | `czo.gov.ua` | — | — | — | expired |
 | `deltahost.ua` | — | — | — | active |
-| `denovo.ua` | — | — | — | expired |
+| `denovo.ua` | — | — | — | active |
 | `diia.gov.ua` | — | — | — | active |
 | `dpsu.gov.ua` | — | — | — | retired |
 | `drv.gov.ua` | — | — | — | active |

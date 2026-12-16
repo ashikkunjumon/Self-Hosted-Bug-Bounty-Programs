@@ -119,7 +119,7 @@
 | `claude.com` | [policy](https://support.claude.com/en/articles/12119250-model-safety-bug-bounty-program) | monetary | — | retired |
 | `claudeusercontent.com` | [policy](https://www.anthropic.com/responsible-disclosure-policy) | monetary | yes | active |
 | `clearme.com` | — | — | — | active |
-| `cloudflare.com` | [policy](https://www.cloudflare.com/disclosure/) | — | — | active |
+| `cloudflare.com` | [policy](https://www.cloudflare.com/disclosure/) | monetary | — | active |
 | `cloudsek.com` | [policy](https://www.cloudsek.com/knowledge-base/best-bug-bounty-platforms) | monetary | yes | retired |
 | `cloudunifi.com` | [policy](https://help.cloudunifi.com/security/) | — | yes | active |
 | `cloudways.com` | [policy](https://app.intigriti.com/programs/digitalocean/cloudways) | monetary | — | retired |
@@ -190,7 +190,7 @@
 | `ens.domains` | [policy](https://docs.ens.domains/bugs/) | monetary | — | retired |
 | `epa.gov` | [policy](https://www.epa.gov/privacy/vulnerability-disclosure-policy) | monetary | — | retired |
 | `epicgames.com` | [policy](https://hackerone.com/epicgames) | — | — | active |
-| `es.wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
+| `es.wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `etsy.com` | [policy](https://bugcrowd.com/etsy) | monetary | — | active |
 | `eufy.com` | [policy](https://www.eufy.com/eu-de/vulnerability-disclosure-policy) | monetary | — | retired |
 | `evernote.com` | [policy](https://evernote.com/security/report-issue) | recognition | — | retired |
@@ -275,7 +275,7 @@
 | `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | retired |
 | `hotukdeals.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `houseofhr.com` | [policy](https://houseofhr.com/responsible-disclosure-statement) | monetary | — | retired |
-| `howtoharden.com` | [policy](https://howtoharden.com/guides/claude-code/) | monetary | — | active |
+| `howtoharden.com` | [policy](https://howtoharden.com/guides/claude-code/) | monetary | — | retired |
 | `hs-sites.com` | [policy](https://hackerone.com/hubspot) | — | — | active |
 | `hsbc.com` | — | — | — | retired |
 | `hubspot.com` | [policy](https://hackerone.com/hubspot) | — | — | active |
@@ -307,7 +307,7 @@
 | `intigriti.com` | [policy](https://app.intigriti.com/programs/intigriti/intigriti) | monetary | — | active |
 | `investopedia.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `irccloud.com` | [policy](https://www.irccloud.com/whitehat) | monetary | yes | active |
-| `ja.wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
+| `ja.wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `jamieweb.net` | [policy](https://hackerone.com/jamieweb) | — | — | active |
 | `johnlewis.com` | [policy](https://hackerone.com/john_lewis) | — | — | active |
 | `jumpcloud.com` | [policy](https://jumpcloud.com/vulnerability-disclosure-policy) | monetary | — | retired |
@@ -624,7 +624,7 @@
 | `visma.com` | [policy](https://www.visma.com/trust-centre/responsible-disclosure) | swag | yes | retired |
 | `vitals.com` | — | — | — | retired |
 | `vlerick.com` | [policy](https://www.vlerick.com/en/legal/responsible-disclosure-policy/) | recognition | — | retired |
-| `w.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
+| `w.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `wallacecollection.org` | [policy](https://www.wallacecollection.org/vulnerability-reporting/) | — | — | expired |
 | `wealthsimple.com` | [policy](https://hackerone.com/wealthsimple?view_policy=true) | — | — | active |
 | `weaviate.io` | — | recognition | — | expired |
@@ -641,10 +641,10 @@
 | `wise.com` | [policy](https://bugcrowd.com/engagements/wise) | monetary | — | active |
 | `wolt.com` | [policy](https://hackerone.com/wolt) | — | — | active |
 | `woodmagazine.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `wordcamp.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
+| `wordcamp.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `wordpress.com` | [policy](https://hackerone.com/automattic) | — | — | active |
-| `wordpress.net` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
-| `wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | monetary | — | active |
+| `wordpress.net` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
+| `wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `workopolis.com` | [policy](https://www.indeed.com/legal?hl=en&from=gnav-homepage#ivrp) | monetary | — | retired |
 | `world.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | active |
 | `worldcoin.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | active |

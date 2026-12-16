@@ -21,7 +21,7 @@
 | `flashscore.com.tr` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `flixbus.com.tr` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
 | `gazeteport.com.tr` | — | — | — | active |
-| `global.com.tr` | — | — | — | active |
+| `global.com.tr` | — | recognition | — | active |
 | `hopi.com.tr` | — | monetary | — | active |
 | `ifade.org.tr` | — | — | — | active |
 | `iha.com.tr` | [policy](https://iha.com.tr/security-policy) | — | — | active |

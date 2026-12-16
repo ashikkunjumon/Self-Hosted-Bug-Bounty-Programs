@@ -111,7 +111,7 @@
 | `netsite.dk` | — | — | — | active |
 | `nhl-data.dk` | — | — | — | active |
 | `nordjyskebank.dk` | — | — | — | active |
-| `nordnet.dk` | [policy](https://www.nordnet.se/security-disclosure) | recognition | — | active |
+| `nordnet.dk` | [policy](https://www.nordnet.se/security-disclosure) | monetary | — | active |
 | `norlys.dk` | — | — | — | active |
 | `northside.dk` | — | — | — | active |
 | `nota.dk` | — | recognition | — | active |
@@ -127,7 +127,7 @@
 | `pka.dk` | — | — | — | active |
 | `polarportal.dk` | — | — | — | active |
 | `powerhosting.dk` | — | — | — | active |
-| `prisjagt.dk` | — | — | — | expired |
+| `prisjagt.dk` | — | — | — | active |
 | `prosa.dk` | — | — | — | retired |
 | `punktum.dk` | — | — | — | active |
 | `radar.dk` | — | — | — | active |
@@ -136,7 +136,7 @@
 | `rlb.dk` | — | — | — | active |
 | `royalcasino.dk` | [policy](https://www.royalcasino.dk/ansvarlighed) | monetary | — | active |
 | `rsyd.dk` | — | — | — | active |
-| `rtx.dk` | [policy](https://www.rtx.dk/support/non-disclosure-reporting/#PolicyScope) | — | yes | active |
+| `rtx.dk` | [policy](https://www.rtx.dk/support/non-disclosure-reporting/#PolicyScope) | — | — | active |
 | `saint-gobain.dk` | — | — | — | active |
 | `samsik.dk` | — | — | — | active |
 | `sas.dk` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |

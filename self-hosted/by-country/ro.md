@@ -1,9 +1,10 @@
 # Self-hosted programs — RO
 
-77 programs.
+78 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
+| `9z.ro` | — | — | — | active |
 | `aboutyou.ro` | — | monetary | — | active |
 | `aeroportcraiova.ro` | — | recognition | — | active |
 | `ahkrumaenien.ro` | — | — | — | active |

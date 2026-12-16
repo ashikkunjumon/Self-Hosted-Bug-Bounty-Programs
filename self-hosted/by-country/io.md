@@ -1,10 +1,11 @@
 # Self-hosted programs — IO
 
-78 programs.
+79 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `agora.io` | [policy](https://docs.agora.io/en/realtime-media/interactive-live-streaming/reference/security) | monetary | — | retired |
+| `allswap.io` | [policy](https://allswap.io/disclosure) | recognition | yes | active |
 | `apis.io` | [policy](https://apis.io/developer/security) | — | yes | active |
 | `appfarm.io` | [policy](https://policies.appfarm.io/security/responsible-disclosure-policy) | swag | — | retired |
 | `authress.io` | [policy](https://authress.io/app/#/disclosure) | — | — | active |
@@ -30,9 +31,9 @@
 | `docs.szns.io` | [policy](https://docs.szns.io/smart-contracts/bug-bounty) | monetary | — | retired |
 | `flagon.io` | [policy](https://www.flagon.io/security) | — | yes | retired |
 | `flanks.io` | [policy](https://www.flanks.io/responsible-disclosure) | — | — | active |
-| `gitbook.io` | [policy](https://yubit.gitbook.io/yubit/other-help/yubit-bug-bounty-program) | monetary | — | active |
+| `gitbook.io` | [policy](https://yubit.gitbook.io/yubit/other-help/yubit-bug-bounty-program) | monetary | — | retired |
 | `gitpod.io` | [policy](https://ona.com/docs/ona/security/report) | — | yes | retired |
-| `gladia.io` | [policy](https://www.gladia.io/bug-bounty) | monetary | yes | active |
+| `gladia.io` | [policy](https://www.gladia.io/bug-bounty) | monetary | yes | retired |
 | `hackhq.io` | [policy](https://hackhq.io/security) | — | yes | active |
 | `honeycomb.io` | [policy](https://docs.honeycomb.io/security-compliance/bug-bounty-program) | monetary | — | retired |
 | `hrpartner.io` | [policy](https://www.hrpartner.io/security.html) | — | — | retired |
@@ -81,4 +82,4 @@
 | `vikingqa.io` | [policy](https://vikingqa.io/security/responsible-disclosure) | recognition | yes | retired |
 | `webdisk.io` | [policy](https://webdisk.io/vdp) | recognition | yes | active |
 | `whalebone.io` | [policy](https://www.whalebone.io/vulnerability-disclosure-policy) | — | yes | retired |
-| `xygeni.io` | [policy](https://xygeni.io/security/) | — | — | active |
+| `xygeni.io` | [policy](https://xygeni.io/security/) | — | — | retired |

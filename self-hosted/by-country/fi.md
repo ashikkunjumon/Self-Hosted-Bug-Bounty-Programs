@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-145 programs.
+146 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -47,10 +47,11 @@
 | `hel.fi` | — | — | — | active |
 | `hel2.fi` | — | — | — | active |
 | `helmet.fi` | — | — | — | active |
+| `helsinginkaupunginmuseo.fi` | — | — | — | active |
 | `helsinginsanomat.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `helsinki.fi` | — | — | — | active |
 | `helsinkikanava.fi` | — | — | — | active |
-| `hintaopas.fi` | — | — | — | expired |
+| `hintaopas.fi` | — | — | — | active |
 | `historianet.fi` | — | — | — | active |
 | `hs.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `huoltovarmuuskeskus.fi` | — | — | — | expired |
@@ -93,7 +94,7 @@
 | `motonet.fi` | — | — | — | active |
 | `mtv.fi` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `musiikkitalo.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
-| `nordnet.fi` | [policy](https://www.nordnet.se/security-disclosure) | recognition | — | active |
+| `nordnet.fi` | [policy](https://www.nordnet.se/security-disclosure) | monetary | — | active |
 | `notino.fi` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `oikotie.fi` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | retired |
 | `omalaina.fi` | [policy](https://samblagroup.com/responsible-disclosure) | — | yes | retired |

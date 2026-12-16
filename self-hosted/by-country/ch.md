@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-457 programs.
+458 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@
 | `ckw.ch` | — | — | — | active |
 | `cloudscale.ch` | — | — | — | active |
 | `cocobaden.ch` | — | — | — | active |
-| `concordia.ch` | — | — | — | retired |
+| `concordia.ch` | — | — | — | active |
 | `crans-montana.ch` | [policy](https://www.crans-montana.ch/securitypolicy) | — | yes | active |
 | `css.ch` | — | — | — | active |
 | `cyon.ch` | — | — | — | active |
@@ -116,6 +116,7 @@
 | `exlibris.ch` | — | — | — | active |
 | `expedia.ch` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `expertsuisse.ch` | — | — | — | active |
+| `fc-sion.ch` | — | — | — | active |
 | `ffhs.ch` | [policy](https://www.ffhs.ch/.well-known/vdp.txt) | — | — | active |
 | `financescout24.ch` | — | — | — | active |
 | `finanzen.ch` | [policy](https://www.finanzen.net/.well-known/bugbounty.txt) | monetary | yes | retired |

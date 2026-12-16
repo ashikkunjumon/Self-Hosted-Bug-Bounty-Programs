@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-536 programs.
+538 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | `1limburg.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `3fm.nl` | — | recognition | — | active |
 | `4daagse.nl` | — | — | — | active |
+| `abu.nl` | — | — | — | expired |
 | `achmea.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `acm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | retired |
@@ -54,6 +55,7 @@
 | `asr.nl` | [policy](https://www.asrnederland.nl/meldpunt-digitale-kwetsbaarheden) | — | yes | retired |
 | `asterict.nl` | — | — | — | active |
 | `at5.nl` | [policy](https://at5.nl/responsible-disclosure) | — | — | active |
+| `atlasleefomgeving.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `autisme.nl` | — | — | — | active |
 | `autorai.nl` | — | — | — | active |
 | `autoriteitpersoonsgegevens.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -307,9 +309,9 @@
 | `movisie.nl` | — | — | — | active |
 | `mr-online.nl` | — | — | — | active |
 | `mumc.nl` | — | — | — | active |
-| `muziekgebouw.nl` | — | — | — | active |
+| `muziekgebouw.nl` | — | — | — | retired |
 | `muziekschatten.nl` | — | — | — | active |
-| `myclusters.nl` | [policy](https://www.myclusters.nl/policy/vulnerability-disclosure) | — | yes | active |
+| `myclusters.nl` | [policy](https://www.myclusters.nl/policy/vulnerability-disclosure) | — | yes | retired |
 | `nationaalarchief.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `nationaleombudsman.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `naturalis.nl` | [policy](https://www.naturalis.nl/en/responsible-disclosure) | — | — | retired |
@@ -340,7 +342,7 @@
 | `noord-holland.nl` | [policy](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) | — | yes | active |
 | `noordhoff.nl` | [policy](https://www.infinitaslearning.com/privacy-policy/) | — | — | active |
 | `nos.nl` | [policy](https://over.nos.nl/wp-content/uploads/2026/06/260615_NOS-Responsible-disclosure-beleid_NE_EN.pdf) | monetary | — | active |
-| `notaris.nl` | [policy](https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons) | recognition | yes | active |
+| `notaris.nl` | [policy](https://www.knb.nl/kwetsbaarheid-melden/) | — | yes | active |
 | `npo.nl` | — | recognition | — | active |
 | `npo3fm.nl` | — | recognition | — | active |
 | `npoklassiek.nl` | — | recognition | — | active |
@@ -381,7 +383,7 @@
 | `oranjefonds.nl` | — | — | — | active |
 | `overheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `paleisamsterdam.nl` | — | — | — | expired |
-| `parktheater.nl` | — | — | — | active |
+| `parktheater.nl` | — | — | — | retired |
 | `partijvoordedieren.nl` | [policy](https://www.partijvoordedieren.nl/responsible-disclosure) | — | — | expired |
 | `patientenfederatie.nl` | — | — | — | active |
 | `pay.nl` | [policy](https://www.pay.nl/en/responsible-disclosure) | monetary | — | retired |
