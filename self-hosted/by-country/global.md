@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,647 programs.
+3,651 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@
 | `akkoma.dev` | [policy](https://codeberg.org/forgejo/governance/src/branch/main/SECURITY-POLICY.md) | — | — | active |
 | `akwaaba.app` | [policy](https://akwaaba.app/security) | monetary | yes | retired |
 | `al-enterprise.com` | [policy](https://www.al-enterprise.com/en/support/security-advisories) | — | — | retired |
-| `alaan.com` | [policy](https://www.alaan.com/responsible-disclosure-policy) | monetary | — | active |
+| `alaan.com` | [policy](https://www.alaan.com/bug-bounty-program) | monetary | — | active |
 | `alan.com` | — | — | — | active |
 | `alaskaair.com` | [policy](https://www.alaskaair.com/content/about-us/site-info/report-site-security-issues) | — | — | active |
 | `alison.com` | — | recognition | — | retired |
@@ -390,7 +390,7 @@
 | `browserleaks.com` | — | — | — | active |
 | `bruker.com` | [policy](https://www.bruker.com/en/legal/cyber-resilience.html) | — | — | active |
 | `bsh-group.com` | [policy](https://www.bsh-group.com/us/en/privacy-policy/) | monetary | — | retired |
-| `bt.com` | [policy](https://www.bt.com/about/contact-bt/responsible-disclosure) | monetary | — | expired |
+| `bt.com` | [policy](https://www.bt.com/about/contact-bt/responsible-disclosure) | monetary | — | active |
 | `btcmarkets.net` | [policy](https://www.btcmarkets.net/bug-bounty) | monetary | — | active |
 | `btric.org` | [policy](https://www.btric.org/legal/security/) | monetary | — | retired |
 | `buddy.works` | [policy](https://buddy.works/disclosure-policy) | monetary | — | retired |
@@ -430,6 +430,7 @@
 | `campspot.com` | — | — | — | expired |
 | `camsexcity.com` | — | — | — | active |
 | `camsweets.com` | — | — | — | active |
+| `camunda.com` | [policy](https://camunda.com/security/) | — | — | active |
 | `canibehired.com` | [policy](https://canibehired.com/security) | — | — | retired |
 | `cantonrep.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `capecodtimes.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -444,6 +445,7 @@
 | `caresource.com` | [policy](https://www.caresource.com/about-us/legal/responsible-disclosure-statement/) | monetary | — | retired |
 | `carestream.com` | [policy](https://www.carestream.com/en/us/services-and-support/cybersecurity-and-privacy/coordinated-vulnerability-disclosure) | — | — | active |
 | `carlsjr.com` | — | — | — | active |
+| `carlyle.com` | [policy](https://www.carlyle.com/notices-and-disclaimers#responsible-disclosure) | — | — | active |
 | `carmax.com` | — | — | — | expired |
 | `carrefour.com` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `carto.com` | — | — | — | active |
@@ -682,7 +684,7 @@
 | `cside.com` | [policy](https://cside.com/security) | swag | — | active |
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
 | `csx.com` | [policy](https://csx.com/csx-responsible-disclosure-policy) | recognition | — | retired |
-| `ctek.com` | — | — | — | active |
+| `ctek.com` | — | — | — | retired |
 | `ctfd.io` | — | — | — | active |
 | `ctftime.org` | — | — | — | active |
 | `cube.dev` | [policy](https://cube.dev/security) | — | — | active |
@@ -1019,7 +1021,7 @@
 | `eventim-light.com` | — | — | — | active |
 | `eveonline.com` | [policy](https://vdp.fenris.com) | — | yes | active |
 | `ever.eu` | [policy](https://ever.eu/security/Polityka-Zglaszania-Podatnosci-i-Incydentow.pdf) | monetary | — | active |
-| `everflow.io` | [policy](https://www.everflow.io/legal/vulnerability-disclosure) | swag | yes | active |
+| `everflow.io` | [policy](https://www.everflow.io/legal/vulnerability-disclosure) | monetary | yes | active |
 | `everience.com` | [policy](https://www.everience.com/en/cyber-policy/) | — | — | retired |
 | `everllence.com` | [policy](https://www.everllence.com/docs/default-source/cybersecurity/evr_cra_cvd.pdf) | monetary | — | active |
 | `everpuredata.com` | [policy](https://purefla.sh/vulnerabilitydisclosure) | monetary | yes | active |
@@ -1147,7 +1149,7 @@
 | `fossil.com` | — | — | — | active |
 | `fosters.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `fotmob.com` | — | — | — | active |
-| `foundation.xyz` | [policy](https://foundation.xyz/responsible-disclosure) | monetary | yes | active |
+| `foundation.xyz` | [policy](https://foundation.xyz/responsible-disclosure) | monetary | yes | retired |
 | `fountain.com` | — | recognition | — | active |
 | `foursquare.com` | [policy](https://app.foursquare.com/about/security) | recognition | — | retired |
 | `fox-it.com` | [policy](https://www.nccgroup.com/us/vulnerability-disclosure-policy/) | monetary | yes | active |
@@ -1301,7 +1303,7 @@
 | `goat-robotics.com` | [policy](https://goat-robotics.com/security) | recognition | yes | active |
 | `goatcounter.com` | — | — | — | active |
 | `goauthentik.io` | — | — | — | expired |
-| `gocardless.com` | [policy](https://gocardless.com/faq/merchants/security/) | — | — | active |
+| `gocardless.com` | [policy](https://gocardless.com/faq/merchants/security/) | monetary | — | active |
 | `godotengine.org` | [policy](https://github.com/godotengine/.github/blob/master/SECURITY.md) | — | — | active |
 | `goerie.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `gofiber.io` | — | — | — | active |
@@ -1436,7 +1438,7 @@
 | `historyextra.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
 | `hitachi.com` | [policy](https://www.hitachi.com/en/hirt/) | monetary | — | active |
 | `hitachienergy.com` | [policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch) | — | — | active |
-| `hitachivantara.com` | [policy](https://www.hitachivantara.com/en-us/security#section-vulnerability-disclosure-policy) | — | — | retired |
+| `hitachivantara.com` | [policy](https://www.hitachivantara.com/en-us/security#section-vulnerability-disclosure-policy) | — | — | active |
 | `hivenet.com` | [policy](https://www.hivenet.com/bug-bounty) | monetary | yes | retired |
 | `hkbn.net` | [policy](https://community.cyberbay.tech/bounty/detail/OY7oR8pqq_lCyvOShGib) | monetary | — | active |
 | `hma.eu` | — | — | — | active |
@@ -1618,7 +1620,7 @@
 | `italtel.com` | [policy](https://www.italtel.com/segnalazione-delle-vulnerabilita/) | monetary | yes | retired |
 | `iter.org` | [policy](https://www.iter.org/vulnerability-report) | — | — | expired |
 | `iterable.com` | [policy](https://iterable.com/legal/responsible-disclosure-policy/) | — | — | retired |
-| `itslearning.com` | [policy](https://itslearning.com/privacy-commitment/responsible-disclosure/) | recognition | — | expired |
+| `itslearning.com` | [policy](https://itslearning.com/privacy-commitment/responsible-disclosure/) | recognition | — | active |
 | `iucnredlist.org` | — | — | — | active |
 | `ivanti.com` | [policy](https://www.ivanti.com/support/contact-security) | monetary | yes | active |
 | `ivdnt.org` | — | — | — | active |
@@ -1736,7 +1738,7 @@
 | `kittl.com` | — | — | — | active |
 | `klenty.com` | [policy](https://www.klenty.com/responsible-disclosure/) | recognition | — | retired |
 | `klia2.info` | — | — | — | expired |
-| `knime.com` | [policy](https://www.knime.com/security/policy) | — | — | active |
+| `knime.com` | [policy](https://www.knime.com/security/policy) | — | — | retired |
 | `knopper.net` | — | — | — | active |
 | `knowit.eu` | — | — | — | expired |
 | `knoxnews.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -1830,7 +1832,7 @@
 | `linustechtips.com` | — | — | — | retired |
 | `linuxblog.io` | — | — | — | active |
 | `linuxserver.io` | [policy](https://github.com/linuxserver/.github/blob/main/SECURITY.md) | — | yes | active |
-| `lioness.io` | [policy](https://lioness.io/pages/security) | monetary | — | active |
+| `lioness.io` | [policy](https://lioness.io/pages/security) | monetary | — | retired |
 | `liora.io` | — | — | — | active |
 | `liquidweb.com` | [policy](https://www.liquidweb.com/policies/bug-bounty-program/) | monetary | — | retired |
 | `lisk.io` | [policy](https://lisk.com/legal/privacy/) | monetary | yes | active |
@@ -1877,7 +1879,7 @@
 | `m-w.com` | — | — | — | active |
 | `m.economictimes.com` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
 | `m.facebook.com` | [policy](https://bugbounty.meta.com/) | monetary | — | active |
-| `macabacus.com` | — | — | — | active |
+| `macabacus.com` | — | — | — | retired |
 | `macpaw.com` | [policy](https://macpaw.com/vulnerability-disclosure-policy) | monetary | — | active |
 | `madeformums.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
 | `mafelec-team.com` | [policy](https://www.mafelec-team.com/cybersecurity/) | — | yes | retired |
@@ -1953,7 +1955,7 @@
 | `menti.com` | — | — | — | expired |
 | `mentimeter.com` | — | — | — | expired |
 | `mention-me.com` | [policy](https://mention-me.com/vulnerability-disclosure) | — | — | active |
-| `mentraglass.com` | [policy](https://mentraglass.com/security) | monetary | yes | active |
+| `mentraglass.com` | [policy](https://mentraglass.com/security) | monetary | yes | retired |
 | `menuclaw.com` | [policy](https://menuclaw.com/security) | — | — | retired |
 | `menumint.app` | [policy](https://www.menumint.app/security) | — | — | retired |
 | `meowwolf.com` | — | — | — | active |
@@ -1966,6 +1968,7 @@
 | `meshok.net` | — | — | — | retired |
 | `messenger.com` | [policy](https://bugbounty.meta.com/) | monetary | — | active |
 | `metacpan.org` | [policy](https://security.metacpan.org/docs/report.html) | — | — | retired |
+| `metaculus.com` | [policy](https://github.com/Metaculus/metaculus/security/policy) | monetary | — | active |
 | `metalstorm.net` | [policy](https://metalstorm.net/admin/security.php) | recognition | — | active |
 | `metamask.com` | [policy](https://metamask.com/privacy-notice) | monetary | — | active |
 | `metamask.io` | [policy](https://metamask.com/privacy-notice) | monetary | — | active |
@@ -2146,7 +2149,7 @@
 | `ngrok.com` | [policy](https://ngrok.com/security) | — | — | active |
 | `nhg.org` | [policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/) | monetary | yes | expired |
 | `nibe.eu` | [policy](https://vdp.nibegroup.com) | recognition | — | active |
-| `nickel.eu` | — | — | — | active |
+| `nickel.eu` | — | — | — | retired |
 | `nielseniq.com` | [policy](https://nielseniq.com/global/en/legal/privacy-policy/) | — | — | active |
 | `nightjet.com` | — | — | — | active |
 | `nightwolves.vercel.app` | [policy](https://nightwolves.vercel.app/security-policy.html) | recognition | yes | active |
@@ -2402,7 +2405,7 @@
 | `peerdom.com` | [policy](https://peerdom.com/vulnerability-disclosure-policy) | — | yes | active |
 | `peerspace.com` | — | — | — | active |
 | `pega.com` | [policy](https://www.pega.com/responsible-disclosure-policy) | — | — | retired |
-| `penny-arcade.com` | — | recognition | — | active |
+| `penny-arcade.com` | — | recognition | — | retired |
 | `penscan.org` | [policy](https://www.penscan.org/responsible-disclosure/) | recognition | yes | retired |
 | `pentaho.com` | [policy](https://pentaho.com/vulnerability-disclosure-and-cve-coordination-policy/) | monetary | yes | retired |
 | `pentaroot.com` | [policy](https://pentaroot.com/security/) | monetary | — | active |
@@ -2641,6 +2644,7 @@
 | `raymarine.com` | — | recognition | — | active |
 | `rayspec.dev` | [policy](https://rayspec.dev/docs/security-policy) | — | — | active |
 | `razorpay.com` | [policy](https://razorpay.com/responsible-disclosure/) | monetary | — | expired |
+| `rcfp.org` | — | — | — | active |
 | `rcpath.org` | [policy](https://pixl8.com/vulnerability-disclosure-policy.html) | — | — | active |
 | `rd.com` | — | — | — | active |
 | `readdle.com` | — | — | — | active |
@@ -3299,7 +3303,7 @@
 | `turbologo.com` | — | — | — | active |
 | `turnitin.com` | [policy](https://turnitin.com/vulnerability-disclosure-policy) | — | — | active |
 | `turnoffthelights.com` | [policy](https://www.turnoffthelights.com/privacy/) | monetary | — | active |
-| `turo.com` | [policy](https://turo.com/.well-known/responsible_vulnerability_disclosure_policy.txt) | monetary | yes | expired |
+| `turo.com` | [policy](https://turo.com/.well-known/responsible_vulnerability_disclosure_policy.txt) | monetary | yes | retired |
 | `tuscaloosanews.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `tutsplus.com` | [policy](https://www.envato.com/lp/vulnerability-disclosure/) | — | — | active |
 | `tuturuuu.com` | [policy](https://tuturuuu.com/security) | — | — | active |

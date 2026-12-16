@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-78 programs.
+79 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@
 | `glami.ro` | — | monetary | — | active |
 | `gorgova.ro` | — | — | — | active |
 | `hornbach.ro` | — | — | — | active |
+| `icecasino-romania.ro` | — | — | — | expired |
 | `imobiliare.ro` | — | — | — | active |
 | `infomusic.ro` | — | recognition | — | active |
 | `lidl.ro` | — | — | — | active |

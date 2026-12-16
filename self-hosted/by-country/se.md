@@ -291,7 +291,7 @@
 | `linkoping.se` | — | — | — | active |
 | `liu.se` | — | — | — | active |
 | `ljungby.se` | — | — | — | active |
-| `ljusdal.se` | — | — | — | active |
+| `ljusdal.se` | — | — | — | expired |
 | `ljusnan.se` | — | — | — | active |
 | `lomma.se` | — | — | — | active |
 | `lst.se` | — | — | — | active |
@@ -399,7 +399,7 @@
 | `rattvik.se` | — | — | — | active |
 | `regeringen.se` | — | — | — | active |
 | `regionblekinge.se` | — | — | — | active |
-| `regiongavleborg.se` | [policy](https://www.regiongavleborg.se/) | — | — | active |
+| `regiongavleborg.se` | [policy](https://www.regiongavleborg.se/) | — | — | expired |
 | `regionhalland.se` | — | — | — | active |
 | `regionkalmar.se` | — | — | — | active |
 | `regionkronoberg.se` | — | — | — | active |

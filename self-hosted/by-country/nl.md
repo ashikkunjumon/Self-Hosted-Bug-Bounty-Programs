@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-538 programs.
+540 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@
 | `antagonist.nl` | [policy](https://www.antagonist.nl/security/) | — | yes | active |
 | `antenna.nl` | — | — | — | active |
 | `anthura.nl` | [policy](https://www.anthura.nl/en/cybersecurity/reporting-a-security-breach) | — | — | expired |
-| `anwb.nl` | [policy](https://www.anwb.nl/meldpunt-kwetsbaarheden) | — | — | active |
+| `anwb.nl` | [policy](https://www.anwb.nl/meldpunt-kwetsbaarheden) | swag | — | active |
 | `anwbcamping.nl` | — | — | — | active |
 | `aob.nl` | [policy](https://hamaka.nl/contact/) | — | — | active |
 | `apeldoorn.nl` | [policy](https://www.apeldoorn.nl/digitale-klokkenluidersregeling-responsible-disclosure) | monetary | yes | active |
@@ -209,6 +209,7 @@
 | `hilversum.nl` | [policy](https://www.informatiebeveiligingsdienst.nl/responsible-disclosure/) | recognition | — | active |
 | `historischnieuwsblad.nl` | — | — | — | active |
 | `hollandandbarrett.nl` | [policy](https://vdp.hollandandbarrett.com/) | — | — | active |
+| `hoorn.nl` | [policy](https://www.hoorn.nl/responsibledisclosure) | swag | yes | active |
 | `hornbach.nl` | — | — | — | active |
 | `hostfact.nl` | [policy](https://www.hostfact.nl/security/) | — | — | retired |
 | `hosting2go.nl` | — | — | — | expired |
@@ -463,6 +464,7 @@
 | `studyinholland.nl` | [policy](https://www.nuffic.nl/onderwerpen/over-ons/kwetsbaarheid-melden) | — | yes | active |
 | `surf.nl` | [policy](https://www.surf.nl/en/responsible-disclosure) | recognition | yes | active |
 | `surfnet.nl` | [policy](https://www.surf.nl/en/responsible-disclosure) | recognition | yes | active |
+| `technieknederland.nl` | — | — | — | active |
 | `tele2.nl` | [policy](https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf) | monetary | — | retired |
 | `tenderned.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `terredeshommes.nl` | — | — | — | active |

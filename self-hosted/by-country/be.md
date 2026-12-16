@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-327 programs.
+328 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@
 | `carrefour.be` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casinoking.be` | — | — | — | active |
 | `ccbrugge.be` | — | — | — | active |
-| `ccha.be` | — | — | — | active |
+| `ccha.be` | — | — | — | retired |
 | `ccsint-niklaas.be` | — | — | — | retired |
 | `century21.be` | — | — | — | active |
 | `ciney.be` | — | — | — | active |
@@ -70,7 +70,7 @@
 | `designmuseumgent.be` | [policy](https://www.designmuseumgent.be/security-policy) | — | — | retired |
 | `desingel.be` | — | — | — | active |
 | `despil.be` | — | — | — | active |
-| `dewatergroep.be` | [policy](https://www.dewatergroep.be/nl-be/security) | — | — | expired |
+| `dewatergroep.be` | [policy](https://www.dewatergroep.be/nl-be/security) | — | — | retired |
 | `dnsbelgium.be` | [policy](https://www.dnsbelgium.be/responsible-disclosure-policy) | — | — | active |
 | `doccle.be` | — | — | — | expired |
 | `driesvannoten.be` | — | — | — | active |
@@ -218,6 +218,7 @@
 | `peer.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
+| `plan.be` | — | — | — | active |
 | `plantentuinmeise.be` | — | — | — | active |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |

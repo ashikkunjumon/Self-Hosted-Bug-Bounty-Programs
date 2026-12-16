@@ -102,7 +102,7 @@
 | `emacs.ch` | — | — | — | expired |
 | `energie360.ch` | — | — | — | active |
 | `enjoymedia.ch` | — | — | — | active |
-| `epfl.ch` | — | — | — | expired |
+| `epfl.ch` | — | — | — | retired |
 | `ephj.ch` | — | — | — | active |
 | `ergon.ch` | — | — | — | active |
 | `eta.ch` | — | — | — | active |

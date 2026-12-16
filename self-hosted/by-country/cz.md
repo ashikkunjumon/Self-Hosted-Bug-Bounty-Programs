@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-411 programs.
+413 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -272,6 +272,7 @@
 | `o2.cz` | — | recognition | — | active |
 | `obuvmusilova.cz` | — | — | — | active |
 | `onlineshop.cz` | — | — | — | retired |
+| `opava-city.cz` | — | — | — | active |
 | `oriondomacipotreby.cz` | — | — | — | active |
 | `osa.cz` | — | — | — | active |
 | `osu.cz` | — | — | — | active |
@@ -312,6 +313,7 @@
 | `reservanto.cz` | — | — | — | active |
 | `rigad.cz` | — | — | — | active |
 | `rlp.cz` | — | — | — | active |
+| `rockpoint.cz` | [policy](https://www.rockpoint.cz/security-policy/) | monetary | yes | active |
 | `rohlik.cz` | — | — | — | active |
 | `root.cz` | — | — | — | active |
 | `rozhlas.cz` | — | — | — | active |

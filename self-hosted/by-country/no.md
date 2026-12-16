@@ -1,6 +1,6 @@
 # Self-hosted programs — NO
 
-248 programs.
+249 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -197,6 +197,7 @@
 | `siv.no` | [policy](https://www.sykehuspartner.no/siteassets/documents/sikkerhet---regionale-bruksvilkar/no-38---responsible-disclosure-policy-engelsk.pdf) | — | — | active |
 | `sivilrett.no` | — | — | — | active |
 | `skatteetaten.no` | — | — | — | active |
+| `sml.snl.no` | — | — | — | expired |
 | `snl.no` | — | — | — | expired |
 | `sor.no` | — | — | — | active |
 | `sparebankennorge.no` | — | — | — | active |

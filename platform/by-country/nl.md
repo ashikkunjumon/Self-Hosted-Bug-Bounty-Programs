@@ -1,6 +1,6 @@
 # Platform-hosted programs — NL
 
-44 programs.
+45 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | `deondernemer.nl` | — | monetary | — | active |
 | `destentor.nl` | — | monetary | — | active |
 | `devolksbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
+| `divd.nl` | [policy](https://www.divd.nl/security/) | — | — | active |
 | `ed.nl` | — | monetary | — | active |
 | `gelderlander.nl` | — | monetary | — | active |
 | `hva.nl` | [policy](https://www.hva.nl/praktische-zaken/verantwoorde-openbaarmaking) | recognition | — | retired |

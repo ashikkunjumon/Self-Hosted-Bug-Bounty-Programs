@@ -1,12 +1,13 @@
 # Self-hosted programs — FR
 
-186 programs.
+187 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `1and1.fr` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `6play.fr` | — | — | — | active |
 | `99designs.fr` | — | — | — | active |
+| `abby.fr` | — | — | — | active |
 | `abritel.fr` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `adameteve.fr` | [policy](https://support.adameteve.fr/hc/fr/articles/7962333796253-Comment-mes-donn%C3%A9es-personnelles-seront-elles-prot%C3%A9g%C3%A9es) | — | — | active |
 | `ag2rlamondiale.fr` | — | recognition | — | active |
@@ -37,7 +38,7 @@
 | `centre-commercial.fr` | — | — | — | active |
 | `cewe.fr` | — | — | — | active |
 | `cma-auvergnerhonealpes.fr` | — | — | — | active |
-| `cmb.fr` | — | — | — | active |
+| `cmb.fr` | — | — | — | retired |
 | `coface.fr` | — | — | — | active |
 | `colissimo.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `conrad.fr` | [policy](https://www.conrad.de/de/ueber-conrad/vulnerability-disclosure-program.html) | — | — | expired |
