@@ -26,7 +26,7 @@
 | `doria.fi` | — | — | — | active |
 | `dustin.fi` | — | — | — | active |
 | `ebookers.fi` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
-| `elenia.fi` | — | — | — | expired |
+| `elenia.fi` | — | — | — | active |
 | `elisa.fi` | — | — | — | active |
 | `epassi.fi` | — | — | — | active |
 | `etlehti.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |

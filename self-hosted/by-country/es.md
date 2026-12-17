@@ -1,6 +1,6 @@
 # Self-hosted programs — ES
 
-114 programs.
+115 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `arsys.es` | [policy](https://www.arsys.es/it-security) | monetary | — | active |
 | `backmarket.es` | — | — | — | active |
 | `bauhaus.es` | — | — | — | active |
+| `bde.es` | [policy](https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html) | monetary | — | active |
 | `bdo.es` | — | — | — | expired |
 | `betbrothers.es` | — | — | — | retired |
 | `betway.es` | — | — | — | expired |

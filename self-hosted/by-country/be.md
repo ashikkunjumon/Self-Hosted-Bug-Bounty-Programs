@@ -19,7 +19,7 @@
 | `amacademy.be` | — | — | — | retired |
 | `amay.be` | — | — | — | active |
 | `antp.be` | — | recognition | — | active |
-| `antwerpsymphonyorchestra.be` | — | — | — | active |
+| `antwerpsymphonyorchestra.be` | — | — | — | retired |
 | `aqualo.be` | — | — | — | active |
 | `arlon.be` | — | — | — | active |
 | `aspeditions.be` | — | — | — | expired |
@@ -38,7 +38,7 @@
 | `beringen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `betrouwbaar-casino.be` | [policy](https://betrouwbaar-casino.be/security-policy) | recognition | — | active |
 | `beveren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `bijloke.be` | — | — | — | active |
+| `bijloke.be` | — | — | — | retired |
 | `bilzen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `bloom.be` | [policy](https://www.bloom.be/security-policy) | recognition | — | retired |
 | `bocholt.be` | — | — | — | active |
@@ -69,7 +69,7 @@
 | `dendermonde.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `designmuseumgent.be` | [policy](https://www.designmuseumgent.be/security-policy) | — | — | retired |
 | `desingel.be` | — | — | — | active |
-| `despil.be` | — | — | — | active |
+| `despil.be` | — | — | — | retired |
 | `dewatergroep.be` | [policy](https://www.dewatergroep.be/nl-be/security) | — | — | retired |
 | `dnsbelgium.be` | [policy](https://www.dnsbelgium.be/responsible-disclosure-policy) | — | — | active |
 | `doccle.be` | — | — | — | expired |
@@ -195,7 +195,7 @@
 | `nieuwpoort.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `nijlen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `ninove.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `nivelles.be` | — | — | — | active |
+| `nivelles.be` | — | — | — | retired |
 | `notaire.be` | — | — | — | active |
 | `notaris.be` | — | — | — | active |
 | `notino.be` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
@@ -243,7 +243,7 @@
 | `saint-ghislain.be` | — | — | — | active |
 | `sambreville.be` | — | — | — | active |
 | `samsonite.be` | — | — | — | active |
-| `schouwburgkortrijk.be` | — | — | — | active |
+| `schouwburgkortrijk.be` | — | — | — | retired |
 | `secudoc.be` | [policy](https://www.secudoc.nl/security-policy-for-secudoc) | recognition | — | active |
 | `sentra.be` | — | — | — | active |
 | `sidem.be` | — | — | — | expired |
@@ -320,7 +320,7 @@
 | `webador.be` | — | — | — | active |
 | `weblounge.be` | [policy](https://www.weblounge.be/privacy/) | — | — | active |
 | `west-vlaanderen.be` | — | — | — | active |
-| `westrand.be` | — | — | — | active |
+| `westrand.be` | — | — | — | retired |
 | `wetteren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `wichelen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `wijnegem.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |

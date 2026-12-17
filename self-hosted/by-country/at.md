@@ -1,6 +1,6 @@
 # Self-hosted programs — AT
 
-174 programs.
+176 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@
 | `hagebau.at` | — | — | — | active |
 | `hall-in-tirol.at` | — | — | — | active |
 | `hargassner.at` | [policy](https://www.hargassner.com/at-de/agb/) | — | — | active |
+| `hearthis.at` | — | — | — | active |
 | `henkel.at` | — | — | — | active |
 | `heute.at` | — | — | — | active |
 | `hornbach.at` | — | — | — | active |
@@ -171,6 +172,7 @@
 | `vobs.at` | — | — | — | active |
 | `vpnoe.at` | — | — | — | active |
 | `webador.at` | — | — | — | active |
+| `webwiki.at` | — | — | — | active |
 | `wegfinder.at` | — | — | — | active |
 | `wien.at` | — | — | — | active |
 | `wienerstadtwerke.at` | [policy](https://www.wienerstadtwerke.at/datenschutz) | — | — | active |

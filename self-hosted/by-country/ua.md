@@ -1,6 +1,6 @@
 # Self-hosted programs — UA
 
-65 programs.
+66 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@
 | `pethouse.ua` | [policy](https://pethouse.ua/ua/security-policy/) | monetary | yes | active |
 | `podushka.com.ua` | — | — | — | expired |
 | `pulse.gov.ua` | — | — | — | active |
+| `redchameleon.com.ua` | — | — | — | active |
 | `redo.ua` | — | — | — | active |
 | `renault.ua` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `rivnerada.gov.ua` | — | — | — | active |

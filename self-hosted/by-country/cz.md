@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-413 programs.
+414 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -200,7 +200,7 @@
 | `kraj-lbc.cz` | — | — | — | active |
 | `kraloveskoly.cz` | — | — | — | active |
 | `krimi-plzen.cz` | — | — | — | active |
-| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | retired |
+| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | active |
 | `kvaltex.cz` | — | — | — | active |
 | `lacollezione.cz` | — | — | — | active |
 | `laskakit.cz` | — | — | — | active |
@@ -259,6 +259,7 @@
 | `nidv.cz` | — | — | — | retired |
 | `nkp.cz` | — | — | — | active |
 | `nm.cz` | — | — | — | active |
+| `nmvp.cz` | — | — | — | active |
 | `nntb.cz` | — | — | — | expired |
 | `notino.cz` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `novinky.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |

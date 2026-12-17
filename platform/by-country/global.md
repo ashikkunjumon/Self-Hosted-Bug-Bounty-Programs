@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-660 programs.
+664 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -146,6 +146,7 @@
 | `creditkarma.com` | [policy](https://hackerone.com/creditkarma) | — | — | active |
 | `criminaldefenselawyer.com` | — | — | — | active |
 | `csosa.gov` | [policy](https://www.csosa.gov/vulnerability-disclosure-policy/) | — | — | retired |
+| `cursor.com` | [policy](https://hackerone.com/spacexsi) | — | — | active |
 | `cybereason.com` | [policy](https://www.levelblue.com/legal/privacy-policy) | — | — | active |
 | `cybersecurityventures.com` | [policy](https://cybersecurityventures.com/bug-bounty-blog/) | monetary | — | retired |
 | `dailypaws.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -246,6 +247,7 @@
 | `globalstar.com` | — | — | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
+| `grafana.net` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |
 | `greencarreports.com` | — | — | — | active |
 | `greenhouse.com` | [policy](https://hackerone.com/greenhouse?type=team) | — | — | expired |
@@ -260,7 +262,8 @@
 | `hardware.info` | [policy](https://tweakers.net/info/responsible-disclosure/) | monetary | — | active |
 | `harristeeter.com` | — | — | — | active |
 | `health.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `help.smartling.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | — | — | active |
+| `help.smartling.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
+| `helvetia.com` | [policy](https://app.bugbounty.ch/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141) | — | — | active |
 | `henkel-adhesives.com` | — | — | — | active |
 | `heroku.com` | [policy](https://www.heroku.com/policy/security-hall-of-fame/) | recognition | — | retired |
 | `hexagon.com` | [policy](https://hexagon.com/legal/vulnerability) | — | yes | retired |
@@ -272,7 +275,7 @@
 | `hotelfachzeitung.com` | [policy](https://www.hotelfachzeitung.com/hotelnachrichten/fachwissen/computer-hacker-im-hotel-bug-bounty-programme-zur-praevention) | monetary | — | retired |
 | `hotelscombined.com` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `hotpads.com` | [policy](https://hackerone.com/zillowgroup) | recognition | — | retired |
-| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | retired |
+| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | expired |
 | `hotukdeals.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `houseofhr.com` | [policy](https://houseofhr.com/responsible-disclosure-statement) | monetary | — | retired |
 | `howtoharden.com` | [policy](https://howtoharden.com/guides/claude-code/) | monetary | — | retired |
@@ -406,6 +409,7 @@
 | `nordantech.com` | [policy](https://www.nordantech.com/bounty) | monetary | yes | active |
 | `northwesternmutual.com` | [policy](https://bugcrowd.com/engagements/northwestern-mutual-mbb-og) | monetary | — | active |
 | `norwegian.com` | — | — | — | expired |
+| `notion.com` | [policy](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) | — | yes | active |
 | `novotel.com` | — | — | — | active |
 | `nsf.gov` | [policy](https://www.nsf.gov/policies/digital/vulnerability-disclosure) | monetary | — | retired |
 | `nvidia.com` | [policy](https://app.intigriti.com/programs/nvidia/nvidiavdp/detail) | monetary | — | retired |
@@ -500,7 +504,7 @@
 | `shamelstudio.com` | [policy](https://www.shamelstudio.com/security#vulnerability-disclosure) | — | yes | active |
 | `shape.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `shapesecurity.com` | [policy](https://www.f5.com/support/report-a-vulnerability) | — | — | retired |
-| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | retired |
+| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | active |
 | `sibreal.org` | [policy](https://www.usagm.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `sidefx.com` | [policy](https://hackerone.com/sidefx?type=team&view_policy=true) | — | — | active |
 | `signup.com` | [policy](https://signup.com/responsible-disclosure-policy) | recognition | — | retired |
@@ -519,7 +523,7 @@
 | `snapchat.com` | [policy](https://hackerone.com/snapchat) | — | — | active |
 | `snapfish.com` | [policy](https://hackerone.com/shutterfly_vdp) | — | — | active |
 | `snowflake.com` | [policy](https://hackerone.com/snowflake) | — | — | active |
-| `snyk.io` | [policy](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) | monetary | — | active |
+| `snyk.io` | [policy](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) | — | — | active |
 | `socialbee.com` | — | — | — | active |
 | `sonatype.com` | [policy](https://www.sonatype.com/report-a-security-vulnerability) | monetary | — | retired |
 | `soundtrack.io` | [policy](https://app.intigriti.com/programs/syb/soundtrackyourbrand/detail) | monetary | — | active |

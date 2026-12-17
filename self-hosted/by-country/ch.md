@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-458 programs.
+459 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -443,6 +443,7 @@
 | `vs.ch` | [policy](https://vs.ch/vdp) | — | — | active |
 | `vshn.ch` | — | — | — | active |
 | `webador.ch` | — | — | — | active |
+| `wecangroup.ch` | — | — | — | active |
 | `weekend4two.ch` | — | — | — | expired |
 | `wef.ch` | — | — | — | active |
 | `wettingen.ch` | — | — | — | active |

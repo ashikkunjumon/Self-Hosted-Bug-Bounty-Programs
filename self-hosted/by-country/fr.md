@@ -38,7 +38,7 @@
 | `centre-commercial.fr` | — | — | — | active |
 | `cewe.fr` | — | — | — | active |
 | `cma-auvergnerhonealpes.fr` | — | — | — | active |
-| `cmb.fr` | — | — | — | retired |
+| `cmb.fr` | — | — | — | active |
 | `coface.fr` | — | — | — | active |
 | `colissimo.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `conrad.fr` | [policy](https://www.conrad.de/de/ueber-conrad/vulnerability-disclosure-program.html) | — | — | expired |
@@ -55,7 +55,7 @@
 | `dpd.fr` | — | monetary | — | active |
 | `ebookers.fr` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `ec-nantes.fr` | — | recognition | — | active |
-| `effinity.fr` | — | — | — | active |
+| `effinity.fr` | — | — | — | retired |
 | `ekomi.fr` | — | — | — | active |
 | `ekwateur.fr` | — | recognition | — | active |
 | `emse.fr` | — | — | — | active |
@@ -87,7 +87,7 @@
 | `grandparisexpress.fr` | — | — | — | expired |
 | `grenoble-inp.fr` | — | recognition | — | active |
 | `groupebpce.fr` | — | — | — | expired |
-| `hellowatt.fr` | — | — | — | expired |
+| `hellowatt.fr` | — | — | — | active |
 | `ici.fr` | — | — | — | active |
 | `icp.fr` | — | recognition | — | active |
 | `idele.fr` | — | — | — | active |
@@ -190,4 +190,4 @@
 | `webador.fr` | — | — | — | active |
 | `yandex.fr` | [policy](https://ya.cc/t/1cSZixjB3gkSva) | monetary | — | active |
 | `youtube.fr` | [policy](https://g.co/vrp) | — | — | active |
-| `yvelines.fr` | — | — | — | active |
+| `yvelines.fr` | — | — | — | retired |
