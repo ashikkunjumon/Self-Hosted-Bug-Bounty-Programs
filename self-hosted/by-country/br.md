@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-120 programs.
+121 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -90,6 +90,7 @@
 | `paraju-vinhos.com.br` | — | — | — | expired |
 | `parajuvinhos.com.br` | — | — | — | active |
 | `pebmed.com.br` | [policy](https://security.afya.com.br) | — | — | active |
+| `portaldeprefeitura.com.br` | — | — | — | active |
 | `premierpet.com.br` | [policy](https://premierpet.com.br/privacidade/) | recognition | — | active |
 | `primeirahora.com.br` | — | — | — | active |
 | `printi.com.br` | [policy](https://www.printi.com.br/politicas-de-privacidade/) | monetary | — | active |

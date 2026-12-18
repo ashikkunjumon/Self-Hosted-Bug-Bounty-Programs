@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-198 programs.
+199 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | `auto-swiat.pl` | — | — | — | active |
 | `autocentrum.pl` | — | — | — | active |
 | `autokult.pl` | — | — | — | active |
+| `autostrada-a4.com.pl` | — | — | — | active |
 | `avans.pl` | — | — | — | active |
 | `avlab.pl` | — | — | — | active |
 | `benchmark.pl` | — | — | — | active |

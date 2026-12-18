@@ -275,7 +275,7 @@
 | `lakareutangranser.se` | — | — | — | active |
 | `lakemedelsboken.se` | [policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure) | — | — | active |
 | `lakemedelsverket.se` | [policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure) | — | — | active |
-| `landskrona.se` | — | — | — | expired |
+| `landskrona.se` | — | — | — | retired |
 | `lansstyrelsen.se` | — | — | — | active |
 | `lantmateriet.se` | — | — | — | active |
 | `ledarna.se` | — | — | — | active |
@@ -423,7 +423,7 @@
 | `royalcourt.se` | — | — | — | active |
 | `rvn.se` | — | — | — | active |
 | `saffle.se` | — | — | — | active |
-| `sahlgrenska.se` | — | — | — | retired |
+| `sahlgrenska.se` | — | — | — | active |
 | `salem.se` | — | — | — | active |
 | `sandviken.se` | — | — | — | active |
 | `sas.se` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
@@ -574,14 +574,14 @@
 | `vetlanda.se` | — | — | — | expired |
 | `vetlandaposten.se` | — | — | — | active |
 | `vf.se` | — | — | — | active |
-| `vgregion.se` | — | — | — | retired |
+| `vgregion.se` | — | — | — | active |
 | `vimmerby.se` | — | — | — | active |
 | `vision.se` | — | — | — | active |
 | `visita.se` | — | — | — | active |
 | `visitlinkoping.se` | — | — | — | expired |
 | `visitlund.se` | — | — | — | active |
 | `visitostersund.se` | — | — | — | active |
-| `visitstockholm.se` | — | — | — | active |
+| `visitstockholm.se` | — | — | — | retired |
 | `vlt.se` | — | — | — | active |
 | `vn.se` | — | — | — | active |
 | `volleyboll.se` | — | — | — | active |
@@ -590,7 +590,7 @@
 | `vy.se` | [policy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) | — | yes | active |
 | `webbagenten.se` | — | — | — | active |
 | `websupport.se` | [policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) | — | — | active |
-| `xenit.se` | [policy](https://xenit.se/vdp) | — | — | active |
+| `xenit.se` | [policy](https://xenit.se/vulnerability-disclosure-policy/) | — | — | active |
 | `xn--ob-eka.se` | — | — | — | active |
 | `yrkeshogskolan.se` | — | — | — | active |
 | `ystad.se` | — | — | — | active |

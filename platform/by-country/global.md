@@ -219,6 +219,7 @@
 | `flexport.com` | [policy](https://hackerone.com/flexport_vdp) | — | — | active |
 | `flickr.com` | — | — | — | active |
 | `flow.com` | [policy](https://hackenproof.com/error) | monetary | — | retired |
+| `fluid.io` | [policy](https://immunefi.com/bug-bounty/instadapp/information/) | monetary | yes | active |
 | `fluidrwa.com` | [policy](https://www.fluidrwa.com/vendors/security-audit-companies) | monetary | — | retired |
 | `flurry.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
 | `flxml.eu` | — | recognition | — | active |
@@ -247,7 +248,6 @@
 | `globalstar.com` | — | — | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
-| `grafana.net` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |
 | `greencarreports.com` | — | — | — | active |
 | `greenhouse.com` | [policy](https://hackerone.com/greenhouse?type=team) | — | — | expired |
@@ -523,7 +523,7 @@
 | `snapchat.com` | [policy](https://hackerone.com/snapchat) | — | — | active |
 | `snapfish.com` | [policy](https://hackerone.com/shutterfly_vdp) | — | — | active |
 | `snowflake.com` | [policy](https://hackerone.com/snowflake) | — | — | active |
-| `snyk.io` | [policy](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) | — | — | active |
+| `snyk.io` | [policy](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) | monetary | — | active |
 | `socialbee.com` | — | — | — | active |
 | `sonatype.com` | [policy](https://www.sonatype.com/report-a-security-vulnerability) | monetary | — | retired |
 | `soundtrack.io` | [policy](https://app.intigriti.com/programs/syb/soundtrackyourbrand/detail) | monetary | — | active |

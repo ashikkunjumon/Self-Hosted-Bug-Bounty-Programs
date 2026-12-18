@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,658 programs.
+3,667 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@
 | `airtasker.com` | — | — | — | expired |
 | `airvpn.org` | [policy](https://airvpn.org/security_policy/) | monetary | — | active |
 | `airwallex.com` | [policy](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules) | monetary | — | active |
-| `aisurvivors.com` | — | — | — | retired |
+| `aisurvivors.com` | [policy](https://aisurvivors.com/responsible-disclosure) | — | yes | active |
 | `ajconline.org` | — | — | — | active |
 | `ajicjournal.org` | — | — | — | active |
 | `ajkd.org` | — | — | — | active |
@@ -718,6 +718,7 @@
 | `daitasoft.com` | [policy](https://www.daitasoft.com/vulnerability-disclosure-policy) | — | yes | retired |
 | `daktronics.com` | [policy](https://www.daktronics.com/en-us/about-us/security-disclosure) | — | — | retired |
 | `damen.com` | — | — | — | active |
+| `dandc.eu` | — | — | — | active |
 | `daneel-dynamics.com` | [policy](https://www.daneel-dynamics.com/security) | recognition | yes | retired |
 | `danfoss.com` | [policy](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/) | — | — | retired |
 | `danielmiessler.com` | — | — | — | active |
@@ -731,6 +732,7 @@
 | `dataiku.com` | — | monetary | — | active |
 | `datamationgroup.com` | [policy](https://www.datamationgroup.com/security-policy) | — | yes | active |
 | `datarobot.com` | — | — | — | active |
+| `datasheetarchive.com` | — | — | — | active |
 | `daveramsey.com` | — | — | — | active |
 | `davidzwirner.com` | — | — | — | retired |
 | `dawn.tech` | [policy](https://dawn.tech/responsible-disclosure) | — | — | active |
@@ -743,6 +745,7 @@
 | `dcdn-us.mitiendanube.com` | — | — | — | active |
 | `de-cix.net` | — | — | — | active |
 | `de.wikipedia.org` | [policy](https://www.mediawiki.org/wiki/Reporting_security_bugs) | monetary | — | active |
+| `dealer.com` | [policy](https://www.coxautoinc.com/responsible-disclosure) | — | yes | active |
 | `debconf.org` | [policy](https://www.debian.org/security/disclosure-policy) | — | — | active |
 | `debian.net` | [policy](https://www.debian.org/security/disclosure-policy) | — | — | active |
 | `debian.org` | [policy](https://www.debian.org/security/disclosure-policy) | — | — | active |
@@ -1334,6 +1337,7 @@
 | `graceland.com` | — | — | — | active |
 | `gradle.org` | [policy](https://github.com/gradle/.github/blob/master/SECURITY.md) | swag | yes | active |
 | `graf.info` | — | — | — | active |
+| `grafana.net` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grafana.org` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grahamcluley.com` | — | — | — | expired |
 | `grailed.com` | [policy](https://support.grailed.com/hc/en-us/articles/30283214576013-Grailed-s-Bug-Bounty-Program) | monetary | — | retired |
@@ -1394,7 +1398,7 @@
 | `hawaiianairlines.com` | [policy](https://www.alaskaair.com/content/about-us/site-info/report-site-security-issues) | — | — | active |
 | `hawksley.dev` | — | — | — | active |
 | `haydenjames.io` | — | — | — | active |
-| `hcahealthcare.com` | [policy](https://www.hcahealthcare.com/legal/responsible-disclosure) | — | — | retired |
+| `hcahealthcare.com` | [policy](https://www.hcahealthcare.com/legal/responsible-disclosure) | — | — | active |
 | `hcalory.com` | [policy](https://hcalory.com/pages/security?srsltid=AYCX9vKcubNAu0cRfhgTIAdHVFzD36bV9KZrL586LmCob0aH6CwAn7IZ) | monetary | yes | retired |
 | `hckrt.com` | [policy](https://www.hckrt.com/Catalog/Program?alias=hackrate) | — | — | active |
 | `headspin.io` | [policy](https://www.headspin.io/cvd-policy) | — | yes | active |
@@ -1440,6 +1444,7 @@
 | `hitachi.com` | [policy](https://www.hitachi.com/en/hirt/) | monetary | — | active |
 | `hitachienergy.com` | [policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch) | — | — | active |
 | `hitachivantara.com` | [policy](https://www.hitachivantara.com/en-us/security#section-vulnerability-disclosure-policy) | — | — | active |
+| `hivemq.com` | — | — | — | active |
 | `hivenet.com` | [policy](https://www.hivenet.com/bug-bounty) | monetary | yes | retired |
 | `hkbn.net` | [policy](https://community.cyberbay.tech/bounty/detail/OY7oR8pqq_lCyvOShGib) | monetary | — | active |
 | `hma.eu` | — | — | — | active |
@@ -2749,6 +2754,7 @@
 | `runpod.io` | [policy](https://trust.runpod.io) | — | — | active |
 | `runtastic.com` | [policy](https://www.adidas.com/us/responsible-disclosure) | — | — | active |
 | `runtimewire.com` | [policy](https://runtimewire.com/security) | monetary | yes | active |
+| `runway.com` | — | — | — | active |
 | `rust-lang.org` | — | — | — | active |
 | `s-pro.io` | — | — | — | active |
 | `s2.dev` | — | — | — | active |
@@ -3159,7 +3165,7 @@
 | `thalesgroup.com` | [policy](https://www.thalesgroup.com/en/global/group/psirt) | — | — | active |
 | `the-afc.com` | — | — | — | expired |
 | `the-guild.dev` | — | — | — | retired |
-| `the-independent.com` | — | — | — | active |
+| `the-independent.com` | — | — | — | retired |
 | `theadvertiser.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `theatlantic.com` | [policy](https://www.theatlantic.com/responsible-disclosure-policy/) | recognition | — | retired |
 | `thebci.org` | [policy](https://pixl8.com/en/vulnerability-disclosure-policy.html) | — | — | active |
@@ -3192,7 +3198,7 @@
 | `thewalters.org` | — | — | — | active |
 | `thewirecutter.com` | — | — | — | retired |
 | `thewitcher.com` | — | — | — | active |
-| `thexyz.com` | [policy](https://www.thexyz.com/about/security-policy) | recognition | yes | retired |
+| `thexyz.com` | [policy](https://www.thexyz.com/about/security-policy) | recognition | yes | active |
 | `thg.com` | — | — | — | active |
 | `thinkmcs.com` | — | — | — | active |
 | `thinkqualia.com` | [policy](https://thinkqualia.com/security) | — | — | active |
@@ -3277,7 +3283,7 @@
 | `trendmicro.com` | [policy](https://www.trendmicro.com/vulnerability) | — | — | active |
 | `tresorit.com` | — | recognition | — | active |
 | `trezor.io` | [policy](https://trezor.io/support/a/how-to-report-a-security-issue) | monetary | — | active |
-| `tribalfootball.com` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
+| `tribalfootball.com` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | retired |
 | `trigger.dev` | [policy](https://github.com/triggerdotdev/trigger.dev/security/policy) | — | — | active |
 | `tripkoz.com` | [policy](https://www.tripkoz.com/responsible-disclosure) | recognition | yes | active |
 | `tritarget.org` | [policy](https://tritarget.org/static/Privacy%2520Policy.html) | — | — | active |
@@ -3305,12 +3311,13 @@
 | `tug.org` | — | — | — | active |
 | `tui.com` | [policy](https://vdp.tui.com/p/Policy) | — | — | active |
 | `tunein.com` | [policy](https://tunein.com/security/report-vulnerability/) | — | — | active |
+| `tungstenautomation.com` | — | monetary | — | active |
 | `tupl.com` | [policy](https://tupl.com/legal/vulnerability-disclosure.html) | monetary | — | active |
 | `turbinekreuzberg.com` | [policy](https://turbinekreuzberg.com/en/vulnerability-disclosure-policy) | — | yes | active |
 | `turbologo.com` | — | — | — | active |
 | `turnitin.com` | [policy](https://turnitin.com/vulnerability-disclosure-policy) | — | — | active |
 | `turnoffthelights.com` | [policy](https://www.turnoffthelights.com/privacy/) | monetary | — | active |
-| `turo.com` | [policy](https://turo.com/.well-known/responsible_vulnerability_disclosure_policy.txt) | monetary | yes | retired |
+| `turo.com` | [policy](https://turo.com/.well-known/responsible_vulnerability_disclosure_policy.txt) | monetary | yes | expired |
 | `tuscaloosanews.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `tutsplus.com` | [policy](https://www.envato.com/lp/vulnerability-disclosure/) | — | — | active |
 | `tuturuuu.com` | [policy](https://tuturuuu.com/security) | — | — | active |
@@ -3436,7 +3443,7 @@
 | `virusbtn.com` | — | — | — | active |
 | `visaliatimesdelta.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `visitmalta.com` | [policy](https://mita.gov.mt/wp-content/uploads/2023/08/GMICT_P_0122_Vulnerability_Disclosure.pdf) | monetary | — | active |
-| `visitstockholm.com` | — | — | — | active |
+| `visitstockholm.com` | — | — | — | retired |
 | `visityork.org` | [policy](https://visityork.org/security-policy) | recognition | — | active |
 | `vistaprint.com` | — | — | — | active |
 | `visualsentinel.com` | [policy](https://visualsentinel.com/security) | recognition | yes | active |
@@ -3561,6 +3568,7 @@
 | `wizzdev.com` | [policy](https://wizzdev.com/cvd-policy/) | recognition | yes | retired |
 | `wmda.info` | [policy](https://share.wmda.info/pages/viewpage.action?pageId=456595133) | monetary | yes | active |
 | `woah.org` | — | — | — | active |
+| `wolfire.com` | — | — | — | active |
 | `wonderhowto.com` | — | — | — | active |
 | `woning-unie.eu` | [policy](https://www.woning-unie.eu/security-policy) | monetary | — | retired |
 | `wooclap.com` | [policy](https://www.wooclap.com/en/trust-center/) | — | — | active |
@@ -3632,6 +3640,7 @@
 | `zavamed.com` | — | — | — | retired |
 | `zcy.dev` | — | — | — | expired |
 | `zeef.com` | — | — | — | active |
+| `zeffy.com` | — | — | — | active |
 | `zeiss.com` | [policy](https://www.zeiss.com/vulnerability-disclosure-policy) | — | — | active |
 | `zekond.com` | [policy](https://zekond.com/site-pages/security_policy) | recognition | — | expired |
 | `zello.com` | [policy](https://vdp.zello.com/p/Policy) | — | — | active |

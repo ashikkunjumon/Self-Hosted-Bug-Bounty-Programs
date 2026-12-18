@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-81 programs.
+84 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@
 | `brd.ro` | — | — | — | active |
 | `campuse.ro` | — | — | — | expired |
 | `carrefour.ro` | [policy](https://carrefour.com/disclosure) | — | — | active |
+| `casapariurilorcasino.ro` | — | — | — | expired |
 | `certsign.ro` | — | — | — | expired |
 | `citatepedia.ro` | — | recognition | — | active |
 | `clausweb.ro` | — | — | — | active |
@@ -37,6 +38,7 @@
 | `doctorulzilei.ro` | [policy](https://doctorulzilei.ro/security-policy) | — | — | active |
 | `ediconnect.ro` | [policy](https://www.ediconnect.ro/contact) | — | — | active |
 | `ejobs.ro` | — | — | — | active |
+| `emol.ro` | [policy](https://moodledev.io/general/development/process/security) | monetary | — | active |
 | `eon.ro` | — | — | — | active |
 | `esky.ro` | — | recognition | — | active |
 | `eventim.ro` | — | — | — | active |
@@ -82,6 +84,7 @@
 | `twinkl.ro` | — | — | — | retired |
 | `unitbv.ro` | — | — | — | active |
 | `upit.ro` | — | — | — | active |
+| `vadrexim.ro` | — | — | — | active |
 | `versuri.ro` | — | — | — | active |
 | `vexio.ro` | — | — | — | active |
 | `webcamromania.ro` | — | — | — | retired |

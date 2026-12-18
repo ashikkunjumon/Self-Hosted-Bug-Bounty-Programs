@@ -9,7 +9,7 @@
 | `aes.dk` | — | — | — | active |
 | `aktuelnaturvidenskab.dk` | — | — | — | active |
 | `al-bank.dk` | [policy](https://www.al-bank.dk/security-policy.html) | — | — | expired |
-| `alexandra.dk` | — | — | — | active |
+| `alexandra.dk` | — | — | — | retired |
 | `amagerliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `amtsavisen.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `ao.dk` | — | — | — | expired |
@@ -70,7 +70,7 @@
 | `folkebladetlemvig.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `frdb.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `frederiksbergliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
+| `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
 | `get2net.dk` | — | — | — | active |
 | `gettyimages.dk` | — | — | — | retired |
 | `gigahost.dk` | — | — | — | active |

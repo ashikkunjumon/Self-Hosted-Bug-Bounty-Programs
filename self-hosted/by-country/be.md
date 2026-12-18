@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-328 programs.
+331 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -55,12 +55,14 @@
 | `ccsint-niklaas.be` | — | — | — | retired |
 | `century21.be` | — | — | — | active |
 | `ciney.be` | — | — | — | active |
+| `citadelle.be` | [policy](https://www.citadelle.be/politique-de-divulgation-coordonnee-des-vulnerabilites-cvdp) | — | yes | active |
 | `clickx.be` | — | — | — | active |
 | `const-court.be` | [policy](https://nl.const-court.be/security) | — | — | active |
 | `coolblue.be` | — | monetary | — | active |
 | `corendon.be` | [policy](https://www.corendon.be/privacy-verklaring) | monetary | — | active |
 | `couvin.be` | — | — | — | active |
 | `cu.be` | [policy](https://cu.be/.well-known/security-policy.txt) | — | — | active |
+| `daikin.be` | [policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html) | — | — | active |
 | `dailybits.be` | — | monetary | — | expired |
 | `davidsfonds.be` | — | — | — | active |
 | `decathlon.be` | [policy](https://vdp.decathlon.net) | — | — | active |
@@ -192,6 +194,7 @@
 | `namur.be` | — | — | — | active |
 | `nassogne.be` | — | — | — | active |
 | `nav.be` | [policy](https://www.nav.be/security-policy) | recognition | — | active |
+| `neufchateau.be` | — | — | — | active |
 | `nieuwpoort.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `nijlen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `ninove.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |

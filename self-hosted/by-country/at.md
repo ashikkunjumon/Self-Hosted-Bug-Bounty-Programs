@@ -1,6 +1,6 @@
 # Self-hosted programs — AT
 
-176 programs.
+177 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@
 | `eversports.at` | — | — | — | active |
 | `expedia.at` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `exxpress.at` | [policy](https://exxpress.at/security-policy) | recognition | — | active |
+| `fh-burgenland.at` | — | — | — | active |
 | `fhstp.ac.at` | [policy](https://www.ustp.at/de/security-disclosure-policy) | swag | — | active |
 | `fhv.at` | — | — | — | active |
 | `finanzen.at` | [policy](https://www.finanzen.net/.well-known/bugbounty.txt) | monetary | yes | retired |

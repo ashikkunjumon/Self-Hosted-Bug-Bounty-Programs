@@ -30,12 +30,12 @@
 | `nationalevacaturebank.nl` | — | monetary | — | active |
 | `nederlandseloterij.nl` | [policy](https://www.nederlandseloterij.nl/responsible-disclosure) | — | yes | active |
 | `nu.nl` | — | monetary | — | active |
-| `oudersvannu.nl` | — | monetary | — | retired |
 | `parool.nl` | — | monetary | — | active |
 | `pzc.nl` | — | monetary | — | active |
 | `qmusic.nl` | — | monetary | — | active |
 | `randstad.nl` | [policy](https://app.intigriti.com/programs/randstad/randstad/detail) | monetary | — | active |
 | `regiobank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
+| `rtlboulevard.nl` | — | monetary | — | active |
 | `rtlxl.nl` | — | monetary | — | active |
 | `snsbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `sportnieuws.nl` | — | monetary | — | active |
