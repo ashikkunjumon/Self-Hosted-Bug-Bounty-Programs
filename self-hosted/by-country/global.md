@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,667 programs.
+3,675 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -169,6 +169,7 @@
 | `apache.org` | [policy](https://security.apache.org/report/) | — | — | active |
 | `aparat.com` | — | — | — | active |
 | `aphapublications.org` | — | — | — | active |
+| `apify.com` | [policy](https://docs.apify.com/security/vulnerability-disclosure) | monetary | yes | active |
 | `apnic.net` | [policy](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) | monetary | yes | active |
 | `app.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `appcircle.io` | [policy](https://appcircle.io/bug-bounty) | monetary | yes | active |
@@ -275,7 +276,7 @@
 | `baseball-reference.com` | — | recognition | — | active |
 | `baseballspy.com` | [policy](https://baseballspy.com/security/) | monetary | — | retired |
 | `basecloud.one` | [policy](https://basecloud.one/security.html) | monetary | yes | active |
-| `basf.com` | [policy](https://www.basf.com/global/en/legal/responsible-disclosure-statement) | — | — | retired |
+| `basf.com` | [policy](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) | — | — | active |
 | `basketball-reference.com` | — | recognition | — | active |
 | `battlecreekenquirer.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `bauhaus.info` | — | — | — | active |
@@ -377,6 +378,7 @@
 | `bounty.mit.edu` | [policy](https://bounty.mit.edu/) | monetary | — | retired |
 | `brainly.com` | [policy](https://brainly.com/responsible-disclosure-program) | — | — | active |
 | `brandefense.io` | [policy](https://brandefense.io/responsible-disclosure/) | — | — | active |
+| `brasil247.com` | — | — | — | active |
 | `breaklinesecurity.com` | [policy](https://www.breaklinesecurity.com/security.html) | swag | yes | active |
 | `breguet.com` | — | — | — | active |
 | `breuninger.com` | [policy](https://breuninger.com/.well-known/bugbounty.txt) | monetary | yes | active |
@@ -530,8 +532,8 @@
 | `cleanfox.io` | [policy](https://cleanfox.io/en-gb/privacy.html) | monetary | — | active |
 | `cleanshot.com` | [policy](https://cleanshot.com/disclosure) | monetary | yes | active |
 | `cleantalk.org` | [policy](https://cleantalk.org/help/bug-bounty-program) | monetary | — | retired |
-| `clerk.com` | [policy](https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy) | — | — | expired |
-| `clerk.dev` | [policy](https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy) | — | — | expired |
+| `clerk.com` | [policy](https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy) | monetary | — | expired |
+| `clerk.dev` | [policy](https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy) | monetary | — | expired |
 | `cleva.com` | [policy](https://eu.cleva.com/pages/vulnerability-disclosure-policy?srsltid=AfmBOopLcLVgCIMBTI3TIdBM_Y_YM-QnGfuXln3Ho3ZQyykK6BhgAFoN) | monetary | — | retired |
 | `clever-cloud.com` | — | — | — | active |
 | `clever.com` | [policy](https://github.com/Clever/dev-handbook/blob/master/security/bug-bounty.md) | monetary | — | active |
@@ -710,6 +712,7 @@
 | `cytivalifesciences.com` | [policy](https://www.cytivalifesciences.com/en/us/support/disclosure-process) | — | — | active |
 | `czechia.com` | — | — | — | expired |
 | `daangn.com` | — | — | — | expired |
+| `daikin.eu` | [policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html) | — | — | active |
 | `dailymotion.com` | [policy](https://faq.dailymotion.com/hc/en-us/p/vulnerability-disclosure) | — | — | active |
 | `dailyorange.com` | — | — | — | active |
 | `dailyrecord.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -847,6 +850,7 @@
 | `domel.com` | [policy](https://www.domel.com/about-us/domel-product-security-incident-response-team) | — | — | retired |
 | `domistra.com` | [policy](https://domistra.com/en/security) | monetary | — | retired |
 | `donorschoose.org` | — | — | — | active |
+| `doo.net` | [policy](https://www.doo.net/vulnerability-disclosure-policy) | — | yes | active |
 | `dopenessgalore.com` | — | — | — | active |
 | `dotcms.com` | [policy](https://www.dotcms.com/docs/latest/responsible-disclosure-policy) | monetary | — | active |
 | `dotdigital.com` | [policy](https://dotdigital.com/trust-center/) | — | — | retired |
@@ -1651,7 +1655,7 @@
 | `janestreet.com` | [policy](https://www.janestreet.com/report-vulnerability/) | — | — | active |
 | `jawapos.com` | — | — | — | active |
 | `jbc.org` | — | — | — | active |
-| `jcb.com` | [policy](https://www.jcb.com/en-GB/explore/corporate/) | — | — | active |
+| `jcb.com` | [policy](https://www.jcb.com/en-GB/explore/corporate/) | — | — | retired |
 | `jconline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `jcrew.com` | [policy](https://www.jcrew.com/nl/help/responsible-disclosure-policy) | monetary | yes | retired |
 | `jedit.org` | — | recognition | — | active |
@@ -2452,6 +2456,7 @@
 | `photovoltaique.info` | — | — | — | active |
 | `php.net` | [policy](https://github.com/php/policies/blob/main/security-classification.rst) | — | — | active |
 | `phpmyadmin.net` | [policy](https://www.phpmyadmin.net/security/) | — | — | active |
+| `physicsforums.com` | — | — | — | active |
 | `picnic.app` | — | — | — | active |
 | `picwish.com` | — | — | — | active |
 | `piensasolutions.com` | [policy](https://www.piensasolutions.com/it-security) | monetary | — | active |
@@ -2550,6 +2555,7 @@
 | `prisonpolicy.org` | — | — | — | retired |
 | `privacy.com` | [policy](https://www.privacy.com/legal/security) | monetary | yes | active |
 | `privacybee.com` | [policy](https://privacybee.com/responsible-disclosure/) | — | yes | active |
+| `privacyinternational.org` | — | — | — | active |
 | `privatebin.info` | — | recognition | — | active |
 | `privateinternetaccess.com` | — | monetary | — | active |
 | `privatestackhub.com` | [policy](https://www.thedataexperts.us/legal/vulnerability-disclosure.html) | recognition | yes | active |
@@ -2619,7 +2625,7 @@
 | `queerty.com` | — | — | — | active |
 | `querentapp.com` | [policy](https://www.querentapp.com/security) | recognition | yes | active |
 | `questionpro.com` | — | — | — | active |
-| `questionpro.eu` | — | — | — | active |
+| `questionpro.eu` | — | — | — | retired |
 | `quia.com` | — | — | — | active |
 | `qustodio.com` | [policy](https://www.qoria.com/vulnerability-disclosure-policy) | — | yes | active |
 | `rabbitmart.com` | [policy](https://www.rabbitmart.com/security/) | recognition | yes | active |
@@ -2868,6 +2874,7 @@
 | `setapp.com` | [policy](https://macpaw.com/vulnerability-disclosure-policy) | monetary | — | active |
 | `setpointmedical.com` | [policy](https://setpointmedical.com/security-rewards/) | monetary | — | active |
 | `severstal.com` | — | — | — | active |
+| `sfpride.org` | — | — | — | expired |
 | `sgpc.net` | — | — | — | active |
 | `sharktech.net` | [policy](https://sharktech.net/responsible-disclosure-policy/) | — | — | retired |
 | `shdanegroup.com` | [policy](https://shdanegroup.com/security) | monetary | — | active |
@@ -3162,10 +3169,10 @@
 | `textpattern.com` | [policy](https://github.com/textpattern/textpattern/blob/dev/SECURITY.md) | — | — | active |
 | `texy.info` | — | — | — | retired |
 | `tezos.foundation` | — | — | — | active |
-| `thalesgroup.com` | [policy](https://www.thalesgroup.com/en/global/group/psirt) | — | — | active |
+| `thalesgroup.com` | [policy](https://www.thalesgroup.com/en/product-security-incident-response) | — | — | active |
 | `the-afc.com` | — | — | — | expired |
 | `the-guild.dev` | — | — | — | retired |
-| `the-independent.com` | — | — | — | retired |
+| `the-independent.com` | — | — | — | active |
 | `theadvertiser.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `theatlantic.com` | [policy](https://www.theatlantic.com/responsible-disclosure-policy/) | recognition | — | retired |
 | `thebci.org` | [policy](https://pixl8.com/en/vulnerability-disclosure-policy.html) | — | — | active |
@@ -3409,6 +3416,7 @@
 | `vdma.eu` | — | — | — | active |
 | `vdma.org` | — | — | — | active |
 | `vector.com` | — | — | — | active |
+| `veerswap.com` | [policy](https://veerswap.com/security) | — | — | active |
 | `veganuary.com` | — | — | — | active |
 | `velaminds.com` | [policy](https://www.velaminds.com/responsible-disclosure.html) | monetary | yes | retired |
 | `vend.com` | [policy](https://www.vend.com/responsible-disclosure-policy.txt) | swag | yes | active |

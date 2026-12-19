@@ -1,6 +1,6 @@
 # Self-hosted programs — HU
 
-53 programs.
+54 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -54,6 +54,7 @@
 | `szeged365.hu` | — | — | — | active |
 | `tchibo.hu` | — | — | — | active |
 | `terebess.hu` | — | — | — | active |
+| `termalonline.hu` | — | — | — | active |
 | `viragjuditgaleria.hu` | — | — | — | active |
 | `websupport.hu` | [policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) | — | — | active |
 | `zeneakademia.hu` | — | recognition | — | active |

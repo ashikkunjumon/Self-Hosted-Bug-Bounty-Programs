@@ -1,6 +1,6 @@
 # Self-hosted programs — LV
 
-23 programs.
+24 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,7 +17,8 @@
 | `cvk.lv` | [policy](https://www.cvk.lv/drosibas-politika) | — | — | active |
 | `delfi.lv` | — | — | — | active |
 | `failiem.lv` | [policy](https://files.fm/nis2-compliance) | — | — | active |
-| `kalkulatori.lv` | [policy](https://kalkulatori.lv/security-policy) | — | — | active |
+| `kalkulatori.lv` | [policy](https://kalkulatori.lv/security-policy) | — | — | expired |
+| `llkc.lv` | — | — | — | active |
 | `lnso.lv` | — | — | — | active |
 | `lvm.lv` | — | — | — | active |
 | `mammadaba.lv` | — | — | — | active |

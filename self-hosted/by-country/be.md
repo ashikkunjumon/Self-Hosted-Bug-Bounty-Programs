@@ -50,7 +50,7 @@
 | `capterra.be` | — | — | — | active |
 | `carrefour.be` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casinoking.be` | — | — | — | active |
-| `ccbrugge.be` | — | — | — | active |
+| `ccbrugge.be` | — | — | — | retired |
 | `ccha.be` | — | — | — | retired |
 | `ccsint-niklaas.be` | — | — | — | retired |
 | `century21.be` | — | — | — | active |
@@ -97,7 +97,7 @@
 | `facts.be` | — | — | — | active |
 | `fedustria.be` | — | — | — | expired |
 | `fixpart.be` | — | — | — | active |
-| `flagey.be` | — | — | — | active |
+| `flagey.be` | — | — | — | retired |
 | `flandersexpo.be` | — | — | — | active |
 | `flemalle.be` | — | — | — | active |
 | `flixbus.be` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
@@ -222,7 +222,7 @@
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `plan.be` | — | — | — | active |
-| `plantentuinmeise.be` | — | — | — | active |
+| `plantentuinmeise.be` | — | — | — | retired |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `pluxee.be` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -270,7 +270,7 @@
 | `starcasinosport.be` | — | — | — | active |
 | `stavelot.be` | — | — | — | active |
 | `steunactie.be` | — | — | — | expired |
-| `stripinfo.be` | — | — | — | active |
+| `stripinfo.be` | — | — | — | retired |
 | `studentjob.be` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |
 | `sunweb.be` | — | — | — | active |
 | `synaro.be` | — | — | — | active |
@@ -316,7 +316,7 @@
 | `volero.be` | [policy](https://www.registrarhub.net/.well-known/responsible_disclosure.txt) | — | — | retired |
 | `vrt.be` | [policy](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) | recognition | — | active |
 | `waimes.be` | — | — | — | active |
-| `warande.be` | — | — | — | active |
+| `warande.be` | — | — | — | retired |
 | `waremme.be` | — | — | — | active |
 | `watchfaces.be` | — | — | — | active |
 | `wavre.be` | — | — | — | active |

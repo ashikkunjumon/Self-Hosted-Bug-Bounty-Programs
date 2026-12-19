@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-84 programs.
+85 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -56,6 +56,7 @@
 | `lidl.ro` | — | — | — | active |
 | `listafirme.ro` | — | — | — | active |
 | `litoralulromanesc.ro` | — | — | — | active |
+| `manuelcheta.ro` | — | — | — | expired |
 | `mariuspavel.ro` | — | — | — | active |
 | `metro.ro` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `michelin.ro` | — | — | — | active |

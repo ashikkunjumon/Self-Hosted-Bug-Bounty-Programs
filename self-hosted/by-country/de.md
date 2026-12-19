@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-535 programs.
+537 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -135,6 +135,7 @@
 | `dnn.de` | — | — | — | active |
 | `do.de` | [policy](https://www.do.de/bug-bounty/) | monetary | — | active |
 | `docmorris.de` | [policy](https://www.docmorris.de/ueber-uns/cyber-security) | — | yes | active |
+| `domainssaubillig.de` | — | — | — | active |
 | `donaukurier.de` | — | — | — | active |
 | `dpa.de` | — | — | — | active |
 | `dreamplacesai.de` | [policy](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) | recognition | — | active |
@@ -190,6 +191,7 @@
 | `gameswelt.de` | — | — | — | active |
 | `gdata.de` | [policy](https://www.gdata.de/en/privacy/vulnerability-disclosure) | recognition | yes | active |
 | `gelsenkirchen.de` | — | — | — | active |
+| `gema.de` | — | — | — | active |
 | `gematik.de` | — | — | — | active |
 | `germany4ukraine.de` | — | — | — | active |
 | `gettyimages.de` | — | — | — | retired |
@@ -236,7 +238,7 @@
 | `hs-coburg.de` | — | — | — | active |
 | `hs-fulda.de` | [policy](https://it-sicherheit.hs-fulda.de/vorfall_melden/schwachstelle/index.html) | recognition | — | active |
 | `hs-furtwangen.de` | — | — | — | active |
-| `hs-heilbronn.de` | — | — | — | active |
+| `hs-heilbronn.de` | — | — | — | retired |
 | `hs-koblenz.de` | — | — | — | active |
 | `hs-niederrhein.de` | — | — | — | active |
 | `hu-berlin.de` | [policy](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) | — | — | active |

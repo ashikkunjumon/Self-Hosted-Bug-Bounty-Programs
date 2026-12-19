@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-664 programs.
+665 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -227,6 +227,7 @@
 | `foodandwine.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `fr.linkedin.com` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
 | `fredmeyer.com` | — | — | — | active |
+| `freshbooks.com` | [policy](https://www.freshbooks.com/policies/responsible-disclosure) | monetary | — | active |
 | `freshworks.com` | [policy](https://hackerone.com/freshworks) | — | — | active |
 | `front.com` | — | monetary | — | active |
 | `frtib.gov` | [policy](https://www.frtib.gov/vulnerability-disclosure-policy/) | — | — | retired |
@@ -386,7 +387,7 @@
 | `nasa.gov` | [policy](https://www.nasa.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `natwest.com` | [policy](https://bugcrowd.com/natwest-vdp) | — | — | active |
 | `natwestgroup.com` | [policy](https://bugcrowd.com/natwest-vdp) | — | — | active |
-| `nautadutilh.com` | [policy](https://www.nautadutilh.com/en/responsible-disclosure) | — | — | active |
+| `nautadutilh.com` | [policy](https://www.nautadutilh.com/en/responsible-disclosure) | — | — | expired |
 | `ncua.gov` | [policy](https://ncua.gov/vulnerability-disclosure-policy) | monetary | — | retired |
 | `nedap.com` | [policy](https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy) | — | yes | active |
 | `neon.com` | [policy](https://neon.com/docs/security/security-reporting) | monetary | — | active |

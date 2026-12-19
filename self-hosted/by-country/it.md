@@ -1,6 +1,6 @@
 # Self-hosted programs — IT
 
-81 programs.
+82 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@
 | `aimag.it` | [policy](https://www.aimag.it/vulnerability-disclosure-policy/) | monetary | — | active |
 | `aldolat.it` | — | — | — | active |
 | `arcigay.it` | — | — | — | expired |
+| `aruba.it` | — | — | — | active |
 | `automobile.it` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
 | `badtaste.it` | — | — | — | retired |
 | `bdo.it` | — | — | — | expired |
@@ -19,7 +20,7 @@
 | `borsaitaliana.it` | — | — | — | active |
 | `bosch.it` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `capterra.it` | — | — | — | active |
-| `carrefour.it` | [policy](https://carrefour.com/disclosure) | — | — | active |
+| `carrefour.it` | [policy](https://carrefour.com/disclosure) | — | — | retired |
 | `claypaky.it` | [policy](https://claypaky.it/vulnerability-disclosure-policy) | swag | — | active |
 | `cnn.it` | — | — | — | active |
 | `coggle.it` | [policy](https://coggle.it/security) | — | — | active |

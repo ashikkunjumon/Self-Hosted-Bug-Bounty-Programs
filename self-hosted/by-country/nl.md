@@ -118,7 +118,7 @@
 | `debalie.nl` | — | — | — | active |
 | `decathlon.nl` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `decorrespondent.nl` | — | — | — | active |
-| `dedoelen.nl` | — | — | — | active |
+| `dedoelen.nl` | — | — | — | retired |
 | `defensie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `degiro.nl` | [policy](https://www.flatexdegiro.com/security) | — | — | active |
 | `delft.nl` | — | — | — | active |

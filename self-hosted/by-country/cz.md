@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-414 programs.
+415 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -219,6 +219,7 @@
 | `makro.cz` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `maminka.cz` | — | — | — | active |
 | `manboxeo.cz` | — | — | — | active |
+| `manufaktura.cz` | [policy](https://manufaktura.cz/security-policy/) | monetary | yes | active |
 | `marketbet.cz` | — | — | — | retired |
 | `martinus.cz` | — | — | — | active |
 | `mastersofrock.cz` | — | — | — | retired |

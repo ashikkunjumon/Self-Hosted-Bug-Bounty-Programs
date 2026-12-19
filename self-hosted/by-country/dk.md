@@ -70,7 +70,7 @@
 | `folkebladetlemvig.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `frdb.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `frederiksbergliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
+| `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `get2net.dk` | — | — | — | active |
 | `gettyimages.dk` | — | — | — | retired |
 | `gigahost.dk` | — | — | — | active |
@@ -172,7 +172,7 @@
 | `ugeavisen.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `vafo.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `version2.dk` | — | — | — | active |
-| `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
+| `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `viborg.dk` | — | — | — | active |
 | `vielskerserier.dk` | — | — | — | expired |
 | `wannafind.dk` | — | — | — | active |

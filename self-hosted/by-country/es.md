@@ -1,6 +1,6 @@
 # Self-hosted programs — ES
 
-116 programs.
+117 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@
 | `gettyimages.es` | — | — | — | retired |
 | `glassdoor.es` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
 | `gomibo.es` | [policy](https://www.gomibo.es/atencion-al-cliente/sobre-gomibo/seguridad-privacidad) | — | — | active |
+| `gourl.es` | — | — | — | active |
 | `grupo-bosch.es` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `habitissimo.es` | — | — | — | retired |
 | `henkel.es` | — | — | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-591 programs.
+593 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -360,6 +360,7 @@
 | `nsk.se` | — | — | — | active |
 | `nvp.se` | — | — | — | active |
 | `nwt.se` | — | — | — | active |
+| `nykvarn.se` | — | — | — | active |
 | `nynashamn.se` | — | — | — | active |
 | `nynashamnsposten.se` | — | — | — | active |
 | `ockelbo.se` | — | — | — | active |
@@ -595,3 +596,4 @@
 | `yrkeshogskolan.se` | — | — | — | active |
 | `ystad.se` | — | — | — | active |
 | `ystadsallehanda.se` | — | — | — | active |
+| `zonemaster.se` | [policy](https://internetstiftelsen.se/en/about-this-website/responsible-disclosure/) | — | — | expired |
