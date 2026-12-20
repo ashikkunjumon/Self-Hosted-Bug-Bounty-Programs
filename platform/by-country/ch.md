@@ -8,7 +8,7 @@
 | `24heures.ch` | [policy](https://bugcrowd.com/tamedia) | monetary | — | expired |
 | `abacus.ch` | [policy](https://www.abacus.ch/security) | monetary | — | active |
 | `admin.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
-| `ag.ch` | — | — | — | active |
+| `ag.ch` | — | — | — | retired |
 | `airbnb.ch` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
 | `allschwil.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | active |
 | `baloise.ch` | [policy](https://app.bugbounty.ch/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141) | — | — | active |

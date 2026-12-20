@@ -19,7 +19,7 @@
 | `ancestry.fr` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
 | `annuaire-mairie.fr` | — | — | — | active |
 | `anpe.fr` | — | recognition | — | active |
-| `aphp.fr` | [policy](https://aphp.fr/security-policy) | — | — | expired |
+| `aphp.fr` | [policy](https://aphp.fr/security-policy) | — | — | retired |
 | `auchan.fr` | — | — | — | active |
 | `axa.fr` | [policy](https://cert.axa/) | — | — | active |
 | `backmarket.fr` | — | — | — | active |

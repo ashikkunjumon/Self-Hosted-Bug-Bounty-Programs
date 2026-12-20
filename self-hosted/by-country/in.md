@@ -1,6 +1,6 @@
 # Self-hosted programs — IN
 
-54 programs.
+55 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@
 | `twinkl.co.in` | — | — | — | retired |
 | `virg.in` | — | — | — | active |
 | `vistaprint.in` | — | — | — | active |
+| `voicemaker.in` | [policy](https://voicemaker.in/security) | monetary | — | active |
 | `xfence.in` | [policy](https://xfence.in/security-policy) | monetary | yes | retired |
 | `zangler.in` | [policy](https://zangler.in/security) | monetary | — | retired |
 | `zoho.in` | [policy](https://bugbounty.zohocorp.com/bb/info) | monetary | — | active |

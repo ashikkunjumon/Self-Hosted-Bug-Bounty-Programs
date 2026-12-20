@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-665 programs.
+666 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -146,6 +146,7 @@
 | `creditkarma.com` | [policy](https://hackerone.com/creditkarma) | — | — | active |
 | `criminaldefenselawyer.com` | — | — | — | active |
 | `csosa.gov` | [policy](https://www.csosa.gov/vulnerability-disclosure-policy/) | — | — | retired |
+| `curl.dev` | [policy](https://curl.se/dev/vuln-disclosure.html) | — | — | active |
 | `cursor.com` | [policy](https://hackerone.com/spacexsi) | — | — | active |
 | `cybereason.com` | [policy](https://www.levelblue.com/legal/privacy-policy) | — | — | active |
 | `cybersecurityventures.com` | [policy](https://cybersecurityventures.com/bug-bounty-blog/) | monetary | — | retired |
@@ -227,7 +228,6 @@
 | `foodandwine.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `fr.linkedin.com` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
 | `fredmeyer.com` | — | — | — | active |
-| `freshbooks.com` | [policy](https://www.freshbooks.com/policies/responsible-disclosure) | monetary | — | active |
 | `freshworks.com` | [policy](https://hackerone.com/freshworks) | — | — | active |
 | `front.com` | — | monetary | — | active |
 | `frtib.gov` | [policy](https://www.frtib.gov/vulnerability-disclosure-policy/) | — | — | retired |
@@ -249,6 +249,7 @@
 | `globalstar.com` | — | — | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
+| `grafana.org` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |
 | `greencarreports.com` | — | — | — | active |
 | `greenhouse.com` | [policy](https://hackerone.com/greenhouse?type=team) | — | — | expired |
@@ -276,7 +277,7 @@
 | `hotelfachzeitung.com` | [policy](https://www.hotelfachzeitung.com/hotelnachrichten/fachwissen/computer-hacker-im-hotel-bug-bounty-programme-zur-praevention) | monetary | — | retired |
 | `hotelscombined.com` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `hotpads.com` | [policy](https://hackerone.com/zillowgroup) | recognition | — | retired |
-| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | expired |
+| `hotstar.com` | [policy](https://hackerone.com/disney?type=team) | — | — | retired |
 | `hotukdeals.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `houseofhr.com` | [policy](https://houseofhr.com/responsible-disclosure-statement) | monetary | — | retired |
 | `howtoharden.com` | [policy](https://howtoharden.com/guides/claude-code/) | monetary | — | retired |

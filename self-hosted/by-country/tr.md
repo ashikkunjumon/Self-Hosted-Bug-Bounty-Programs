@@ -30,7 +30,7 @@
 | `lorealparis.com.tr` | — | recognition | — | active |
 | `markastudio.com.tr` | [policy](https://markastudio.com.tr/tr/guvenlik/) | monetary | — | active |
 | `michelin.com.tr` | — | — | — | active |
-| `nku.edu.tr` | — | — | — | active |
+| `nku.edu.tr` | — | — | — | retired |
 | `olimpiyat.org.tr` | — | recognition | — | active |
 | `pistar.com.tr` | [policy](https://pistar.com.tr/gizlilik) | — | — | retired |
 | `pluxee.com.tr` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |

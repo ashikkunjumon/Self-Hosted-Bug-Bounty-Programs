@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-593 programs.
+597 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | `amelia.se` | — | — | — | active |
 | `amnesty.se` | — | — | — | active |
 | `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
+| `aneby.se` | — | — | — | expired |
 | `ange.se` | — | — | — | active |
 | `antagning.se` | — | — | — | active |
 | `apoteket.se` | — | — | — | active |
@@ -110,11 +111,13 @@
 | `eksjo.se` | — | — | — | expired |
 | `ellevio.se` | — | — | — | expired |
 | `elon.se` | — | — | — | active |
+| `elpriskollen.se` | — | — | — | active |
 | `energiochklimatradgivningen.se` | — | — | — | active |
 | `enkoping.se` | — | — | — | active |
 | `eon.se` | — | — | — | active |
 | `epassi.se` | — | — | — | active |
 | `eskilstuna.se` | — | — | — | active |
+| `eslov.se` | — | — | — | active |
 | `eventim.se` | — | — | — | active |
 | `expedia.se` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `expressen.se` | — | — | — | active |
@@ -324,6 +327,7 @@
 | `michelin.se` | — | — | — | active |
 | `migrationsverket.se` | — | — | — | active |
 | `mil.se` | — | — | — | active |
+| `mio.se` | — | — | — | active |
 | `miun.se` | — | — | — | active |
 | `mjolby.se` | — | — | — | active |
 | `modernaforsakringar.se` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | expired |

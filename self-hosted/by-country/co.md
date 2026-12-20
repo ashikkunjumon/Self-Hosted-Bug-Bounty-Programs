@@ -10,7 +10,7 @@
 | `elogic.co` | [policy](https://elogic.co/risk-register/) | monetary | yes | retired |
 | `halocard.co` | [policy](https://halocard.co/security) | — | yes | active |
 | `mural.co` | [policy](https://www.mural.co/terms/bug-bounty-program) | monetary | — | retired |
-| `oceanbottle.co` | [policy](https://your.oceanbottle.co/responsible-disclosure-policy) | — | — | active |
+| `oceanbottle.co` | [policy](https://your.oceanbottle.co/responsible-disclosure-policy) | — | — | retired |
 | `parabol.co` | [policy](https://www.parabol.co/security-disclosure/) | monetary | — | retired |
 | `pointfive.co` | [policy](https://trust.pointfive.co/) | — | — | active |
 | `range.co` | [policy](https://www.range.co/security/bounty) | monetary | yes | retired |

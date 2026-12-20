@@ -8,7 +8,7 @@
 | `arma.gov.ua` | — | — | — | active |
 | `autoline.com.ua` | — | — | — | active |
 | `autolux.ua` | — | — | — | retired |
-| `avrora.ua` | [policy](https://avrora.ua/vulnerability-disclosure-policy.html) | — | — | active |
+| `avrora.ua` | [policy](https://avrora.ua/vulnerability-disclosure-policy.html) | — | — | retired |
 | `biotus.ua` | [policy](https://biotus.ua/security-policy) | — | yes | active |
 | `cert.gov.ua` | — | — | — | active |
 | `cityhost.ua` | — | — | — | active |

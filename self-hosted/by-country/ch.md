@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-459 programs.
+461 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -266,6 +266,7 @@
 | `naturalsciences.ch` | — | — | — | active |
 | `naturwissenschaften.ch` | — | — | — | active |
 | `ne.ch` | — | recognition | — | active |
+| `netplus.ch` | — | — | — | active |
 | `nexplore.ch` | [policy](https://www.nexplore.ch/vulnerability-disclosure-policy) | — | — | expired |
 | `nic.ch` | [policy](https://www.switch.ch/security/SWITCH-CERT.txt) | — | — | active |
 | `nine.ch` | — | — | — | active |
@@ -329,6 +330,7 @@
 | `sanitastroesch.ch` | — | — | — | active |
 | `schiller.ch` | — | — | — | active |
 | `schuetzengarten.ch` | — | — | — | active |
+| `sciencesnaturelles.ch` | — | — | — | active |
 | `scip.ch` | [policy](https://www.scip.ch/?bugbounty) | monetary | — | active |
 | `scnat.ch` | — | — | — | active |
 | `search.ch` | — | monetary | — | active |
@@ -422,7 +424,7 @@
 | `unisg.ch` | — | — | — | active |
 | `universityrankings.ch` | — | — | — | active |
 | `ur.ch` | — | — | — | active |
-| `usi.ch` | [policy](https://secureshare.usi.ch/filedrop/sicurezza-it) | — | — | active |
+| `usi.ch` | [policy](https://secureshare.usi.ch/filedrop/sicurezza-it) | — | — | retired |
 | `uster.ch` | — | — | — | active |
 | `valdebagnes.ch` | — | — | — | active |
 | `valiant.ch` | [policy](https://www.valiant.ch/vdp) | monetary | yes | active |

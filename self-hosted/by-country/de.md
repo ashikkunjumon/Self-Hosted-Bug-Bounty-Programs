@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-537 programs.
+539 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -238,7 +238,7 @@
 | `hs-coburg.de` | — | — | — | active |
 | `hs-fulda.de` | [policy](https://it-sicherheit.hs-fulda.de/vorfall_melden/schwachstelle/index.html) | recognition | — | active |
 | `hs-furtwangen.de` | — | — | — | active |
-| `hs-heilbronn.de` | — | — | — | retired |
+| `hs-heilbronn.de` | — | — | — | active |
 | `hs-koblenz.de` | — | — | — | active |
 | `hs-niederrhein.de` | — | — | — | active |
 | `hu-berlin.de` | [policy](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) | — | — | active |
@@ -246,6 +246,7 @@
 | `hzdr.de` | — | — | — | active |
 | `iab.de` | — | — | — | retired |
 | `ihk.de` | — | — | — | active |
+| `ilias.de` | — | — | — | active |
 | `immobilienscout24.de` | — | monetary | — | active |
 | `immowelt.de` | — | — | — | active |
 | `in-berlin.de` | — | — | — | active |
@@ -439,6 +440,7 @@
 | `tagesschau.de` | [policy](https://www.tagesschau.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `tagesspiegel.de` | — | — | — | active |
 | `taskcards.de` | — | — | — | active |
+| `taz.de` | — | — | — | active |
 | `tchibo.de` | — | — | — | active |
 | `telepolis.de` | [policy](https://heise.de/-7513540) | monetary | — | active |
 | `tengen.de` | — | — | — | active |

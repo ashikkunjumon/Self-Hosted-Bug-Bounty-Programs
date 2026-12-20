@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-199 programs.
+200 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -171,6 +171,7 @@
 | `strefabiznesu.pl` | — | — | — | expired |
 | `strefaedukacji.pl` | — | — | — | expired |
 | `stronazdrowia.pl` | — | — | — | expired |
+| `sts.pl` | — | — | — | active |
 | `superauto.pl` | — | — | — | active |
 | `swiatczytnikow.pl` | — | — | — | active |
 | `syskonf.pl` | — | — | — | active |
