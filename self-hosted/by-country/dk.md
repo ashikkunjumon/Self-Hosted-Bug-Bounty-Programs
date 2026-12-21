@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-174 programs.
+175 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@
 | `flashscore.dk` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `flixbus.dk` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
 | `folkebladetlemvig.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `frdb.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
+| `frdb.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
 | `frederiksbergliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `fyens.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `get2net.dk` | — | — | — | active |
@@ -133,6 +133,7 @@
 | `radar.dk` | — | — | — | active |
 | `regionsyddanmark.dk` | — | — | — | active |
 | `rema1000.dk` | — | — | — | active |
+| `retnemt.dk` | — | — | — | active |
 | `rlb.dk` | — | — | — | active |
 | `royalcasino.dk` | [policy](https://www.royalcasino.dk/ansvarlighed) | monetary | — | active |
 | `rsyd.dk` | — | — | — | active |
@@ -173,7 +174,7 @@
 | `vafo.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `version2.dk` | — | — | — | active |
 | `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `viborg.dk` | — | — | — | active |
+| `viborg.dk` | — | — | — | retired |
 | `vielskerserier.dk` | — | — | — | expired |
 | `wannafind.dk` | — | — | — | active |
 | `williamdam.dk` | — | recognition | — | retired |

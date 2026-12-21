@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-415 programs.
+416 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -184,6 +184,7 @@
 | `kasarnakarlin.cz` | — | recognition | — | active |
 | `kb.cz` | — | — | — | active |
 | `ketodiet.cz` | — | — | — | expired |
+| `kinoaero.cz` | — | — | — | active |
 | `kinolucerna.cz` | — | — | — | active |
 | `klaus.cz` | — | — | — | expired |
 | `klicek.cz` | — | — | — | active |

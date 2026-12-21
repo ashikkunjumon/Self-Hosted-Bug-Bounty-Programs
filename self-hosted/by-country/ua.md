@@ -20,14 +20,14 @@
 | `denovo.ua` | — | — | — | active |
 | `diia.gov.ua` | — | — | — | active |
 | `dpsu.gov.ua` | — | — | — | retired |
-| `drv.gov.ua` | — | — | — | active |
+| `drv.gov.ua` | — | — | — | retired |
 | `endorphone.com.ua` | — | — | — | active |
 | `eridon.ua` | — | — | — | active |
 | `fg.gov.ua` | — | — | — | expired |
 | `flashscore.com.ua` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `flashscore.ua` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `fozzyshop.ua` | — | — | — | active |
-| `gas.ua` | — | — | — | expired |
+| `gas.ua` | — | — | — | active |
 | `grmu.com.ua` | — | — | — | active |
 | `id.gov.ua` | — | — | — | active |
 | `irbis-nbuv.gov.ua` | — | — | — | active |

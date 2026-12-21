@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-331 programs.
+332 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -290,6 +290,7 @@
 | `trivon.be` | — | — | — | active |
 | `trovit.be` | — | recognition | — | active |
 | `tubize.be` | — | — | — | active |
+| `tui.be` | [policy](https://vdp.tui.com/p/Policy) | — | — | expired |
 | `tvd.be` | [policy](https://dovendi.com/en/security-policy) | — | yes | active |
 | `ucll.be` | — | — | — | expired |
 | `uclouvain.be` | — | — | — | active |

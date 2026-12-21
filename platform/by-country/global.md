@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-666 programs.
+665 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -249,7 +249,6 @@
 | `globalstar.com` | — | — | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
-| `grafana.org` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |
 | `greencarreports.com` | — | — | — | active |
 | `greenhouse.com` | [policy](https://hackerone.com/greenhouse?type=team) | — | — | expired |
@@ -506,7 +505,7 @@
 | `shamelstudio.com` | [policy](https://www.shamelstudio.com/security#vulnerability-disclosure) | — | yes | active |
 | `shape.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `shapesecurity.com` | [policy](https://www.f5.com/support/report-a-vulnerability) | — | — | retired |
-| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | active |
+| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | retired |
 | `sibreal.org` | [policy](https://www.usagm.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `sidefx.com` | [policy](https://hackerone.com/sidefx?type=team&view_policy=true) | — | — | active |
 | `signup.com` | [policy](https://signup.com/responsible-disclosure-policy) | recognition | — | retired |

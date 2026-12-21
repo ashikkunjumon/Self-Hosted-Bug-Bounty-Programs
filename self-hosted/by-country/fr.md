@@ -118,7 +118,7 @@
 | `maisondelaradio.fr` | — | — | — | expired |
 | `marseille.fr` | — | recognition | — | retired |
 | `matmut.fr` | — | — | — | expired |
-| `melenchon.fr` | — | — | — | expired |
+| `melenchon.fr` | — | — | — | retired |
 | `metro.fr` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `michaelpage.fr` | — | — | — | expired |
 | `michelin.fr` | — | — | — | active |

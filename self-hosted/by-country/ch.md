@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-461 programs.
+462 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -274,6 +274,7 @@
 | `notino.ch` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `nw.ch` | — | — | — | active |
 | `nyon.ch` | — | — | — | active |
+| `olma-messen.ch` | — | — | — | active |
 | `olten.ch` | — | — | — | active |
 | `oneplus.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `opfikon.ch` | — | — | — | active |

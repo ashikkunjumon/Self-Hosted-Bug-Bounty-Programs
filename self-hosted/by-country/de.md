@@ -73,7 +73,7 @@
 | `brunner.de` | [policy](https://www.brunner.de/cra-security) | — | — | active |
 | `bsb-muenchen.de` | — | — | — | active |
 | `bsi.de` | [policy](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | recognition | — | active |
-| `bund.de` | — | — | — | active |
+| `bund.de` | — | — | — | retired |
 | `bundesamtsozialesicherung.de` | — | — | — | expired |
 | `bundesbank.de` | — | recognition | — | active |
 | `bundesdruckerei.de` | [policy](https://www.bundesdruckerei.de/en/vulnerability-policy) | — | — | active |
@@ -258,7 +258,7 @@
 | `it-business.de` | — | — | — | expired |
 | `it-recht-kanzlei.de` | — | recognition | — | active |
 | `iu.de` | — | — | — | active |
-| `izzysoft.de` | — | — | — | active |
+| `izzysoft.de` | — | — | — | retired |
 | `jameda.de` | — | — | — | active |
 | `jena.de` | [policy](https://www.jena.de/security-policy.html) | — | yes | active |
 | `jochen-schweizer.de` | [policy](https://public-jsmd.s3.eu-central-1.amazonaws.com/Bug-Bounty-Policy-1.3.pdf) | monetary | — | active |
@@ -394,7 +394,7 @@
 | `ruhrnachrichten.de` | — | — | — | active |
 | `rwth-aachen.de` | [policy](https://help.itc.rwth-aachen.de/service/e0bd09c2eb3241f784a3581fd8da5d81/article/c2079013844b48538571da06041bb857/) | — | — | active |
 | `s-communication.de` | [policy](https://www.s-communication.de/BugBounty.html) | monetary | — | retired |
-| `sachsen-anhalt.de` | — | — | — | active |
+| `sachsen-anhalt.de` | — | — | — | retired |
 | `sachsen.de` | — | — | — | active |
 | `saechsische.de` | — | — | — | active |
 | `sana.de` | — | — | — | active |
