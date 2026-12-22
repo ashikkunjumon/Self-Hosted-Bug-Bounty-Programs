@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-416 programs.
+418 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -218,6 +218,7 @@
 | `magieprirody.cz` | — | — | — | active |
 | `magistra.cz` | — | — | — | active |
 | `makro.cz` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
+| `mamacoffee.cz` | — | — | — | active |
 | `maminka.cz` | — | — | — | active |
 | `manboxeo.cz` | — | — | — | active |
 | `manufaktura.cz` | [policy](https://manufaktura.cz/security-policy/) | monetary | yes | active |
@@ -396,6 +397,7 @@
 | `vspj.cz` | — | — | — | active |
 | `vsup.cz` | — | — | — | active |
 | `vyplnto.cz` | — | — | — | active |
+| `vysoke-myto.cz` | — | — | — | active |
 | `warhorsestudios.cz` | — | — | — | active |
 | `web4u.cz` | — | — | — | active |
 | `webareal.cz` | — | — | — | active |

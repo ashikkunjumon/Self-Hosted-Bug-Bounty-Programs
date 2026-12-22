@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-539 programs.
+540 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@
 | `aschaffenburg.de` | — | — | — | active |
 | `aubi-plus.de` | — | — | — | active |
 | `augsburg.de` | — | — | — | active |
-| `auswaertiges-amt.de` | — | — | — | active |
+| `auswaertiges-amt.de` | — | — | — | retired |
 | `autobahn.de` | — | — | — | expired |
 | `avocadostore.de` | — | — | — | expired |
 | `awi.de` | — | — | — | active |
@@ -73,7 +73,7 @@
 | `brunner.de` | [policy](https://www.brunner.de/cra-security) | — | — | active |
 | `bsb-muenchen.de` | — | — | — | active |
 | `bsi.de` | [policy](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | recognition | — | active |
-| `bund.de` | — | — | — | retired |
+| `bund.de` | — | — | — | active |
 | `bundesamtsozialesicherung.de` | — | — | — | expired |
 | `bundesbank.de` | — | recognition | — | active |
 | `bundesdruckerei.de` | [policy](https://www.bundesdruckerei.de/en/vulnerability-policy) | — | — | active |
@@ -119,6 +119,7 @@
 | `desy.de` | — | monetary | — | active |
 | `deutsche-bank.de` | — | — | — | active |
 | `deutsche-rentenversicherung.de` | — | — | — | active |
+| `deutsche-wirtschafts-nachrichten.de` | — | — | — | active |
 | `dfb.de` | [policy](https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung) | recognition | — | active |
 | `dfg.de` | — | — | — | active |
 | `dfs.de` | — | — | — | active |
@@ -126,7 +127,7 @@
 | `dhbw-stuttgart.de` | — | — | — | active |
 | `dhbw.de` | — | — | — | active |
 | `dihk.de` | — | — | — | active |
-| `diplo.de` | — | — | — | active |
+| `diplo.de` | — | — | — | retired |
 | `dji.de` | [policy](https://www.intern.dji.de/footer-navigation/datenschutz.html) | — | — | active |
 | `dkb.de` | — | — | — | active |
 | `dkfz.de` | — | — | — | active |
@@ -394,7 +395,7 @@
 | `ruhrnachrichten.de` | — | — | — | active |
 | `rwth-aachen.de` | [policy](https://help.itc.rwth-aachen.de/service/e0bd09c2eb3241f784a3581fd8da5d81/article/c2079013844b48538571da06041bb857/) | — | — | active |
 | `s-communication.de` | [policy](https://www.s-communication.de/BugBounty.html) | monetary | — | retired |
-| `sachsen-anhalt.de` | — | — | — | retired |
+| `sachsen-anhalt.de` | — | — | — | active |
 | `sachsen.de` | — | — | — | active |
 | `saechsische.de` | — | — | — | active |
 | `sana.de` | — | — | — | active |
@@ -509,7 +510,7 @@
 | `utopia.de` | — | — | — | retired |
 | `verbraucherzentrale-energieberatung.de` | — | — | — | expired |
 | `verdi.de` | — | — | — | active |
-| `verivox.de` | — | — | — | expired |
+| `verivox.de` | — | — | — | active |
 | `vogel.de` | — | — | — | active |
 | `vogelsbergkreis.de` | [policy](https://www.vogelsbergkreis.de/informationen/sicherheitsluecke-melden/) | — | — | active |
 | `volkswagen.de` | — | — | — | retired |

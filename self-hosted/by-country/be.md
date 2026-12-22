@@ -222,7 +222,7 @@
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `plan.be` | — | — | — | active |
-| `plantentuinmeise.be` | — | — | — | retired |
+| `plantentuinmeise.be` | — | — | — | active |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `pluxee.be` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |

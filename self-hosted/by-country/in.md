@@ -1,6 +1,6 @@
 # Self-hosted programs — IN
 
-55 programs.
+56 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | `cuh.ac.in` | [policy](https://www.cuh.ac.in/uploads/policies/Clean_ICT_POLICY%5B1%5D.pdf) | — | — | active |
 | `daad.in` | — | — | — | retired |
 | `droom.in` | [policy](https://droom.in/bugbounty) | monetary | — | retired |
+| `dtu.ac.in` | — | monetary | — | active |
 | `enj.in` | [policy](https://enj.in/security) | — | — | active |
 | `expedia.co.in` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `flashscore.in` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |

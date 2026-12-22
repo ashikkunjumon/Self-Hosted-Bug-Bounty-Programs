@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-175 programs.
+176 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@
 | `dsb.dk` | [policy](https://www.dsb.dk/disclosure-policy.html) | — | — | active |
 | `dustin.dk` | — | — | — | active |
 | `dustinhome.dk` | — | — | — | active |
-| `dyndns.dk` | — | — | — | active |
+| `dyndns.dk` | [policy](https://kyedns.com/faq#security-reports) | monetary | — | active |
 | `emri.dk` | [policy](https://www.emri.dk/security/) | monetary | yes | retired |
 | `emu.dk` | — | — | — | active |
 | `enavn.dk` | — | — | — | active |
@@ -82,6 +82,7 @@
 | `haandvaerker.dk` | — | — | — | active |
 | `helsingordagblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `hessel.dk` | — | — | — | active |
+| `historienet.dk` | — | — | — | active |
 | `htk.dk` | — | monetary | — | active |
 | `hvidovre.dk` | — | — | — | retired |
 | `idenyt.dk` | — | — | — | active |

@@ -4,4 +4,4 @@
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
-| `divar.ir` | [policy](https://divar.ir/bugbounty-en) | — | — | expired |
+| `divar.ir` | [policy](https://divar.ir/bugbounty) | — | yes | active |

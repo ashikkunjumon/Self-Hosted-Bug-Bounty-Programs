@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-187 programs.
+188 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -128,6 +128,7 @@
 | `museeairespace.fr` | — | — | — | active |
 | `museepicassoparis.fr` | — | — | — | active |
 | `naolib.fr` | — | recognition | — | active |
+| `nosgestesclimat.fr` | — | — | — | active |
 | `notino.fr` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `oney.fr` | — | — | — | active |
 | `operis.fr` | — | — | — | active |

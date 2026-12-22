@@ -27,7 +27,7 @@
 | `amal.se` | — | — | — | active |
 | `amelia.se` | — | — | — | active |
 | `amnesty.se` | — | — | — | active |
-| `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
+| `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
 | `aneby.se` | — | — | — | expired |
 | `ange.se` | — | — | — | active |
 | `antagning.se` | — | — | — | active |

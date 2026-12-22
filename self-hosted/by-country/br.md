@@ -92,7 +92,7 @@
 | `pebmed.com.br` | [policy](https://security.afya.com.br) | — | — | active |
 | `portaldeprefeitura.com.br` | — | — | — | active |
 | `premierpet.com.br` | [policy](https://premierpet.com.br/privacidade/) | recognition | — | active |
-| `primeirahora.com.br` | — | — | — | active |
+| `primeirahora.com.br` | — | — | — | retired |
 | `printi.com.br` | [policy](https://www.printi.com.br/politicas-de-privacidade/) | monetary | — | active |
 | `profixdigital.com.br` | — | — | — | active |
 | `psol50.org.br` | — | — | — | active |

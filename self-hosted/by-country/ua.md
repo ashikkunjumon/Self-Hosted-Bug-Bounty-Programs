@@ -20,7 +20,7 @@
 | `denovo.ua` | — | — | — | active |
 | `diia.gov.ua` | — | — | — | active |
 | `dpsu.gov.ua` | — | — | — | retired |
-| `drv.gov.ua` | — | — | — | retired |
+| `drv.gov.ua` | — | — | — | active |
 | `endorphone.com.ua` | — | — | — | active |
 | `eridon.ua` | — | — | — | active |
 | `fg.gov.ua` | — | — | — | expired |

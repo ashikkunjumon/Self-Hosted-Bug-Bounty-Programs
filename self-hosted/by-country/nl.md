@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-545 programs.
+548 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | `airmiles.nl` | [policy](https://www.airmiles.nl/responsible-disclosure) | — | — | active |
 | `aivd.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `ajax.nl` | — | — | — | active |
+| `allardpierson.nl` | — | — | — | active |
 | `allesoverhetgebit.nl` | — | — | — | active |
 | `allesoversport.nl` | — | — | — | expired |
 | `allianz.nl` | — | — | — | active |
@@ -467,6 +468,7 @@
 | `studiekeuze123.nl` | — | — | — | expired |
 | `studyinholland.nl` | [policy](https://www.nuffic.nl/onderwerpen/over-ons/kwetsbaarheid-melden) | — | yes | active |
 | `sudwestfryslan.nl` | [policy](https://sudwestfryslan.nl/responsible-disclosure/) | swag | — | active |
+| `sunweb.nl` | — | — | — | active |
 | `surf.nl` | [policy](https://www.surf.nl/en/responsible-disclosure) | recognition | yes | active |
 | `surfnet.nl` | [policy](https://www.surf.nl/en/responsible-disclosure) | recognition | yes | active |
 | `technieknederland.nl` | — | — | — | active |
@@ -512,6 +514,7 @@
 | `voordekunst.nl` | — | — | — | active |
 | `voys.nl` | [policy](https://www.voys.nl/security-responsible-disclosure/) | recognition | — | active |
 | `vumc.nl` | [policy](https://www.amsterdamumc.org/en/responsible-disclosure.htm) | — | — | active |
+| `vvvzeeland.nl` | [policy](https://www.zeeland.nl/responsible-disclosure) | — | yes | active |
 | `vzinfo.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `wandelnet.nl` | — | — | — | active |
 | `waternet.nl` | [policy](https://www.waternet.nl/service-en-contact/help-ons-verbeteren/meld-een-beveiligingsprobleem/) | — | — | active |

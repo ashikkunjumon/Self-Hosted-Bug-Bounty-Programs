@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-462 programs.
+464 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -193,7 +193,7 @@
 | `isolutions.ch` | — | — | — | active |
 | `iway.ch` | — | — | — | active |
 | `iwb.ch` | — | — | — | expired |
-| `jackpots.ch` | — | — | — | active |
+| `jackpots.ch` | — | — | — | retired |
 | `jardinbotaniquegeneve.ch` | — | — | — | retired |
 | `jobcloud.ch` | — | — | — | active |
 | `jobs.ch` | — | — | — | active |
@@ -254,7 +254,7 @@
 | `migrosmagazine.ch` | — | — | — | active |
 | `migrosmuseum.ch` | — | — | — | active |
 | `mobilesport.ch` | — | — | — | active |
-| `moltrust.ch` | — | — | — | active |
+| `moltrust.ch` | [policy](https://moltrust.ch/security/) | recognition | — | active |
 | `motoscout24.ch` | — | — | — | active |
 | `mots-croises.ch` | — | — | — | active |
 | `mum.ch` | — | — | — | active |
@@ -416,6 +416,7 @@
 | `tui.ch` | [policy](https://vdp.tui.com/p/Policy) | — | — | active |
 | `tvo-online.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `ubique.ch` | — | — | — | expired |
+| `ubs.ch` | — | — | — | active |
 | `umb.ch` | — | — | — | expired |
 | `uncoded.ch` | — | — | — | active |
 | `unibe.ch` | — | — | — | expired |
@@ -427,6 +428,7 @@
 | `ur.ch` | — | — | — | active |
 | `usi.ch` | [policy](https://secureshare.usi.ch/filedrop/sicurezza-it) | — | — | retired |
 | `uster.ch` | — | — | — | active |
+| `uzh.ch` | — | — | — | active |
 | `valdebagnes.ch` | — | — | — | active |
 | `valiant.ch` | [policy](https://www.valiant.ch/vdp) | monetary | yes | active |
 | `varun.ch` | — | — | — | active |
