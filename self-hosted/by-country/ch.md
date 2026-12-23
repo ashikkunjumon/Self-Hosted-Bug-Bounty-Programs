@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-464 programs.
+465 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -312,6 +312,7 @@
 | `radix.ch` | — | — | — | active |
 | `rapperswil-jona.ch` | — | — | — | active |
 | `rbs.ch` | — | — | — | active |
+| `realadvisor.ch` | — | — | — | active |
 | `redguard.ch` | — | — | — | active |
 | `regiondentsdumidi.ch` | — | — | — | active |
 | `reka.ch` | — | — | — | active |

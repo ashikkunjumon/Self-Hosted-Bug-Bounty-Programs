@@ -369,7 +369,7 @@
 | `tipsport-hra.cz` | — | — | — | active |
 | `tipsport-promo.cz` | — | — | — | active |
 | `tipsport-recenze.cz` | — | — | — | active |
-| `tipsport-vstup.cz` | — | — | — | active |
+| `tipsport-vstup.cz` | — | — | — | retired |
 | `top-pojisteni.cz` | — | — | — | retired |
 | `toprecepty.cz` | — | — | — | active |
 | `trhypraha.cz` | — | — | — | active |

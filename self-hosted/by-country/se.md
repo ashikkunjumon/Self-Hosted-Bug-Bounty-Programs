@@ -28,7 +28,7 @@
 | `amelia.se` | — | — | — | active |
 | `amnesty.se` | — | — | — | active |
 | `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
-| `aneby.se` | — | — | — | expired |
+| `aneby.se` | — | — | — | active |
 | `ange.se` | — | — | — | active |
 | `antagning.se` | — | — | — | active |
 | `apoteket.se` | — | — | — | active |
@@ -108,7 +108,7 @@
 | `dustinhome.se` | — | — | — | active |
 | `ei.se` | — | — | — | active |
 | `ekero.se` | — | — | — | active |
-| `eksjo.se` | — | — | — | expired |
+| `eksjo.se` | — | — | — | active |
 | `ellevio.se` | — | — | — | expired |
 | `elon.se` | — | — | — | active |
 | `elpriskollen.se` | — | — | — | active |
@@ -344,7 +344,7 @@
 | `munkedal.se` | — | — | — | active |
 | `na.se` | — | — | — | active |
 | `nacka.se` | — | — | — | active |
-| `nassjo.se` | — | — | — | expired |
+| `nassjo.se` | — | — | — | active |
 | `ncsc.se` | — | — | — | active |
 | `new-work.se` | [policy](https://www.xing.com/.well-known/rfc-2350.txt) | — | — | active |
 | `newsmill.se` | — | — | — | active |
@@ -432,7 +432,7 @@
 | `salem.se` | — | — | — | active |
 | `sandviken.se` | — | — | — | active |
 | `sas.se` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
-| `savsjo.se` | — | — | — | expired |
+| `savsjo.se` | — | — | — | active |
 | `sbab.se` | [policy](https://sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) | — | — | active |
 | `sbf.se` | — | — | — | active |
 | `scb.se` | — | — | — | active |
@@ -576,7 +576,7 @@
 | `vaxholm.se` | — | — | — | active |
 | `vaxjo.se` | — | — | — | active |
 | `vellinge.se` | — | — | — | active |
-| `vetlanda.se` | — | — | — | expired |
+| `vetlanda.se` | — | — | — | active |
 | `vetlandaposten.se` | — | — | — | active |
 | `vf.se` | — | — | — | active |
 | `vgregion.se` | — | — | — | active |

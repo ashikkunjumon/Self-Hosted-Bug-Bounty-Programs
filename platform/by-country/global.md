@@ -32,7 +32,7 @@
 | `allegion.com` | [policy](https://trust.allegion.com/) | — | — | active |
 | `alllaw.com` | — | — | — | active |
 | `allrecipes.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
+| `alltheweb.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | retired |
 | `alphabet.com` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `amazon.com` | [policy](https://hackerone.com/amazonvrp) | — | — | active |
 | `amazonaws.com` | [policy](https://vdp.aws.security/) | — | — | active |
@@ -506,7 +506,7 @@
 | `shamelstudio.com` | [policy](https://www.shamelstudio.com/security#vulnerability-disclosure) | — | yes | active |
 | `shape.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `shapesecurity.com` | [policy](https://www.f5.com/support/report-a-vulnerability) | — | — | retired |
-| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | retired |
+| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | active |
 | `sibreal.org` | [policy](https://www.usagm.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `sidefx.com` | [policy](https://hackerone.com/sidefx?type=team&view_policy=true) | — | — | active |
 | `signup.com` | [policy](https://signup.com/responsible-disclosure-policy) | recognition | — | retired |

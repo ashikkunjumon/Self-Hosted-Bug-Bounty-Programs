@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-188 programs.
+189 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -94,6 +94,7 @@
 | `infonie.fr` | — | — | — | active |
 | `ionos.fr` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `isover.fr` | — | — | — | active |
+| `jechange.fr` | — | — | — | active |
 | `kiloutou.fr` | — | — | — | active |
 | `laas.fr` | — | — | — | expired |
 | `labanquepostale.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |

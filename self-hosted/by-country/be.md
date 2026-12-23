@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-332 programs.
+333 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@
 | `bilzen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `bloom.be` | [policy](https://www.bloom.be/security-policy) | recognition | — | retired |
 | `bocholt.be` | — | — | — | active |
+| `borgloon.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `bornem.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `brabantwallon.be` | — | — | — | active |
 | `braine-lalleud.be` | — | — | — | active |

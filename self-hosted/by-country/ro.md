@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-85 programs.
+86 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@
 | `icecasino-romania.ro` | — | — | — | expired |
 | `imobiliare.ro` | — | — | — | active |
 | `infomusic.ro` | — | recognition | — | active |
+| `libris.ro` | — | — | — | active |
 | `lidl.ro` | — | — | — | active |
 | `listafirme.ro` | — | — | — | active |
 | `litoralulromanesc.ro` | — | — | — | active |

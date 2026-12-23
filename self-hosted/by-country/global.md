@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,688 programs.
+3,696 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -209,6 +209,7 @@
 | `arzenlabs.com` | [policy](https://www.arzenlabs.com/security) | recognition | yes | retired |
 | `ascelibrary.org` | — | — | — | active |
 | `ascopubs.org` | — | — | — | active |
+| `ashampoo.com` | — | — | — | active |
 | `ashbyhq.com` | [policy](https://www.ashbyhq.com/resources/vulnerability-disclosure) | — | — | active |
 | `ashmolean.org` | — | — | — | active |
 | `askjan.org` | — | — | — | active |
@@ -346,6 +347,7 @@
 | `blast.io` | — | — | — | retired |
 | `blavity.com` | — | — | — | active |
 | `blazephoenix.xyz` | [policy](https://blazephoenix.xyz/bounty/) | monetary | yes | active |
+| `blcklst.com` | — | — | — | active |
 | `bleachbit.org` | [policy](https://github.com/bleachbit/bleachbit/security/policy) | — | — | active |
 | `blender.org` | [policy](https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/) | monetary | — | active |
 | `blenheimpalace.com` | — | recognition | — | active |
@@ -453,6 +455,7 @@
 | `carrefour.com` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `carto.com` | — | — | — | active |
 | `cartodb.com` | — | — | — | active |
+| `casrai.org` | [policy](https://casrai.org/legal/privacy) | monetary | — | active |
 | `cbi.eu` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `ccsd.net` | — | — | — | active |
 | `ccv.eu` | [policy](https://www.ccv.eu/en/about-ccv/responsible-disclosure/) | monetary | yes | active |
@@ -687,7 +690,7 @@
 | `cside.com` | [policy](https://cside.com/security) | swag | — | active |
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
 | `csx.com` | [policy](https://csx.com/csx-responsible-disclosure-policy) | recognition | — | retired |
-| `ctek.com` | — | — | — | retired |
+| `ctek.com` | — | — | — | active |
 | `ctfd.io` | — | — | — | active |
 | `ctftime.org` | — | — | — | active |
 | `cube.dev` | [policy](https://cube.dev/security) | — | — | active |
@@ -887,7 +890,7 @@
 | `dyspatch.io` | — | — | — | active |
 | `e-fellows.net` | — | — | — | active |
 | `e-unwto.org` | — | — | — | active |
-| `e2b.dev` | — | — | — | retired |
+| `e2b.dev` | [policy](https://e2b.dev/security) | monetary | — | active |
 | `e4usa.org` | [policy](https://e4usa.org/contact/report-a-security-concern) | — | yes | active |
 | `ea-foundation.org` | [policy](https://ea-foundation.org/security-policy/) | — | yes | active |
 | `ea.com` | [policy](https://www.ea.com/security/disclosure) | recognition | — | retired |
@@ -1135,7 +1138,7 @@
 | `fluxx.io` | [policy](https://www.fluxx.io/security) | — | — | active |
 | `flyeralarm.com` | — | — | — | active |
 | `flysas.com` | [policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) | recognition | yes | active |
-| `fold3.com` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
+| `fold3.com` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
 | `followupboss.com` | [policy](https://www.followupboss.com/vulnerability-disclosure-policy/) | — | yes | active |
 | `fontspring.com` | — | — | — | expired |
 | `foodandtravel.com` | [policy](https://foodandtravel.com/security-policy) | recognition | — | active |
@@ -1158,7 +1161,7 @@
 | `fossil.com` | — | — | — | active |
 | `fosters.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `fotmob.com` | — | — | — | active |
-| `foundation.xyz` | [policy](https://foundation.xyz/responsible-disclosure) | monetary | yes | retired |
+| `foundation.xyz` | [policy](https://foundation.xyz/responsible-disclosure) | monetary | yes | active |
 | `fountain.com` | — | recognition | — | active |
 | `foursquare.com` | [policy](https://app.foursquare.com/about/security) | recognition | — | retired |
 | `fox-it.com` | [policy](https://www.nccgroup.com/us/vulnerability-disclosure-policy/) | monetary | yes | active |
@@ -1214,6 +1217,7 @@
 | `furucombo.app` | [policy](https://docs.furucombo.app/dutch/resources/bug-bounty-program) | monetary | — | retired |
 | `fusionauth.io` | — | — | — | active |
 | `futurae.com` | [policy](https://www.futurae.com/vulnerability-disclosure) | monetary | — | active |
+| `futurumgroup.com` | — | — | — | active |
 | `fylt.app` | [policy](https://fylt.app/data-security) | monetary | — | retired |
 | `fyxer.com` | [policy](https://www.fyxer.com/vulnerability-disclosure-policy) | monetary | yes | retired |
 | `gab.com` | — | — | — | expired |
@@ -1658,7 +1662,7 @@
 | `janestreet.com` | [policy](https://www.janestreet.com/report-vulnerability/) | — | — | active |
 | `jawapos.com` | — | — | — | active |
 | `jbc.org` | — | — | — | active |
-| `jcb.com` | [policy](https://www.jcb.com/en-GB/explore/corporate/) | — | — | retired |
+| `jcb.com` | [policy](https://www.jcb.com/en-GB/explore/corporate/) | — | — | active |
 | `jconline.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `jcrew.com` | [policy](https://www.jcrew.com/nl/help/responsible-disclosure-policy) | monetary | yes | retired |
 | `jedit.org` | — | recognition | — | active |
@@ -1847,7 +1851,7 @@
 | `linustechtips.com` | — | — | — | retired |
 | `linuxblog.io` | — | — | — | active |
 | `linuxserver.io` | [policy](https://github.com/linuxserver/.github/blob/main/SECURITY.md) | — | yes | active |
-| `lioness.io` | [policy](https://lioness.io/pages/security) | monetary | — | retired |
+| `lioness.io` | [policy](https://lioness.io/pages/security) | — | — | active |
 | `liora.io` | — | — | — | active |
 | `liquidweb.com` | [policy](https://www.liquidweb.com/policies/bug-bounty-program/) | monetary | — | retired |
 | `lisk.io` | [policy](https://lisk.com/legal/privacy/) | monetary | yes | active |
@@ -1973,7 +1977,7 @@
 | `menti.com` | — | — | — | expired |
 | `mentimeter.com` | — | — | — | expired |
 | `mention-me.com` | [policy](https://mention-me.com/vulnerability-disclosure) | — | — | active |
-| `mentraglass.com` | [policy](https://mentraglass.com/security) | monetary | yes | retired |
+| `mentraglass.com` | [policy](https://mentraglass.com/security) | monetary | yes | active |
 | `menuclaw.com` | [policy](https://menuclaw.com/security) | — | — | retired |
 | `menumint.app` | [policy](https://www.menumint.app/security) | — | — | retired |
 | `meowwolf.com` | — | — | — | active |
@@ -2088,6 +2092,7 @@
 | `myfritz.net` | [policy](https://fritz.com/pages/sicherheitsinformationen-zu-updates) | — | — | active |
 | `mygreenlab.org` | [policy](https://mygreenlab.org/security/responsible-disclosure-policy/) | monetary | yes | retired |
 | `mylanguageexchange.com` | — | recognition | — | active |
+| `mymanatee.org` | — | — | — | expired |
 | `myob.com` | [policy](https://www.myob.com/au/legal/report-security-vulnerability) | monetary | — | active |
 | `myomnipod.com` | [policy](https://www.omnipod.com/product-security) | — | — | retired |
 | `mypassglobal.com` | [policy](https://www.mypassglobal.com/responsible-disclosure) | — | yes | retired |
@@ -2165,10 +2170,11 @@
 | `newtek.com` | [policy](https://www.vizrt.com/legal/vulnerability-disclosure-policy/) | — | — | retired |
 | `nexthink.com` | [policy](https://www.nexthink.com/responsible-disclosure-policy/) | — | yes | active |
 | `nextinpact.com` | — | — | — | active |
+| `ngrok-free.dev` | [policy](https://ngrok.com/security) | — | — | active |
 | `ngrok.com` | [policy](https://ngrok.com/security) | — | — | active |
 | `nhg.org` | [policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/) | monetary | yes | expired |
 | `nibe.eu` | [policy](https://vdp.nibegroup.com) | recognition | — | active |
-| `nickel.eu` | — | — | — | retired |
+| `nickel.eu` | — | — | — | active |
 | `nielseniq.com` | [policy](https://nielseniq.com/global/en/legal/privacy-policy/) | — | — | active |
 | `nightjet.com` | — | — | — | active |
 | `nightwolves.vercel.app` | [policy](https://nightwolves.vercel.app/security-policy.html) | recognition | yes | active |
@@ -2617,7 +2623,7 @@
 | `qdrant.tech` | [policy](https://qdrant.tech/security/bug-bounty-program/) | monetary | yes | retired |
 | `qdusa.com` | [policy](https://qdusa.com/company/vulnerability_report_fm.html) | — | — | retired |
 | `qfeeds.com` | [policy](https://qfeeds.com/security-policy/) | recognition | yes | active |
-| `qiagen.com` | [policy](https://www.qiagen.com/privacy/privacy-policy) | — | — | active |
+| `qiagen.com` | [policy](https://www.qiagen.com/contact-us/vulnerability-disclosure-process) | — | — | active |
 | `qnap.com` | [policy](https://www.qnap.com/en/security-bounty-program) | monetary | — | retired |
 | `qonto.com` | — | — | — | active |
 | `qoria.com` | [policy](https://www.qoria.com/vulnerability-disclosure-policy) | — | yes | active |
@@ -2668,7 +2674,7 @@
 | `raycast.com` | — | — | — | active |
 | `raymarine.com` | — | recognition | — | active |
 | `rayspec.dev` | [policy](https://rayspec.dev/docs/security-policy) | — | — | active |
-| `razorpay.com` | [policy](https://razorpay.com/responsible-disclosure/) | monetary | — | expired |
+| `razorpay.com` | [policy](https://razorpay.com/responsible-disclosure/) | monetary | — | retired |
 | `rcfp.org` | — | — | — | active |
 | `rcpath.org` | [policy](https://pixl8.com/vulnerability-disclosure-policy.html) | — | — | active |
 | `rd.com` | — | — | — | active |
@@ -2715,7 +2721,7 @@
 | `repowise.dev` | [policy](https://repowise.dev/legal/security) | — | — | active |
 | `requestfinance.com` | [policy](https://requestfinance.com/security) | — | — | retired |
 | `rescuetime.com` | — | recognition | — | active |
-| `resend.com` | [policy](https://resend.com/security) | — | — | active |
+| `resend.com` | [policy](https://resend.com/security) | monetary | — | active |
 | `restosducoeur.org` | — | — | — | expired |
 | `retailnext.net` | — | — | — | active |
 | `retool.com` | [policy](https://retool.com/vulnerability-reporting) | — | — | active |
@@ -2902,7 +2908,7 @@
 | `shroomery.org` | — | — | — | active |
 | `shutterstock.com` | — | — | — | expired |
 | `shuttle.eu` | — | — | — | active |
-| `sick.com` | [policy](https://www.sick.com/de/en/vulnerability-disclosure-policy/s/psirt-policy) | recognition | — | active |
+| `sick.com` | [policy](https://www.sick.com/de/en/vulnerability-disclosure-policy/s/psirt-policy) | — | — | active |
 | `siemens-energy.com` | [policy](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html) | — | — | active |
 | `siemens-healthineers.com` | [policy](https://www.siemens.com/global/en/products/services/cert/vulnerability-process.html) | — | — | active |
 | `siemens.com` | [policy](https://productcert.siemens.com/vulnerability-handling-and-disclosure-process/) | — | — | active |
@@ -2956,6 +2962,7 @@
 | `smarttech-tv.com` | [policy](https://www.smarttech-tv.com/coordinated-vulnerability-disclosure-statement) | recognition | — | retired |
 | `smspool.net` | — | — | — | active |
 | `snapdeploy.dev` | [policy](https://snapdeploy.dev/blog/bug-bounty-rewards-report-issues) | monetary | — | retired |
+| `snapdrop.net` | — | swag | — | active |
 | `snapshots-quiz.app` | [policy](https://snapshots-quiz.app/security/) | recognition | yes | active |
 | `snf.org` | — | — | — | active |
 | `snom.com` | [policy](https://www.snom.com/en/security/vulnerability-disclosure-policy/) | — | yes | active |
@@ -3181,7 +3188,7 @@
 | `textpattern.com` | [policy](https://github.com/textpattern/textpattern/blob/dev/SECURITY.md) | — | — | active |
 | `texy.info` | — | — | — | retired |
 | `tezos.foundation` | — | — | — | active |
-| `thalesgroup.com` | [policy](https://www.thalesgroup.com/en/global/group/psirt) | — | — | active |
+| `thalesgroup.com` | [policy](https://www.thalesgroup.com/en/product-security-incident-response) | — | — | active |
 | `the-afc.com` | — | — | — | expired |
 | `the-guild.dev` | — | — | — | retired |
 | `the-independent.com` | — | — | — | retired |
@@ -3527,6 +3534,7 @@
 | `webador.com` | — | — | — | active |
 | `webinargeek.com` | [policy](https://help.webinargeek.com/en/articles/10200108-responsible-disclosure-policy) | monetary | — | retired |
 | `webmproject.org` | [policy](https://g.co/vrp) | — | — | active |
+| `webnus.net` | [policy](https://webnus.net/security/) | — | — | active |
 | `webscraper.io` | — | — | — | active |
 | `websentry.dev` | [policy](https://websentry.dev/security) | — | — | retired |
 | `webz.io` | — | — | — | retired |

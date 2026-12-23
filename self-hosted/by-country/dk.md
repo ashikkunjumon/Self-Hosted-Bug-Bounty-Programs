@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-176 programs.
+178 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -83,6 +83,7 @@
 | `helsingordagblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `hessel.dk` | — | — | — | active |
 | `historienet.dk` | — | — | — | active |
+| `hoeringsportalen.dk` | — | — | — | active |
 | `htk.dk` | — | monetary | — | active |
 | `hvidovre.dk` | — | — | — | retired |
 | `idenyt.dk` | — | — | — | active |
@@ -148,6 +149,7 @@
 | `seoghoer.dk` | — | — | — | expired |
 | `sjfbank.dk` | — | — | — | active |
 | `skjernbank.dk` | — | — | — | active |
+| `skousen.dk` | — | — | — | active |
 | `sol.dk` | — | — | — | active |
 | `spilnu.dk` | — | — | — | active |
 | `spilxl.dk` | — | — | — | active |
@@ -175,7 +177,7 @@
 | `vafo.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `version2.dk` | — | — | — | active |
 | `viborg-folkeblad.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
-| `viborg.dk` | — | — | — | retired |
+| `viborg.dk` | — | — | — | active |
 | `vielskerserier.dk` | — | — | — | expired |
 | `wannafind.dk` | — | — | — | active |
 | `williamdam.dk` | — | recognition | — | retired |

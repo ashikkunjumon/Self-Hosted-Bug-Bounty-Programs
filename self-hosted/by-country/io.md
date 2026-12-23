@@ -52,7 +52,7 @@
 | `multihub.io` | [policy](https://www.multihub.io/security) | monetary | — | retired |
 | `mydukaan.io` | [policy](https://mydukaan.io/bugbounty/) | monetary | — | retired |
 | `netrisk.io` | [policy](https://www.netrisk.io/responsible-disclosure) | — | — | retired |
-| `nex-flow.io` | [policy](https://www.nex-flow.io/security/policy) | monetary | yes | active |
+| `nex-flow.io` | [policy](https://www.nex-flow.io/security/policy) | — | yes | active |
 | `onpay.io` | [policy](https://onpay.io/responsible-disclosure) | monetary | yes | active |
 | `overblock.io` | [policy](https://overblock.io/security) | recognition | — | expired |
 | `parity.io` | [policy](https://www.parity.io/bug-bounty) | monetary | — | retired |

@@ -1,6 +1,6 @@
 # Self-hosted programs — GR
 
-33 programs.
+35 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | `notino.gr` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `opeka.gov.gr` | — | — | — | active |
 | `opeka.gr` | — | — | — | active |
+| `ose.gr` | — | — | — | active |
 | `paixnidiaxl.gr` | — | — | — | active |
 | `phantec.gr` | — | — | — | active |
 | `secnews.gr` | [policy](https://report.secnews.gr) | — | — | active |
@@ -35,5 +36,6 @@
 | `startupper.gr` | — | — | — | active |
 | `sunen.gr` | — | — | — | active |
 | `ticketservices.gr` | — | — | — | expired |
+| `treatwell.gr` | — | — | — | active |
 | `vita4you.gr` | [policy](https://www.vita4you.gr/el/politiki-periehomenou) | — | — | retired |
 | `xiaomi-miui.gr` | [policy](https://xiaomi-miui.gr/politiki-aporitou/) | — | — | expired |

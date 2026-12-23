@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-146 programs.
+147 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -136,6 +136,7 @@
 | `ursa.fi` | — | — | — | active |
 | `uta.fi` | — | — | — | expired |
 | `utu.fi` | — | recognition | — | active |
+| `utupub.fi` | — | — | — | active |
 | `valio.fi` | — | — | — | active |
 | `valkeakoskensanomat.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `valtiolle.fi` | — | — | — | active |
