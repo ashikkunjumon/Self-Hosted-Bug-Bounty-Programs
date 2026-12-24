@@ -1,6 +1,6 @@
 # Self-hosted programs — GR
 
-35 programs.
+36 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@
 | `skywalker.gr` | — | — | — | active |
 | `startupper.gr` | — | — | — | active |
 | `sunen.gr` | — | — | — | active |
+| `taxheaven.gr` | — | — | — | active |
 | `ticketservices.gr` | — | — | — | expired |
 | `treatwell.gr` | — | — | — | active |
 | `vita4you.gr` | [policy](https://www.vita4you.gr/el/politiki-periehomenou) | — | — | retired |

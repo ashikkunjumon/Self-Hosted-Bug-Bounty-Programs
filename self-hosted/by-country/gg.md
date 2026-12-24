@@ -6,4 +6,4 @@
 |---|---|---|---|---|
 | `airship.gg` | [policy](https://airship.gg/security) | monetary | yes | retired |
 | `paynow.gg` | [policy](https://paynow.gg/responsible-disclosure-policy) | monetary | yes | retired |
-| `tav.gg` | [policy](https://tav.gg/policies/security) | recognition | yes | active |
+| `tav.gg` | [policy](https://tav.gg/policies/security) | swag | yes | active |

@@ -10,8 +10,8 @@
 | `bmw-motorrad.es` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `bmw.es` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `digimobil.es` | [policy](https://www.digimobil.es/responsible-disclosure) | — | — | active |
-| `factorial.es` | [policy](https://hackerone.com/factorial) | — | — | retired |
-| `factorialhr.es` | [policy](https://hackerone.com/factorial) | — | — | retired |
+| `factorial.es` | [policy](https://hackerone.com/factorial) | — | — | active |
+| `factorialhr.es` | [policy](https://hackerone.com/factorial) | — | — | active |
 | `getyourguide.es` | [policy](https://www.getyourguide.com/security) | monetary | — | retired |
 | `hotelscombined.es` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `hubspot.es` | [policy](https://hackerone.com/hubspot) | — | — | active |

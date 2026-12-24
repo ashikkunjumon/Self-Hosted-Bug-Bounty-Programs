@@ -8,7 +8,7 @@
 | `airbnb.pt` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
 | `bmw.pt` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `digi.pt` | [policy](https://www.digi.pt/responsible-disclosure) | — | — | active |
-| `factorialhr.pt` | [policy](https://hackerone.com/factorial) | — | — | retired |
+| `factorialhr.pt` | [policy](https://hackerone.com/factorial) | — | — | active |
 | `kayak.pt` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `laredoute.pt` | [policy](https://www.laredoute.com/vulnerability_disclosure_program.aspx) | — | — | expired |
 | `momondo.pt` | [policy](https://www.kayak.com/security/) | monetary | — | active |

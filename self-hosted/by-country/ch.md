@@ -98,7 +98,7 @@
 | `educeth.ch` | [policy](https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) | monetary | — | active |
 | `egk.ch` | — | — | — | active |
 | `ekz.ch` | — | — | — | active |
-| `elca.ch` | — | monetary | — | expired |
+| `elca.ch` | — | monetary | — | active |
 | `emacs.ch` | — | — | — | expired |
 | `energie360.ch` | — | — | — | active |
 | `enjoymedia.ch` | — | — | — | active |

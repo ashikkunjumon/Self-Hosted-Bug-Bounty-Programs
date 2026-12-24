@@ -1,6 +1,6 @@
 # Self-hosted programs — HU
 
-54 programs.
+55 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | `hetkoznapi.hu` | — | — | — | active |
 | `hup.hu` | — | — | — | active |
 | `jatekokxl.hu` | — | — | — | active |
+| `jofogas.hu` | — | — | — | active |
 | `k-monitor.hu` | — | — | — | active |
 | `kanizsamediahaz.hu` | — | — | — | active |
 | `kanizsaujsag.hu` | — | — | — | active |

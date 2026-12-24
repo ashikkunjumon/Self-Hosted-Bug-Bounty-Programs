@@ -76,7 +76,7 @@
 | `gwfoksal.pl` | — | — | — | retired |
 | `helion.pl` | — | — | — | active |
 | `home.pl` | — | — | — | active |
-| `homebook.pl` | — | — | — | active |
+| `homebook.pl` | — | — | — | retired |
 | `i-apteka.pl` | — | — | — | active |
 | `i.pl` | — | — | — | expired |
 | `inpost.pl` | [policy](https://vdp.inpost.pl/p/Policy?lang=en-gb) | — | — | active |

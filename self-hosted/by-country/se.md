@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-597 programs.
+598 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@
 | `cmore.se` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `collectum.se` | — | — | — | active |
 | `comviq.se` | — | — | — | active |
-| `coolstuff.se` | — | — | — | expired |
+| `coolstuff.se` | — | — | — | active |
 | `crisp.se` | — | — | — | expired |
 | `dagensmedia.se` | — | — | — | active |
 | `dagensmedicin.se` | — | — | — | active |
@@ -207,6 +207,7 @@
 | `huddinge.se` | — | — | — | active |
 | `hudiksvall.se` | — | — | — | expired |
 | `humana.se` | — | — | — | active |
+| `hv.se` | — | — | — | active |
 | `hylte.se` | — | — | — | active |
 | `ica.se` | — | — | — | active |
 | `icaforsakring.se` | — | — | — | active |

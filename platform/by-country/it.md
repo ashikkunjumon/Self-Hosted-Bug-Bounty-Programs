@@ -9,7 +9,7 @@
 | `blablacar.it` | — | monetary | — | active |
 | `bmw.it` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `doctolib.it` | [policy](https://yeswehack.com/programs/doctolib-public-bug-bounty-program) | monetary | — | active |
-| `factorial.it` | [policy](https://hackerone.com/factorial) | — | — | retired |
+| `factorial.it` | [policy](https://hackerone.com/factorial) | — | — | active |
 | `genius.it` | [policy](https://bugcrowd.com/engagements/Genius-VDP) | — | — | retired |
 | `kayak.it` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `momondo.it` | [policy](https://www.kayak.com/security/) | monetary | — | active |

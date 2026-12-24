@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-86 programs.
+88 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@
 | `certsign.ro` | — | — | — | expired |
 | `citatepedia.ro` | — | recognition | — | active |
 | `clausweb.ro` | — | — | — | active |
+| `clujmuenchen.ro` | — | — | — | expired |
 | `cnas.ro` | — | — | — | active |
 | `cnpp.ro` | — | — | — | active |
 | `comunadezna.ro` | — | — | — | active |
@@ -47,6 +48,7 @@
 | `flixbus.ro` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
 | `fortuna-casino.ro` | — | — | — | expired |
 | `galantom.ro` | — | — | — | active |
+| `ghidulprimariilor.ro` | — | — | — | active |
 | `glami.ro` | — | monetary | — | active |
 | `gorgova.ro` | — | — | — | active |
 | `hornbach.ro` | — | — | — | active |

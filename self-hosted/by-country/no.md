@@ -30,7 +30,7 @@
 | `buypass.no` | — | — | — | active |
 | `byggmakker.no` | — | — | — | expired |
 | `choicehotels.no` | — | — | — | expired |
-| `coolstuff.no` | — | — | — | expired |
+| `coolstuff.no` | — | — | — | active |
 | `coop.no` | — | — | — | active |
 | `datatilsynet.no` | — | — | — | active |
 | `deichman.no` | — | — | — | active |

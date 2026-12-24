@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-540 programs.
+542 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | `billiger.de` | — | — | — | active |
 | `bioenergie-bamberg.de` | [policy](https://g.co/vrp) | — | — | active |
 | `bitcoin.de` | [policy](https://www.bitcoin.de/en/bug-bounty) | monetary | — | retired |
+| `blogger.de` | — | — | — | active |
 | `blutspende.de` | — | — | — | expired |
 | `bmz.de` | — | — | — | active |
 | `bochum.de` | — | — | — | active |
@@ -117,6 +118,7 @@
 | `denx.de` | — | — | — | expired |
 | `desired.de` | — | — | — | active |
 | `desy.de` | — | monetary | — | active |
+| `deutsche-alzheimer.de` | — | — | — | active |
 | `deutsche-bank.de` | — | — | — | active |
 | `deutsche-rentenversicherung.de` | — | — | — | active |
 | `deutsche-wirtschafts-nachrichten.de` | — | — | — | active |

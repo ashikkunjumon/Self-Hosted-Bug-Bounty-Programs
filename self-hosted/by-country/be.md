@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-333 programs.
+334 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -155,6 +155,7 @@
 | `kaiserkraft.be` | — | — | — | active |
 | `kasterlee.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `kompascamping.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
+| `kortemark.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `kortenberg.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `kringwinkel.be` | — | — | — | expired |
 | `lahulpe.be` | — | — | — | active |

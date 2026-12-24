@@ -11,7 +11,7 @@
 | `europa.eu` | [policy](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) | — | — | retired |
 | `forculus.eu` | [policy](https://www.forculus.eu/responsible-disclosure) | monetary | yes | retired |
 | `foxiot.eu` | [policy](https://www.foxiot.eu/legal/security.html) | — | yes | active |
-| `ginkgo-leaf.eu` | [policy](https://ginkgo-leaf.eu/responsible-disclosure/) | swag | — | active |
+| `ginkgo-leaf.eu` | [policy](https://ginkgo-leaf.eu/responsible-disclosure/) | — | — | active |
 | `idura.eu` | [policy](https://idura.eu/legal/vulnerability-disclosure-policy) | monetary | — | active |
 | `jd-services.eu` | [policy](https://jd-services.eu/vdp/) | monetary | yes | active |
 | `lithus.eu` | [policy](https://lithus.eu/security) | — | yes | active |

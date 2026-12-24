@@ -1,6 +1,6 @@
 # Platform-hosted programs — BE
 
-48 programs.
+49 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | `azdelta.be` | — | — | — | active |
 | `bmw-motorrad.be` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `bmw.be` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
+| `buienradar.be` | — | monetary | — | active |
 | `comparateur-energie.be` | — | monetary | — | active |
 | `demorgen.be` | — | monetary | — | active |
 | `flexmail.be` | — | recognition | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — SI
 
-21 programs.
+22 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `data.si` | — | — | — | active |
 | `dm.si` | — | — | — | active |
 | `eventim.si` | — | — | — | active |
+| `finance.si` | — | — | — | active |
 | `flashscore.si` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `kompas.si` | — | — | — | retired |
 | `lidl.si` | — | — | — | active |

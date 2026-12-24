@@ -1,6 +1,6 @@
 # Self-hosted programs — EE
 
-37 programs.
+38 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | `delfi.ee` | — | — | — | active |
 | `eans.ee` | — | recognition | — | active |
 | `ekspress.ee` | — | — | — | active |
+| `elektrilevi.ee` | — | — | — | active |
 | `elering.ee` | — | — | — | retired |
 | `enefit.ee` | — | — | — | active |
 | `energia.ee` | — | — | — | active |

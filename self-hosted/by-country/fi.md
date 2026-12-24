@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-147 programs.
+148 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -108,6 +108,7 @@
 | `proagria.fi` | [policy](https://www.proagria.fi/security-policy) | recognition | — | active |
 | `ptt.fi` | — | recognition | — | active |
 | `rakennuslehti.fi` | — | recognition | — | active |
+| `rakennusliitto.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
 | `rakennustieto.fi` | — | — | — | active |
 | `rakentaja.fi` | — | — | — | active |
 | `risingshadow.fi` | — | — | — | retired |

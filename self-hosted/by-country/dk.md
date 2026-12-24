@@ -31,7 +31,7 @@
 | `byhistorie.dk` | — | — | — | active |
 | `cochrane.dk` | — | — | — | active |
 | `conferencemanager.dk` | — | — | — | active |
-| `coolstuff.dk` | — | — | — | expired |
+| `coolstuff.dk` | — | — | — | active |
 | `cykelpartner.dk` | — | — | — | active |
 | `dagbladet-holstebro-struer.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `danishagro.dk` | — | — | — | active |

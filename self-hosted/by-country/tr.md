@@ -1,6 +1,6 @@
 # Self-hosted programs — TR
 
-41 programs.
+42 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | `iha.com.tr` | [policy](https://iha.com.tr/security-policy) | — | — | active |
 | `investaz.com.tr` | — | — | — | retired |
 | `kamilkoc.com.tr` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
+| `lezzet.com.tr` | — | — | — | active |
 | `lorealparis.com.tr` | — | recognition | — | active |
 | `markastudio.com.tr` | [policy](https://markastudio.com.tr/tr/guvenlik/) | monetary | — | active |
 | `michelin.com.tr` | — | — | — | active |
