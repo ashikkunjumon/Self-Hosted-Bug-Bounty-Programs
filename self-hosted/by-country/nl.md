@@ -86,7 +86,7 @@
 | `breda.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `buckaroo.nl` | [policy](https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf) | monetary | — | active |
 | `business.gov.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `canonvannederland.nl` | — | — | — | active |
+| `canonvannederland.nl` | — | — | — | retired |
 | `casinonieuws.nl` | — | — | — | expired |
 | `catharinaziekenhuis.nl` | [policy](https://z-cert.nl/kwetsbaarheid-melden/) | — | — | active |
 | `cbf.nl` | — | — | — | active |
@@ -545,7 +545,7 @@
 | `zoek.officielebekendmakingen.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `zoetermeer.nl` | [policy](https://www.zoetermeer.nl/beveiliginglek-of-datalek-melden) | monetary | — | active |
 | `zonnet.nl` | — | — | — | active |
-| `zoover.nl` | — | — | — | active |
+| `zoover.nl` | — | — | — | retired |
 | `zorginstituutnederland.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `zorgvoorbeter.nl` | — | — | — | active |
 | `zuid-holland.nl` | [policy](https://www.zuid-holland.nl/algemeen/informatieveiligheid-0/) | — | — | active |

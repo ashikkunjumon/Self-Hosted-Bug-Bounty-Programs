@@ -1,6 +1,6 @@
 # Self-hosted programs — LV
 
-24 programs.
+25 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@
 | `mammadaba.lv` | — | — | — | active |
 | `naudasskola.lv` | [policy](https://www.naudasskola.lv/par-mums/ievainojamibu-atklasanas-politika) | monetary | — | retired |
 | `nic.lv` | [policy](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) | — | — | active |
+| `saldus.lv` | — | — | — | active |
 | `slots.lv` | [policy](https://slots.lv/bug-bounty) | monetary | — | active |
 | `swedbank.lv` | [policy](https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html) | — | — | active |
 | `tele2.lv` | — | — | — | active |

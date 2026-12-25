@@ -44,7 +44,7 @@
 | `gay.it` | — | recognition | — | active |
 | `gettyimages.it` | — | — | — | retired |
 | `gruppotim.it` | [policy](https://www.gruppotim.it/en/footer/responsible-disclosure.html) | — | — | active |
-| `icrodarisoveria.edu.it` | — | — | — | active |
+| `icrodarisoveria.edu.it` | — | — | — | retired |
 | `innovationpost.it` | — | recognition | — | active |
 | `ionos.it` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `leroymerlin.it` | — | — | — | active |

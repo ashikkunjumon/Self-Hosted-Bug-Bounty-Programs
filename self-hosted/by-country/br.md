@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-121 programs.
+122 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@
 | `nivea.com.br` | [policy](https://soc.beiersdorf.com/disclosurepolicy.html) | — | yes | active |
 | `noticiasautomotivas.com.br` | — | — | — | active |
 | `novatec.com.br` | — | — | — | active |
+| `nube.com.br` | — | — | — | active |
 | `nuvemshop.com.br` | — | — | — | active |
 | `oabsp.org.br` | — | recognition | — | active |
 | `omelhordopari.com.br` | — | — | — | active |

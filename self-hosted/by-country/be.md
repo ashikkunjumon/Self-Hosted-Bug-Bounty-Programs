@@ -224,7 +224,7 @@
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `plan.be` | — | — | — | active |
-| `plantentuinmeise.be` | — | — | — | active |
+| `plantentuinmeise.be` | — | — | — | retired |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `pluxee.be` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -335,6 +335,6 @@
 | `xerius.be` | — | — | — | active |
 | `yvoir.be` | — | — | — | active |
 | `zaventem.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `zoover.be` | — | — | — | active |
+| `zoover.be` | — | — | — | retired |
 | `zva.be` | — | — | — | active |
 | `zwin.be` | — | — | — | active |

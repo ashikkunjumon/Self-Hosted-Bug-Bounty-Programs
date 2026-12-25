@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-418 programs.
+419 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@
 | `atletika.cz` | — | — | — | active |
 | `atmoskop.cz` | [policy](https://www.almacareer.com/vulnerability-disclosure) | — | yes | active |
 | `autorevue.cz` | — | — | — | active |
+| `bandzone.cz` | — | — | — | active |
 | `bauhaus.cz` | — | — | — | active |
 | `bcas.cz` | — | — | — | active |
 | `bdo.cz` | — | — | — | expired |

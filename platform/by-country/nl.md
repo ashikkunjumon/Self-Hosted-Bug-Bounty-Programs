@@ -1,12 +1,13 @@
 # Platform-hosted programs — NL
 
-47 programs.
+48 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `ad.nl` | — | monetary | — | active |
 | `airbnb.nl` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
 | `amsterdam.nl` | [policy](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) | recognition | — | expired |
+| `amsterdamsebos.nl` | [policy](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) | recognition | — | active |
 | `asnbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `autoscout24.nl` | [policy](https://app.intigriti.com/programs/autoscout/autoscout24-vdp/detail) | monetary | — | active |
 | `autoweek.nl` | — | monetary | — | active |

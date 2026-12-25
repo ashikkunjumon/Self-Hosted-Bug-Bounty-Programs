@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,701 programs.
+3,703 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -610,7 +610,7 @@
 | `commonspirit.org` | [policy](https://www.commonspirit.org/legal-and-privacy-notices/responsible-disclosure-program-policy) | — | — | active |
 | `commonsware.com` | [policy](https://commonsware.com/bounty.html) | monetary | — | retired |
 | `community.sonarsource.com` | [policy](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317) | monetary | — | retired |
-| `comodoca.com` | [policy](https://www.comodoca.com/security-policy) | — | — | active |
+| `comodoca.com` | [policy](https://www.comodoca.com/security-policy) | — | — | retired |
 | `compass.com` | — | — | — | active |
 | `completionkit.com` | [policy](https://completionkit.com/legal/security) | monetary | yes | active |
 | `complex.com` | [policy](https://form.typeform.com/to/vuJ5PMLI) | — | — | active |
@@ -620,7 +620,7 @@
 | `concur.com` | — | — | — | expired |
 | `conductstudio.com` | [policy](https://conductstudio.com/legal/security) | — | yes | active |
 | `conduktor.io` | — | — | — | active |
-| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | monetary | — | active |
+| `conferencebadge.com` | [policy](https://www.conferencebadge.com/security) | — | — | active |
 | `conferences.center` | [policy](https://www.conferences.center/.well-known/security.txt) | — | yes | active |
 | `confluent.io` | [policy](https://www.confluent.io/trust-and-security/) | — | — | active |
 | `confused.com` | [policy](https://www.confused.com/privacy-and-security/security/security-disclosure-policy) | swag | — | active |
@@ -1153,6 +1153,7 @@
 | `forgecode.dev` | — | — | — | active |
 | `forgejo.org` | [policy](https://codeberg.org/forgejo/governance/src/branch/main/SECURITY-POLICY.md) | — | — | active |
 | `forjalibre.eu` | [policy](https://codeberg.org/forgejo/governance/src/branch/main/SECURITY-POLICY.md) | — | — | active |
+| `formspark.io` | — | — | — | active |
 | `forsightfinance.com` | [policy](https://forsightfinance.com/security) | — | — | active |
 | `fortinet.com` | [policy](https://www.fortiguard.com/psirt_policy) | — | yes | expired |
 | `fortra.com` | [policy](https://www.fortra.com/security/policy) | monetary | — | active |
@@ -1259,6 +1260,7 @@
 | `geoguessr.com` | — | — | — | active |
 | `geoview.info` | — | — | — | active |
 | `germany.info` | — | — | — | retired |
+| `getalma.eu` | — | — | — | active |
 | `getapp.com` | — | — | — | active |
 | `getaround.com` | — | — | — | active |
 | `getastra.com` | — | — | — | expired |
@@ -1350,7 +1352,6 @@
 | `graceland.com` | — | — | — | active |
 | `gradle.org` | [policy](https://github.com/gradle/.github/blob/master/SECURITY.md) | swag | yes | active |
 | `graf.info` | — | — | — | active |
-| `grafana.net` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grafana.org` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grahamcluley.com` | — | — | — | expired |
 | `grailed.com` | [policy](https://support.grailed.com/hc/en-us/articles/30283214576013-Grailed-s-Bug-Bounty-Program) | monetary | — | retired |
@@ -1432,7 +1433,7 @@
 | `hellomatik.com` | [policy](https://hellomatik.com/en/legal/security) | monetary | yes | active |
 | `helloprima.com` | [policy](https://www.helloprima.com/security) | recognition | — | active |
 | `hellosign.com` | [policy](https://trust.dropbox.com/?product=dropboxsign&itemName=product_features&source=click&itemUid=a5bb6b4d-c23b-4d4f-9da1-bedf5dc74ff5) | monetary | — | retired |
-| `henkel.com` | — | — | — | active |
+| `henkel.com` | — | — | — | retired |
 | `hepper.com` | — | — | — | active |
 | `heraldmailmedia.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
 | `heraldnews.com` | [policy](https://www.gannett.com/responsible-disclosure-program/) | — | — | active |
@@ -1575,7 +1576,7 @@
 | `infranet-hr.com` | [policy](https://www.infranet-hr.com/responsible-disclosure) | — | — | retired |
 | `infstones.com` | [policy](https://infstones.com/news/announcements/introducing-the-blocguardians-bug-bounty-program) | monetary | — | retired |
 | `ingeteam.com` | [policy](https://www.ingeteam.com/.well-known/security.txt) | — | — | active |
-| `ingrus.net` | — | — | — | active |
+| `ingrus.net` | [policy](https://pedigreedex.com/security-policy) | — | — | active |
 | `init7.net` | — | — | — | active |
 | `innomobians.com` | [policy](https://www.innomobians.com/security-policy.html) | recognition | yes | expired |
 | `innovationflow.app` | [policy](https://innovationflow.app/security-policy) | recognition | yes | active |
@@ -1620,6 +1621,7 @@
 | `ipfire.org` | [policy](https://www.ipfire.org/docs/devel/security-policy) | — | — | active |
 | `ipinfo.io` | — | — | — | active |
 | `ipsy.com` | [policy](https://www.ipsy.com/vulnerability-disclosure) | monetary | — | retired |
+| `iptime.org` | — | — | — | active |
 | `ipwho.org` | [policy](https://lavrox.com/legal/responsible-disclosure) | — | yes | retired |
 | `iqsight.com` | [policy](https://www.iqsight.com/en/support/cybersecurity) | — | yes | retired |
 | `iracing.com` | — | — | — | active |
@@ -1791,7 +1793,7 @@
 | `kubota.com` | [policy](https://www.kubota.com/products/psirt/data/policy.pdf) | monetary | — | active |
 | `kununu.com` | [policy](https://www.kununu.com/.well-known/rfc-2350.txt) | — | — | retired |
 | `kytta.dev` | — | — | — | retired |
-| `kyvvu.com` | [policy](https://www.kyvvu.com/security) | recognition | yes | active |
+| `kyvvu.com` | [policy](https://www.kyvvu.com/security) | recognition | yes | retired |
 | `labathena.com` | [policy](https://labathena.com/security-center) | — | — | retired |
 | `laerdal.com` | [policy](https://www.laerdal.com/support/customer-service/vulnerability-disclosure/) | — | — | active |
 | `lafrenchtech.com` | — | — | — | retired |
@@ -2912,7 +2914,7 @@
 | `shroomery.org` | — | — | — | active |
 | `shutterstock.com` | — | — | — | expired |
 | `shuttle.eu` | — | — | — | active |
-| `sick.com` | [policy](https://www.sick.com/de/en/vulnerability-disclosure-policy/s/psirt-policy) | — | — | active |
+| `sick.com` | [policy](https://www.sick.com/de/en/vulnerability-disclosure-policy/s/psirt-policy) | recognition | — | active |
 | `siemens-energy.com` | [policy](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html) | — | — | active |
 | `siemens-healthineers.com` | [policy](https://www.siemens.com/global/en/products/services/cert/vulnerability-process.html) | — | — | active |
 | `siemens.com` | [policy](https://productcert.siemens.com/vulnerability-handling-and-disclosure-process/) | — | — | active |

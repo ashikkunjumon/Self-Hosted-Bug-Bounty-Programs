@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-598 programs.
+599 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -544,6 +544,7 @@
 | `transportstyrelsen.se` | — | — | — | active |
 | `travstugan.se` | [policy](https://travstugan.se/security-policy) | recognition | — | active |
 | `trelleborgsallehanda.se` | — | — | — | active |
+| `tretti.se` | — | — | — | active |
 | `trollhattan.se` | — | — | — | active |
 | `tv4.se` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `tv4play.se` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-465 programs.
+466 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -410,6 +410,7 @@
 | `ti.ch` | — | — | — | active |
 | `ticketcorner.ch` | — | — | — | active |
 | `tissot.ch` | — | — | — | active |
+| `tmrsa.ch` | — | — | — | active |
 | `toogoodtogo.ch` | — | — | — | active |
 | `tpc.ch` | — | — | — | active |
 | `treatwell.ch` | — | — | — | active |

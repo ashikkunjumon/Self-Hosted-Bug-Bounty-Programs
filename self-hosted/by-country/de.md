@@ -224,7 +224,7 @@
 | `heilbronn.de` | — | — | — | active |
 | `heise.de` | [policy](https://heise.de/-7513540) | monetary | — | active |
 | `helmholtz-hzi.de` | [policy](https://www.helmholtz-hzi.de/en/disclosure-policy/) | — | — | active |
-| `henkel.de` | — | — | — | active |
+| `henkel.de` | — | — | — | retired |
 | `hermle.de` | [policy](https://www.hermle.de/en/machining-centres-automation/digitization/product-security/) | — | — | active |
 | `hetzner.de` | — | — | — | active |
 | `heute.de` | — | — | — | active |
@@ -475,7 +475,7 @@
 | `uestra.de` | — | — | — | active |
 | `ulm.de` | — | — | — | retired |
 | `uni-augsburg.de` | [policy](https://www.uni-augsburg.de/datenschutz) | — | — | active |
-| `uni-bamberg.de` | — | — | — | active |
+| `uni-bamberg.de` | — | — | — | retired |
 | `uni-bonn.de` | — | — | — | active |
 | `uni-dortmund.de` | — | — | — | active |
 | `uni-due.de` | — | recognition | — | active |

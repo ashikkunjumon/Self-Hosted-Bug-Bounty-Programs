@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-189 programs.
+190 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@
 | `abby.fr` | — | — | — | active |
 | `abritel.fr` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `adameteve.fr` | [policy](https://support.adameteve.fr/hc/fr/articles/7962333796253-Comment-mes-donn%C3%A9es-personnelles-seront-elles-prot%C3%A9g%C3%A9es) | — | — | active |
-| `ag2rlamondiale.fr` | — | recognition | — | active |
+| `ag2rlamondiale.fr` | — | recognition | — | retired |
 | `agefi.fr` | — | — | — | active |
 | `aja.fr` | — | — | — | active |
 | `albi.fr` | — | recognition | — | active |
@@ -87,6 +87,7 @@
 | `grandparisexpress.fr` | — | — | — | expired |
 | `grenoble-inp.fr` | — | recognition | — | active |
 | `groupebpce.fr` | — | — | — | expired |
+| `groupem6.fr` | — | — | — | active |
 | `hellowatt.fr` | — | — | — | active |
 | `ici.fr` | — | — | — | active |
 | `icp.fr` | — | recognition | — | active |

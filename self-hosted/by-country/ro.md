@@ -1,11 +1,12 @@
 # Self-hosted programs — RO
 
-88 programs.
+91 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `9z.ro` | — | — | — | active |
 | `aboutyou.ro` | — | monetary | — | active |
+| `administratie.ro` | — | — | — | expired |
 | `aeroportcraiova.ro` | — | recognition | — | active |
 | `ahkrumaenien.ro` | — | — | — | active |
 | `alistmagazine.ro` | — | — | — | active |
@@ -70,11 +71,13 @@
 | `peles.ro` | — | — | — | active |
 | `petrom.ro` | — | — | — | active |
 | `pluxee.ro` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
+| `pmb.ro` | [policy](https://www.pmb.ro/interes-public/menu-page/cvd) | — | — | active |
 | `politiadefrontiera.ro` | — | — | — | active |
 | `port.ro` | — | — | — | expired |
 | `posturi.gov.ro` | — | — | — | active |
 | `primariatm.ro` | — | — | — | active |
 | `renault.ro` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
+| `romgaz.ro` | — | — | — | active |
 | `rompetrol.ro` | — | — | — | active |
 | `senat.ro` | [policy](https://www.senat.ro/juridic.aspx) | — | — | active |
 | `sezamo.ro` | — | — | — | active |

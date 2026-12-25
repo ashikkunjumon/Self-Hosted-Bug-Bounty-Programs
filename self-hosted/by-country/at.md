@@ -1,6 +1,6 @@
 # Self-hosted programs — AT
 
-179 programs.
+180 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@
 | `chipkarte.at` | — | — | — | active |
 | `cookidoo.at` | — | — | — | active |
 | `creditreform.at` | — | — | — | active |
+| `daikin.at` | [policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html) | — | — | active |
 | `decathlon.at` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dm-drogeriemarkt.at` | — | — | — | active |
 | `dm.at` | — | — | — | active |
@@ -71,7 +72,7 @@
 | `hall-in-tirol.at` | — | — | — | active |
 | `hargassner.at` | [policy](https://www.hargassner.com/at-de/agb/) | — | — | active |
 | `hearthis.at` | — | — | — | active |
-| `henkel.at` | — | — | — | active |
+| `henkel.at` | — | — | — | retired |
 | `heute.at` | — | — | — | active |
 | `hornbach.at` | — | — | — | active |
 | `hot.at` | — | — | — | active |

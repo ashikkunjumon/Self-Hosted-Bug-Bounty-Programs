@@ -58,7 +58,7 @@
 | `gourl.es` | — | — | — | active |
 | `grupo-bosch.es` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `habitissimo.es` | — | — | — | retired |
-| `henkel.es` | — | — | — | active |
+| `henkel.es` | — | — | — | retired |
 | `holidu.es` | — | monetary | — | active |
 | `homeaway.es` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | — | — | active |
 | `hotfrog.es` | — | — | — | retired |
