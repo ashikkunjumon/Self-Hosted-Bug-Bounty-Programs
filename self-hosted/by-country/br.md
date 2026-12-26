@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-122 programs.
+124 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -79,6 +79,7 @@
 | `msnoticias.com.br` | — | — | — | expired |
 | `mst.org.br` | — | — | — | expired |
 | `natalluzdegramado.com.br` | — | — | — | active |
+| `negociossc.com.br` | — | — | — | active |
 | `neon.com.br` | — | — | — | expired |
 | `netmundial.br` | — | — | — | active |
 | `nivea.com.br` | [policy](https://soc.beiersdorf.com/disclosurepolicy.html) | — | yes | active |
@@ -99,6 +100,7 @@
 | `psol50.org.br` | — | — | — | active |
 | `reclameaqui.com.br` | [policy](https://storage.googleapis.com/whitehat-policy/reclameaqui-whitehat-policy.pdf) | monetary | — | active |
 | `registro.br` | — | — | — | active |
+| `renault.com.br` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `saboresdemarise.com.br` | — | — | — | retired |
 | `saocarlosagora.com.br` | — | — | — | active |
 | `seoservices.com.br` | — | — | — | active |

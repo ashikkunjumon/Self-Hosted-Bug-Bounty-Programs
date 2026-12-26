@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-91 programs.
+92 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `ancpi.ro` | — | — | — | active |
 | `antena3.ro` | — | recognition | — | active |
 | `antipa.ro` | — | — | — | active |
+| `artline.ro` | — | — | — | expired |
 | `avp.ro` | — | — | — | active |
 | `bb-shop.ro` | — | recognition | — | active |
 | `bosch.ro` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |

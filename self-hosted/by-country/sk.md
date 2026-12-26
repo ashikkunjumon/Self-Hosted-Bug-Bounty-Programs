@@ -53,7 +53,7 @@
 | `vlastnatvorba.sk` | — | — | — | active |
 | `webareal.sk` | — | — | — | active |
 | `websupport.sk` | [policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) | — | — | active |
-| `worki.sk` | — | — | — | expired |
+| `worki.sk` | — | — | — | retired |
 | `wz.sk` | — | — | — | retired |
 | `zonercloud.sk` | — | — | — | expired |
 | `zsdis.sk` | — | — | — | active |

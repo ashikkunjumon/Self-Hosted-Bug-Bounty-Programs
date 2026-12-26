@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-542 programs.
+543 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -120,7 +120,7 @@
 | `desy.de` | — | monetary | — | active |
 | `deutsche-alzheimer.de` | — | — | — | active |
 | `deutsche-bank.de` | — | — | — | active |
-| `deutsche-rentenversicherung.de` | — | — | — | active |
+| `deutsche-rentenversicherung.de` | — | — | — | retired |
 | `deutsche-wirtschafts-nachrichten.de` | — | — | — | active |
 | `dfb.de` | [policy](https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung) | recognition | — | active |
 | `dfg.de` | — | — | — | active |
@@ -371,6 +371,7 @@
 | `poppen.de` | — | — | — | active |
 | `porsche.de` | [policy](https://www.porsche.com/international/information-security/) | — | — | active |
 | `postbank.de` | — | — | — | active |
+| `qucosa.de` | — | — | — | active |
 | `queer.de` | — | — | — | active |
 | `ragsuite.de` | [policy](https://ragsuite.de/sicherheitsluecke-melden/) | monetary | yes | active |
 | `ravensburg.de` | [policy](https://www.ravensburg.de/rv/security-policy.php) | monetary | yes | active |
@@ -482,7 +483,7 @@
 | `uni-duisburg-essen.de` | — | recognition | — | active |
 | `uni-erlangen.de` | — | — | — | active |
 | `uni-frankfurt.de` | — | — | — | active |
-| `uni-freiburg.de` | — | — | — | active |
+| `uni-freiburg.de` | — | — | — | retired |
 | `uni-greifswald.de` | — | — | — | active |
 | `uni-hannover.de` | — | — | — | active |
 | `uni-jena.de` | — | — | — | active |

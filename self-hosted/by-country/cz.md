@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-419 programs.
+420 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -315,6 +315,7 @@
 | `recenzer.cz` | — | — | — | active |
 | `regzone.cz` | — | — | — | expired |
 | `reichard.cz` | — | — | — | active |
+| `renault.cz` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `reservanto.cz` | — | — | — | active |
 | `rigad.cz` | — | — | — | active |
 | `rlp.cz` | — | — | — | active |

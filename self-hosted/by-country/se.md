@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-599 programs.
+600 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -112,6 +112,7 @@
 | `ellevio.se` | — | — | — | expired |
 | `elon.se` | — | — | — | active |
 | `elpriskollen.se` | — | — | — | active |
+| `elsakerhetsverket.se` | — | — | — | active |
 | `energiochklimatradgivningen.se` | — | — | — | active |
 | `enkoping.se` | — | — | — | active |
 | `eon.se` | — | — | — | active |

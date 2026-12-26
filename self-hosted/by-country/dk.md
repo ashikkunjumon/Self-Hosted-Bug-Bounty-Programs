@@ -99,7 +99,7 @@
 | `jv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
 | `kilroy.dk` | — | — | — | retired |
 | `kk.dk` | — | — | — | active |
-| `kobenhavnliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
+| `kobenhavnliv.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | retired |
 | `komplett.dk` | — | — | — | expired |
 | `landbobanken.dk` | — | — | — | active |
 | `lex.dk` | — | — | — | expired |
@@ -120,7 +120,7 @@
 | `notino.dk` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `nykredit.dk` | — | monetary | — | active |
 | `odense.dk` | — | — | — | retired |
-| `optagelse.dk` | — | — | — | active |
+| `optagelse.dk` | — | — | — | retired |
 | `ouh.dk` | — | — | — | active |
 | `pegani.dk` | — | — | — | active |
 | `permin.dk` | — | — | — | active |
@@ -171,7 +171,7 @@
 | `trustpilot.dk` | — | — | — | active |
 | `tryg.dk` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | active |
 | `tv2.dk` | [policy](https://omtv2.tv2.dk/media/126365/tv_2_responsible_disclosure.pdf) | — | — | active |
-| `uddannelsesstatistik.dk` | — | — | — | active |
+| `uddannelsesstatistik.dk` | — | — | — | retired |
 | `udeoghjemme.dk` | — | — | — | expired |
 | `ugeavisen.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `vafo.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |

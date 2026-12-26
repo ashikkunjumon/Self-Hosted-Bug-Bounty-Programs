@@ -71,7 +71,7 @@
 | `chuv.ch` | — | — | — | active |
 | `ckw.ch` | — | — | — | active |
 | `cloudscale.ch` | — | — | — | active |
-| `cocobaden.ch` | — | — | — | active |
+| `cocobaden.ch` | — | — | — | retired |
 | `concordia.ch` | — | — | — | active |
 | `crans-montana.ch` | [policy](https://www.crans-montana.ch/securitypolicy) | — | yes | active |
 | `css.ch` | — | — | — | active |
@@ -149,7 +149,7 @@
 | `glueckskette.ch` | — | — | — | active |
 | `gmx.ch` | [policy](https://bugbounty.gmx.net) | monetary | — | active |
 | `gomibo.ch` | [policy](https://www.gomibo.ch/de/kundenservice/ueber-gomibo/sicherheitunddatenschutz) | — | — | active |
-| `grandcasinobaden.ch` | — | — | — | active |
+| `grandcasinobaden.ch` | — | — | — | retired |
 | `grande-dixence.ch` | — | — | — | active |
 | `green.ch` | [policy](https://www.green.ch/fileadmin/user_upload/Rechtliches/security/18_2024-10_Policy_External_Penetration_Testing-PUBLIC.pdf) | monetary | — | active |
 | `grenchen.ch` | — | — | — | active |
@@ -175,7 +175,7 @@
 | `hotelleriesuisse.ch` | — | — | — | active |
 | `hotelplan.ch` | — | — | — | expired |
 | `houzy.ch` | — | — | — | retired |
-| `hslu.ch` | — | — | — | active |
+| `hslu.ch` | — | — | — | retired |
 | `i-web.ch` | [policy](https://github.com/swisscom/bugbounty) | monetary | — | active |
 | `iconomix.ch` | — | — | — | retired |
 | `idsia.ch` | — | — | — | active |
@@ -365,7 +365,7 @@
 | `stadt-solothurn.ch` | — | — | — | active |
 | `stadt-zuerich.ch` | — | — | — | active |
 | `stadtaffoltern.ch` | — | — | — | active |
-| `stadtcasinobaden.ch` | — | — | — | active |
+| `stadtcasinobaden.ch` | — | — | — | retired |
 | `stadtluzern.ch` | — | — | — | active |
 | `stadtwil.ch` | [policy](https://www.seantis.ch/security) | recognition | yes | active |
 | `stadtzug.ch` | — | — | — | active |

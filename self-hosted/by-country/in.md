@@ -38,7 +38,7 @@
 | `mdcomputers.in` | — | — | — | active |
 | `michaelpage.co.in` | — | — | — | expired |
 | `michelin.in` | — | — | — | active |
-| `mirchi.in` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
+| `mirchi.in` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | retired |
 | `nadiazillaparishad.in` | — | — | — | active |
 | `newaymsw.in` | [policy](https://www.agitex.africa.com/chinh-sach-bao-mat/) | — | — | retired |
 | `nixi.in` | — | — | — | active |

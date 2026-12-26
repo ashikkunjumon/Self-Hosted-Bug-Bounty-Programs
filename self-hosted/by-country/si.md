@@ -1,6 +1,6 @@
 # Self-hosted programs — SI
 
-22 programs.
+23 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -24,5 +24,6 @@
 | `primorske.si` | [policy](https://primorske.si/izjava-o-zasebnosti/) | — | — | active |
 | `rechazo.si` | [policy](https://rechazo.si/legal/security) | monetary | yes | active |
 | `register.si` | [policy](https://www.register.si/en/responsible-disclosure-policy/) | monetary | — | active |
+| `sourcex.si` | [policy](https://sourcex.si/trust#vulnerability-disclosure) | monetary | — | active |
 | `tax-fin-lex.si` | [policy](https://www.tax-fin-lex.si/Home/Vsebina?id=PogojUporabe) | — | — | active |
 | `varninainternetu.si` | — | — | — | expired |

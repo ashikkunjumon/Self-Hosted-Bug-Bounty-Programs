@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-548 programs.
+551 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | `1limburg.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `3fm.nl` | — | recognition | — | active |
 | `4daagse.nl` | — | — | — | active |
+| `aanmelder.nl` | [policy](https://www.aanmelder.nl/en/security-policy/) | — | — | active |
 | `abu.nl` | — | — | — | expired |
 | `achmea.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `acm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -23,6 +24,7 @@
 | `airmiles.nl` | [policy](https://www.airmiles.nl/responsible-disclosure) | — | — | active |
 | `aivd.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `ajax.nl` | — | — | — | active |
+| `alkmaar.nl` | [policy](https://www.alkmaar.nl/responsible-disclosure/) | — | yes | active |
 | `allardpierson.nl` | — | — | — | active |
 | `allesoverhetgebit.nl` | — | — | — | active |
 | `allesoversport.nl` | — | — | — | expired |
@@ -486,6 +488,7 @@
 | `trustedshops.nl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
 | `tudelft.nl` | [policy](https://www.tudelft.nl/responsible-disclosure-van-kwetsbaarheden) | monetary | yes | active |
 | `tue.nl` | [policy](https://assets.w3.tue.nl/w/fileadmin/content/universiteit/diensten/IMS/RFC2350_1.10.pdf) | monetary | — | active |
+| `tui.nl` | [policy](https://vdp.tui.com/p/Policy) | — | — | expired |
 | `tvblik.nl` | — | monetary | — | active |
 | `tweedekamer.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `umcutrecht.nl` | [policy](https://z-cert.nl/cvd-melden/) | recognition | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-334 programs.
+335 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@
 | `4gamers.be` | — | — | — | retired |
 | `8530cloud.be` | [policy](https://8530cloud.be/security-responsible-disclosure/) | — | — | active |
 | `aalter.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `aanbieders.be` | [policy](https://www.aanbieders.be/privacyverklaring) | — | — | active |
+| `aanbieders.be` | [policy](https://www.aanbieders.be/privacyverklaring) | — | — | retired |
 | `aarschot.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `aboutyou.be` | — | monetary | — | active |
 | `advocaat-zedenfeiten.be` | — | — | — | active |
@@ -268,6 +268,7 @@
 | `spacepage.be` | — | — | — | active |
 | `sporza.be` | [policy](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) | recognition | — | active |
 | `spreadshirt.be` | — | — | — | retired |
+| `stamhoofd.be` | — | — | — | active |
 | `starcasino.be` | — | — | — | active |
 | `starcasinosport.be` | — | — | — | active |
 | `stavelot.be` | — | — | — | active |

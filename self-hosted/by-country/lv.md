@@ -1,6 +1,6 @@
 # Self-hosted programs — LV
 
-25 programs.
+26 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -28,4 +28,5 @@
 | `slots.lv` | [policy](https://slots.lv/bug-bounty) | monetary | — | active |
 | `swedbank.lv` | [policy](https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html) | — | — | active |
 | `tele2.lv` | — | — | — | active |
+| `viss.lv` | — | — | — | active |
 | `yandex.lv` | [policy](https://ya.cc/t/1cSZixjB3gkSva) | monetary | — | active |
