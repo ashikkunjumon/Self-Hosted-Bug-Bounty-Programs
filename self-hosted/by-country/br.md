@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-124 programs.
+125 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -102,6 +102,7 @@
 | `registro.br` | — | — | — | active |
 | `renault.com.br` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `saboresdemarise.com.br` | — | — | — | retired |
+| `saint-gobain.com.br` | — | — | — | active |
 | `saocarlosagora.com.br` | — | — | — | active |
 | `seoservices.com.br` | — | — | — | active |
 | `servaco.com.br` | — | — | — | active |

@@ -100,7 +100,7 @@
 | `laas.fr` | — | — | — | expired |
 | `labanquepostale.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `lafabriquedunet.fr` | — | — | — | active |
-| `lafranceinsoumise.fr` | — | — | — | expired |
+| `lafranceinsoumise.fr` | — | — | — | retired |
 | `lancome.fr` | — | recognition | — | active |
 | `lannuaire.service-public.gouv.fr` | — | — | — | active |
 | `laposte.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |

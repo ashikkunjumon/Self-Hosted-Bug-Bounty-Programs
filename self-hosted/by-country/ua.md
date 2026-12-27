@@ -1,11 +1,12 @@
 # Self-hosted programs — UA
 
-66 programs.
+67 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `agro-center.com.ua` | — | — | — | active |
 | `arma.gov.ua` | — | — | — | active |
+| `arsenal-ic.ua` | — | — | — | active |
 | `autoline.com.ua` | — | — | — | active |
 | `autolux.ua` | — | — | — | retired |
 | `avrora.ua` | [policy](https://avrora.ua/vulnerability-disclosure-policy.html) | — | — | retired |

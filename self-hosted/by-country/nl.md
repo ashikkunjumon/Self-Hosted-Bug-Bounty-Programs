@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-551 programs.
+554 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@
 | `airmiles.nl` | [policy](https://www.airmiles.nl/responsible-disclosure) | — | — | active |
 | `aivd.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `ajax.nl` | — | — | — | active |
+| `alcoholinfo.nl` | [policy](https://www.trimbos.nl/over-deze-website/responsible-disclosure/) | — | — | active |
 | `alkmaar.nl` | [policy](https://www.alkmaar.nl/responsible-disclosure/) | — | yes | active |
 | `allardpierson.nl` | — | — | — | active |
 | `allesoverhetgebit.nl` | — | — | — | active |
@@ -185,6 +186,7 @@
 | `gaiazoo.nl` | — | — | — | active |
 | `gardenersworldmagazine.nl` | — | — | — | active |
 | `gasunie.nl` | [policy](https://www.gasunie.nl/en/responsible-disclosure) | monetary | yes | active |
+| `gazelle.nl` | [policy](https://pon.com/en/responsible-disclosures/) | — | yes | active |
 | `gelderland.nl` | — | — | — | active |
 | `gemeentemaastricht.nl` | [policy](https://cert-gm.net/policy.md) | monetary | yes | active |
 | `genealogieonline.nl` | [policy](https://genealogie.coret.org/en/beleid/responsible_disclosure.php) | recognition | — | active |
@@ -386,6 +388,7 @@
 | `oost.nl` | — | — | — | active |
 | `openluchtmuseum.nl` | — | — | — | active |
 | `openovergokken.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | swag | — | retired |
+| `opgevenisgeenoptie.nl` | — | — | — | active |
 | `oranjefonds.nl` | — | — | — | active |
 | `oudersvannu.nl` | — | monetary | — | active |
 | `overheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |

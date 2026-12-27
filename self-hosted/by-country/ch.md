@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-466 programs.
+467 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@
 | `abuse.ch` | — | — | — | active |
 | `adfinis-sygroup.ch` | — | — | — | retired |
 | `adliswil.ch` | — | — | — | active |
-| `aeis.ch` | — | — | — | active |
+| `aeis.ch` | — | — | — | retired |
 | `ajour.ch` | — | — | — | active |
 | `allianceswisspass.ch` | — | recognition | — | active |
 | `alltron.ch` | — | — | — | active |
@@ -39,7 +39,7 @@
 | `bauhaus.ch` | — | — | — | active |
 | `bdo.ch` | — | — | — | active |
 | `be.ch` | [policy](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-/rahmenbedingungen-und-regeln--cvd-.html) | — | — | active |
-| `bekb.ch` | — | — | — | active |
+| `bekb.ch` | — | — | — | retired |
 | `bern.ch` | — | — | — | active |
 | `bernmobil.ch` | — | — | — | active |
 | `bfh.ch` | [policy](https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/) | — | — | active |
@@ -274,6 +274,7 @@
 | `notino.ch` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `nw.ch` | — | — | — | active |
 | `nyon.ch` | — | — | — | active |
+| `objectif-securite.ch` | — | — | — | active |
 | `olma-messen.ch` | — | — | — | active |
 | `olten.ch` | — | — | — | active |
 | `oneplus.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |

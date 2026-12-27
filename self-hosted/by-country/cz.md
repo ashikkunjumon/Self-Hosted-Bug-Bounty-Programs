@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-420 programs.
+421 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -344,6 +344,7 @@
 | `sklik.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `slevomat.cz` | — | — | — | active |
 | `slunecnice.cz` | — | — | — | active |
+| `snowboardel.cz` | [policy](https://www.snowboardel.cz/security-policy/) | monetary | yes | active |
 | `spa.cz` | — | — | — | active |
 | `sport.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `spravazeleznic.cz` | — | — | — | retired |
