@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-543 programs.
+544 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@
 | `bochum.de` | — | — | — | active |
 | `boerse.de` | — | — | — | active |
 | `bosch.de` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
+| `boys-day.de` | — | — | — | active |
 | `brandenburg.de` | — | — | — | active |
 | `braunschweig.de` | — | — | — | active |
 | `braunschweiger-zeitung.de` | — | — | — | active |
@@ -82,7 +83,7 @@
 | `bundespolizei.de` | — | — | — | expired |
 | `bundesregierung.de` | — | — | — | active |
 | `bundestag.de` | — | — | — | active |
-| `bundeswehr.de` | [policy](https://www.bundeswehr.de/de/security-policy) | recognition | — | active |
+| `bundeswehr.de` | [policy](https://www.bundeswehr.de/de/security-policy) | recognition | — | retired |
 | `bundeswehrkarriere.de` | — | — | — | active |
 | `capterra.com.de` | — | — | — | active |
 | `caritas-international.de` | [policy](https://www2.carinet.de/security-policy) | — | — | active |
@@ -95,7 +96,7 @@
 | `charite.de` | — | — | — | active |
 | `cherry.de` | — | — | — | active |
 | `codecentric.de` | — | — | — | active |
-| `comdirect.de` | [policy](https://www.commerzbank.com/security-policy.html) | recognition | — | active |
+| `comdirect.de` | [policy](https://www.commerzbank.com/security-policy.html) | recognition | — | retired |
 | `commerzbank.de` | [policy](https://www.commerzbank.de/konzern/sec/security-policy.html) | recognition | — | retired |
 | `computerbase.de` | — | — | — | active |
 | `creditreform.de` | — | — | — | active |
@@ -120,7 +121,7 @@
 | `desy.de` | — | monetary | — | active |
 | `deutsche-alzheimer.de` | — | — | — | active |
 | `deutsche-bank.de` | — | — | — | active |
-| `deutsche-rentenversicherung.de` | — | — | — | retired |
+| `deutsche-rentenversicherung.de` | — | — | — | active |
 | `deutsche-wirtschafts-nachrichten.de` | — | — | — | active |
 | `dfb.de` | [policy](https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung) | recognition | — | active |
 | `dfg.de` | — | — | — | active |

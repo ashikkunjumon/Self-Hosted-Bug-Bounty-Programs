@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-665 programs.
+666 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -154,6 +154,7 @@
 | `danaepp.com` | [policy](https://danaepp.com/the-security-researchers-guide-to-reporting-vulnerabilities-to-vendors) | monetary | yes | retired |
 | `databricks.com` | [policy](https://www.databricks.com/trust) | — | — | active |
 | `de.linkedin.com` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
+| `de.wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `dealabs.com` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `deere.com` | [policy](https://www.deere.com/en-us/our-company/digital-security/responsible-disclosure-policy) | — | — | retired |
 | `deezer.com` | [policy](https://yeswehack.com/programs/deezer-bug-bounty-program-2019) | monetary | — | expired |

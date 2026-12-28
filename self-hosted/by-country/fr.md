@@ -1,6 +1,6 @@
 # Self-hosted programs — FR
 
-190 programs.
+191 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -120,6 +120,7 @@
 | `maisondelaradio.fr` | — | — | — | expired |
 | `marseille.fr` | — | recognition | — | retired |
 | `matmut.fr` | — | — | — | expired |
+| `mediametrie.fr` | [policy](https://www.mediametrie.fr/securite/divulgation-vulnerabilites) | — | — | active |
 | `melenchon.fr` | — | — | — | retired |
 | `metro.fr` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `michaelpage.fr` | — | — | — | expired |

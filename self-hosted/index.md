@@ -1,20 +1,20 @@
 # Self-hosted programs
 
-9,032 programs across 62 countries.
+9,054 programs across 62 countries.
 
 | Country | Programs |
 |---|---|
-| [GLOBAL](by-country/global.md) | 3,722 |
-| [SE](by-country/se.md) | 600 |
-| [NL](by-country/nl.md) | 554 |
-| [DE](by-country/de.md) | 543 |
-| [CH](by-country/ch.md) | 467 |
+| [GLOBAL](by-country/global.md) | 3,730 |
+| [SE](by-country/se.md) | 602 |
+| [NL](by-country/nl.md) | 560 |
+| [DE](by-country/de.md) | 544 |
+| [CH](by-country/ch.md) | 468 |
 | [CZ](by-country/cz.md) | 421 |
 | [BE](by-country/be.md) | 335 |
 | [NO](by-country/no.md) | 249 |
-| [PL](by-country/pl.md) | 200 |
-| [FR](by-country/fr.md) | 190 |
-| [AT](by-country/at.md) | 180 |
+| [PL](by-country/pl.md) | 201 |
+| [FR](by-country/fr.md) | 191 |
+| [AT](by-country/at.md) | 181 |
 | [DK](by-country/dk.md) | 178 |
 | [FI](by-country/fi.md) | 148 |
 | [BR](by-country/br.md) | 125 |
@@ -30,7 +30,7 @@
 | [PT](by-country/pt.md) | 50 |
 | [RU](by-country/ru.md) | 47 |
 | [TR](by-country/tr.md) | 42 |
-| [EE](by-country/ee.md) | 38 |
+| [EE](by-country/ee.md) | 39 |
 | [GR](by-country/gr.md) | 36 |
 | [LV](by-country/lv.md) | 26 |
 | [JP](by-country/jp.md) | 23 |

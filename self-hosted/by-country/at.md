@@ -1,6 +1,6 @@
 # Self-hosted programs — AT
 
-180 programs.
+181 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | `hearthis.at` | — | — | — | active |
 | `henkel.at` | — | — | — | retired |
 | `heute.at` | — | — | — | active |
+| `hochschule-burgenland.at` | — | — | — | active |
 | `hornbach.at` | — | — | — | active |
 | `hot.at` | — | — | — | active |
 | `htu.at` | — | — | — | active |

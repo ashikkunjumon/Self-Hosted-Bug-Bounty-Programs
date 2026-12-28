@@ -25,7 +25,7 @@
 | `capterra.es` | — | — | — | active |
 | `carrefour.es` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casaasia.es` | [policy](https://casaasia.cat/politica-de-privacidad/) | — | — | expired |
-| `catalunyapress.es` | — | — | — | active |
+| `catalunyapress.es` | — | — | — | retired |
 | `channelpartner.es` | — | recognition | — | active |
 | `coface.es` | — | — | — | active |
 | `computing.es` | — | recognition | — | active |

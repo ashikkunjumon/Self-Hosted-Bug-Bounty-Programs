@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-554 programs.
+560 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -180,6 +180,7 @@
 | `fmo.nl` | — | — | — | active |
 | `fok.nl` | — | — | — | active |
 | `fontys.nl` | [policy](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) | monetary | yes | retired |
+| `freedom.nl` | [policy](https://freedom.nl/coordinated-vulnerability-disclosure) | recognition | yes | expired |
 | `friesland.nl` | — | — | — | active |
 | `ftm.nl` | — | — | — | expired |
 | `funx.nl` | — | recognition | — | active |
@@ -314,6 +315,7 @@
 | `mmc.nl` | [policy](https://www.mmc.nl/privacy/) | — | — | active |
 | `molendatabase.nl` | — | — | — | active |
 | `mooiedomeinnaam.nl` | — | — | — | expired |
+| `motivaction.nl` | [policy](https://xs.motivaction.nl/images/kwetsbaarheidMelden.asp) | — | — | active |
 | `movisie.nl` | — | — | — | active |
 | `mr-online.nl` | — | — | — | active |
 | `mumc.nl` | — | — | — | active |
@@ -382,6 +384,7 @@
 | `onderwijsinspectie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `onderzoeksraad.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `oneworld.nl` | — | — | — | active |
+| `onlineagenda.nl` | — | — | — | active |
 | `onlinebibliotheek.nl` | — | — | — | expired |
 | `onlinecasinoground.nl` | — | — | — | expired |
 | `onvz.nl` | [policy](https://www.onvz.nl/veiligheid) | — | — | active |
@@ -392,8 +395,9 @@
 | `oranjefonds.nl` | — | — | — | active |
 | `oudersvannu.nl` | — | monetary | — | active |
 | `overheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
+| `overijssel.nl` | [policy](https://www.overijssel.nl/over-overijssel/informatiebeveiliging/) | — | — | active |
 | `paleisamsterdam.nl` | — | — | — | expired |
-| `parktheater.nl` | — | — | — | retired |
+| `parktheater.nl` | — | — | — | active |
 | `partijvoordedieren.nl` | [policy](https://www.partijvoordedieren.nl/responsible-disclosure) | — | — | expired |
 | `patientenfederatie.nl` | — | — | — | active |
 | `pay.nl` | [policy](https://www.pay.nl/en/responsible-disclosure) | monetary | — | retired |
@@ -471,6 +475,7 @@
 | `stagemarkt.nl` | [policy](https://www.s-bb.nl/contact/responsible-disclosure-policy/) | monetary | — | retired |
 | `stimuleringsfonds.nl` | — | — | — | active |
 | `studiekeuze123.nl` | — | — | — | expired |
+| `studio040.nl` | — | — | — | active |
 | `studyinholland.nl` | [policy](https://www.nuffic.nl/onderwerpen/over-ons/kwetsbaarheid-melden) | — | yes | active |
 | `sudwestfryslan.nl` | [policy](https://sudwestfryslan.nl/responsible-disclosure/) | swag | — | active |
 | `sunweb.nl` | — | — | — | active |
@@ -522,6 +527,7 @@
 | `vumc.nl` | [policy](https://www.amsterdamumc.org/en/responsible-disclosure.htm) | — | — | active |
 | `vvvzeeland.nl` | [policy](https://www.zeeland.nl/responsible-disclosure) | — | yes | active |
 | `vzinfo.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
+| `wakkerdier.nl` | — | — | — | active |
 | `wandelnet.nl` | — | — | — | active |
 | `waternet.nl` | [policy](https://www.waternet.nl/service-en-contact/help-ons-verbeteren/meld-een-beveiligingsprobleem/) | — | — | active |
 | `webcambabes.nl` | [policy](https://webcambabes.nl/security-policy.html) | recognition | — | expired |

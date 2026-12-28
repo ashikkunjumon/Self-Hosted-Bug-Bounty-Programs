@@ -120,7 +120,7 @@
 | `notino.dk` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `nykredit.dk` | — | monetary | — | active |
 | `odense.dk` | — | — | — | retired |
-| `optagelse.dk` | — | — | — | retired |
+| `optagelse.dk` | — | — | — | active |
 | `ouh.dk` | — | — | — | active |
 | `pegani.dk` | — | — | — | active |
 | `permin.dk` | — | — | — | active |

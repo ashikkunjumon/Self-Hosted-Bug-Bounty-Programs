@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-600 programs.
+602 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -171,6 +171,7 @@
 | `government.se` | — | — | — | active |
 | `grandhotel.se` | — | — | — | active |
 | `granngarden.se` | [policy](https://www.granngarden.se/dataskydd/personuppgiftspolicy) | monetary | — | expired |
+| `grums.se` | — | — | — | active |
 | `guldfynd.se` | [policy](https://www.viskan.com/en-eu/responsible-disclosure/) | — | yes | active |
 | `gymnastik.se` | — | — | — | active |
 | `habo.se` | — | — | — | active |
@@ -249,6 +250,7 @@
 | `kemi.se` | — | — | — | active |
 | `ki.se` | — | — | — | active |
 | `kil.se` | — | — | — | active |
+| `kinda.se` | — | — | — | active |
 | `kiruna.se` | — | — | — | active |
 | `klippan.se` | — | — | — | active |
 | `kmh.se` | — | — | — | active |

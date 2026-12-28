@@ -44,9 +44,9 @@
 | `lebendige-traditionen.ch` | [policy](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd) | recognition | yes | active |
 | `lematin.ch` | [policy](https://bugcrowd.com/twentyminuten) | monetary | — | expired |
 | `lyss.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | active |
-| `mobiliar.ch` | — | — | — | active |
-| `mobiliare.ch` | — | — | — | active |
-| `mobiliere.ch` | — | — | — | active |
+| `mobiliar.ch` | — | — | — | retired |
+| `mobiliare.ch` | — | — | — | retired |
+| `mobiliere.ch` | — | — | — | retired |
 | `momondo.ch` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `naz.ch` | [policy](https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/scope-and-rules.html) | — | — | expired |
 | `onedoc.ch` | — | monetary | — | active |

@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-467 programs.
+468 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -130,6 +130,7 @@
 | `fr.ch` | — | — | — | active |
 | `frauenfeld.ch` | — | — | — | active |
 | `freiburger-nachrichten.ch` | — | — | — | active |
+| `freienbach.ch` | — | — | — | active |
 | `fundraiso.ch` | — | — | — | active |
 | `fust.ch` | [policy](https://www.coop.ch/de/unternehmen/vdp.html) | — | yes | active |
 | `galaxus.ch` | [policy](https://www.galaxus.ch/security) | — | yes | active |
@@ -446,7 +447,7 @@
 | `ville-ge.ch` | — | — | — | active |
 | `ville-geneve.ch` | — | — | — | active |
 | `visana.ch` | — | — | — | active |
-| `viseca.ch` | [policy](https://www.viseca-payment.ch/vulnerability-disclosure) | monetary | yes | active |
+| `viseca.ch` | [policy](https://www.viseca-payment.ch/vulnerability-disclosure) | monetary | yes | retired |
 | `vital-it.ch` | — | — | — | expired |
 | `vs.ch` | [policy](https://vs.ch/vdp) | — | — | active |
 | `vshn.ch` | — | — | — | active |

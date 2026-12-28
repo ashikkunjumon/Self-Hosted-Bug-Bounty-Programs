@@ -1,11 +1,12 @@
 # Self-hosted programs — EE
 
-38 programs.
+39 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `apollokino.ee` | — | — | — | active |
 | `bigbank.ee` | [policy](https://ca.bigbank.eu/security) | — | — | active |
+| `cert.ee` | [policy](https://cert.ee/.well-known/disclosure-policy.html) | — | — | active |
 | `cooppank.ee` | — | — | — | active |
 | `crypt.ee` | [policy](https://github.com/cryptee/web-client/blob/v3/security.md) | recognition | yes | active |
 | `delfi.ee` | — | — | — | active |

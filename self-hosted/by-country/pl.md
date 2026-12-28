@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-200 programs.
+201 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -80,6 +80,7 @@
 | `i-apteka.pl` | — | — | — | active |
 | `i.pl` | — | — | — | expired |
 | `inpost.pl` | [policy](https://vdp.inpost.pl/p/Policy?lang=en-gb) | — | — | active |
+| `insert.com.pl` | — | — | — | active |
 | `intel.pl` | [policy](https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html) | — | — | active |
 | `jakdojade.pl` | — | — | — | active |
 | `jastrzabpost.pl` | — | — | — | active |
