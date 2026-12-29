@@ -1,6 +1,6 @@
 # Self-hosted programs — UA
 
-67 programs.
+68 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | `flashscore.ua` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `fozzyshop.ua` | — | — | — | active |
 | `gas.ua` | — | — | — | active |
+| `gastroli.ua` | — | — | — | active |
 | `grmu.com.ua` | — | — | — | active |
 | `id.gov.ua` | — | — | — | active |
 | `irbis-nbuv.gov.ua` | — | — | — | active |

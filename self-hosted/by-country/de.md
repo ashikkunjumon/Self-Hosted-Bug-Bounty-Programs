@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-544 programs.
+546 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@
 | `aschaffenburg.de` | — | — | — | active |
 | `aubi-plus.de` | — | — | — | active |
 | `augsburg.de` | — | — | — | active |
-| `auswaertiges-amt.de` | — | — | — | retired |
+| `auswaertiges-amt.de` | — | — | — | active |
 | `autobahn.de` | — | — | — | expired |
 | `avocadostore.de` | — | — | — | expired |
 | `awi.de` | — | — | — | active |
@@ -89,6 +89,7 @@
 | `caritas-international.de` | [policy](https://www2.carinet.de/security-policy) | — | — | active |
 | `caritas.de` | [policy](https://www2.carinet.de/security-policy) | — | — | active |
 | `ccc.de` | — | — | — | active |
+| `celle.de` | — | — | — | active |
 | `cert-bund.de` | [policy](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | recognition | — | active |
 | `cewe.de` | — | — | — | active |
 | `chaosdorf.de` | — | — | — | active |
@@ -130,7 +131,7 @@
 | `dhbw-stuttgart.de` | — | — | — | active |
 | `dhbw.de` | — | — | — | active |
 | `dihk.de` | — | — | — | active |
-| `diplo.de` | — | — | — | retired |
+| `diplo.de` | — | — | — | active |
 | `dji.de` | [policy](https://www.intern.dji.de/footer-navigation/datenschutz.html) | — | — | active |
 | `dkb.de` | — | — | — | active |
 | `dkfz.de` | — | — | — | active |
@@ -323,6 +324,7 @@
 | `mittelbayerische.de` | — | — | — | active |
 | `mittwald.de` | — | — | — | active |
 | `mobile.de` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
+| `moenchengladbach.de` | [policy](https://www.moenchengladbach.de/security-policy) | — | — | active |
 | `monde-diplomatique.de` | — | — | — | active |
 | `morgenpost.de` | — | — | — | active |
 | `mtu.de` | [policy](https://www.mtu.de/it-security/) | — | — | active |

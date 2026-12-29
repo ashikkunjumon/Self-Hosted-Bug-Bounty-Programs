@@ -1,6 +1,6 @@
 # Self-hosted programs — FI
 
-148 programs.
+149 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@
 | `figbc.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
 | `finavia.fi` | — | — | — | active |
 | `finhockey.fi` | — | — | — | active |
+| `finna.fi` | — | — | — | active |
 | `finnkino.fi` | [policy](https://www.vista.co/responsible-disclosure-policy) | recognition | — | active |
 | `flashscore.fi` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `forex.fi` | — | — | — | active |

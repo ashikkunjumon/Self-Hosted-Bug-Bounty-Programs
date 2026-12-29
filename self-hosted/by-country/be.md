@@ -9,7 +9,7 @@
 | `4gamers.be` | — | — | — | retired |
 | `8530cloud.be` | [policy](https://8530cloud.be/security-responsible-disclosure/) | — | — | active |
 | `aalter.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `aanbieders.be` | [policy](https://www.aanbieders.be/privacyverklaring) | — | — | retired |
+| `aanbieders.be` | [policy](https://www.aanbieders.be/privacyverklaring) | — | — | active |
 | `aarschot.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `aboutyou.be` | — | monetary | — | active |
 | `advocaat-zedenfeiten.be` | — | — | — | active |

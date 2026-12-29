@@ -39,7 +39,7 @@
 | `bauhaus.ch` | — | — | — | active |
 | `bdo.ch` | — | — | — | active |
 | `be.ch` | [policy](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-/rahmenbedingungen-und-regeln--cvd-.html) | — | — | active |
-| `bekb.ch` | — | — | — | retired |
+| `bekb.ch` | — | — | — | active |
 | `bern.ch` | — | — | — | active |
 | `bernmobil.ch` | — | — | — | active |
 | `bfh.ch` | [policy](https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/) | — | — | active |

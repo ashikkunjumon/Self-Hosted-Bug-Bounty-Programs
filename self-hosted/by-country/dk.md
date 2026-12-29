@@ -169,7 +169,7 @@
 | `tilmeld.dk` | — | — | — | active |
 | `tjm-forsikring.dk` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | active |
 | `trustpilot.dk` | — | — | — | active |
-| `tryg.dk` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | active |
+| `tryg.dk` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | retired |
 | `tv2.dk` | [policy](https://omtv2.tv2.dk/media/126365/tv_2_responsible_disclosure.pdf) | — | — | active |
 | `uddannelsesstatistik.dk` | — | — | — | retired |
 | `udeoghjemme.dk` | — | — | — | expired |

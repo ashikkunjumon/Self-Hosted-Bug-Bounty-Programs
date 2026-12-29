@@ -533,7 +533,7 @@
 | `webcambabes.nl` | [policy](https://webcambabes.nl/security-policy.html) | recognition | — | expired |
 | `webklik.nl` | — | — | — | expired |
 | `webmethod.nl` | [policy](https://github.com/webmethod/coordinated-vulnerability-disclosure) | — | — | retired |
-| `websec.nl` | [policy](https://websec.nl/responsible-disclosure) | — | — | active |
+| `websec.nl` | [policy](https://websec.nl/responsible-disclosure) | — | — | retired |
 | `wefact.nl` | [policy](https://www.wefact.nl/security/) | — | — | expired |
 | `wehkamp.nl` | [policy](https://images.wehkamp.nl/raw/responsible_disclosure_policy_Wehkamp.pdf) | monetary | — | active |
 | `werk.nl` | [policy](https://www.uwv.nl/nl/over-uwv/kwetsbaarheden-melden) | monetary | yes | active |

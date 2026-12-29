@@ -1,6 +1,6 @@
 # Self-hosted programs — NO
 
-249 programs.
+251 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `andoyaspace.no` | [policy](https://andoyaspace.no/responsible-disclosure-policy.txt) | swag | yes | active |
 | `arbeidstilsynet.no` | — | — | — | active |
 | `avinor.no` | [policy](https://om.avinor.no/en/about-us/Avinor-IT-security/) | — | — | active |
+| `baerumkulturhus.no` | — | recognition | — | expired |
 | `bankid.no` | — | recognition | — | active |
 | `barebitcoin.no` | [policy](https://barebitcoin.no/security) | — | yes | active |
 | `barentswatch.no` | — | — | — | active |
@@ -125,6 +126,7 @@
 | `lorealparis.no` | — | recognition | — | active |
 | `lovisenbergsykehus.no` | — | — | — | active |
 | `loydssystems.no` | — | — | — | active |
+| `mailia.no` | — | — | — | active |
 | `mattilsynet.no` | — | — | — | expired |
 | `mdg.no` | — | — | — | active |
 | `met.no` | — | — | — | active |

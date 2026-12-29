@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-125 programs.
+126 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | `marinha.mil.br` | — | — | — | active |
 | `mda.gov.br` | [policy](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/politica-de-seguranca-da-informacao-e-comunicacao-posic) | — | — | active |
 | `meutimao.com.br` | [policy](https://www.meutimao.com.br/politica-de-privacidade) | — | — | active |
+| `meutudo.com.br` | — | — | — | active |
 | `michaelpage.com.br` | — | — | — | expired |
 | `michelin.com.br` | — | — | — | active |
 | `msnoticias.com.br` | — | — | — | expired |

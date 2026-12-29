@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-602 programs.
+604 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -178,6 +178,7 @@
 | `habokommun.se` | — | — | — | active |
 | `hagfors.se` | — | — | — | active |
 | `hallakonsument.se` | — | — | — | expired |
+| `hallon.se` | — | — | — | active |
 | `hallsberg.se` | — | — | — | active |
 | `hallstahammar.se` | — | — | — | active |
 | `halmstad.se` | — | — | — | active |
@@ -489,6 +490,7 @@
 | `sprakochfolkminnen.se` | — | — | — | expired |
 | `spreadshirt.se` | — | — | — | retired |
 | `srat.se` | — | — | — | active |
+| `statenssc.se` | — | — | — | active |
 | `stenungsund.se` | — | — | — | active |
 | `stim.se` | [policy](https://stim.se/security-policy) | — | — | active |
 | `stockholmbusinessregion.se` | — | — | — | active |
