@@ -1,6 +1,6 @@
 # Self-hosted programs — GLOBAL
 
-3,737 programs.
+3,744 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -257,6 +257,7 @@
 | `aveq.info` | [policy](https://aveq.info/vulnerability-disclosure) | recognition | yes | active |
 | `avesnetsec.com` | [policy](https://www.avesnetsec.com/security) | — | — | retired |
 | `avg.com` | — | recognition | — | retired |
+| `aweber.com` | [policy](https://www.aweber.com/responsible-disclosure.htm) | monetary | yes | active |
 | `axagon.eu` | — | — | — | active |
 | `axis-finance.net` | [policy](https://axis-finance.net/divulgation.php) | — | — | active |
 | `axispay.tech` | [policy](https://axispay.tech/legal/disclosure) | recognition | yes | retired |
@@ -299,6 +300,7 @@
 | `beeradvocate.com` | — | — | — | expired |
 | `behindertenrechtskonvention.info` | [policy](https://www.praetor.eu/security-policy/) | — | — | active |
 | `behringer.com` | [policy](https://empowertribe.com/.well-known/security.txt) | recognition | — | active |
+| `beiersdorf.com` | [policy](https://soc.beiersdorf.com/disclosurepolicy.html) | — | yes | active |
 | `belkin.com` | [policy](https://www.belkin.com/security-page.html) | — | — | retired |
 | `bellroy.com` | — | — | — | active |
 | `bendingspoons.com` | — | — | — | active |
@@ -488,6 +490,7 @@
 | `cgi.com` | — | — | — | active |
 | `cgm.com` | [policy](https://www.cgm.com/deu_de/allgemein/cybersecurity-en.html) | — | — | active |
 | `cgsecurity.org` | — | recognition | — | active |
+| `cgtrader.com` | [policy](https://cgtrader.com/.well-known/responsible-disclosure.txt) | — | — | active |
 | `chainalysis.com` | — | — | — | expired |
 | `chainscorelabs.com` | [policy](https://chainscorelabs.com/protocol/zcash/incidents-and-security-advisories/zcash-responsible-disclosure-and-bounty-program) | monetary | — | retired |
 | `chamonix.com` | — | — | — | active |
@@ -496,6 +499,7 @@
 | `chayns.net` | — | — | — | active |
 | `cheaptickets.com` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `checkatrade.com` | — | — | — | active |
+| `checklyhq.com` | [policy](https://www.checklyhq.com/security/) | monetary | — | active |
 | `checkmk.com` | [policy](https://checkmk.com/responsible-disclosure-policy) | monetary | — | active |
 | `checkpoint.com` | [policy](https://www.checkpoint.com/vulnerability-disclosure-policy/) | monetary | — | active |
 | `chemistryviews.org` | — | — | — | active |
@@ -583,6 +587,7 @@
 | `coffeeandbagels.com` | [policy](https://bagelbrands.com/responsible-disclosure/) | — | — | retired |
 | `cogiscan.com` | [policy](https://www.cogiscan.com/cyber-resiliency-act) | — | yes | active |
 | `cognite.com` | [policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy) | monetary | — | active |
+| `coherent.com` | — | — | — | active |
 | `coinex.com` | [policy](https://www.coinex.com/en/service) | — | — | retired |
 | `coinjar.com` | [policy](https://www.coinjar.com/bounty) | monetary | — | retired |
 | `coinkite.com` | [policy](https://coinkite.com/responsible-disclosure) | monetary | — | retired |
@@ -619,7 +624,7 @@
 | `composio.dev` | — | — | — | active |
 | `computerweekly.com` | [policy](https://www.techtarget.com/privacy-policy/) | monetary | — | active |
 | `computing.fnal.gov` | — | — | — | active |
-| `computingforgeeks.com` | — | — | — | active |
+| `computingforgeeks.com` | — | — | — | retired |
 | `concur.com` | — | — | — | expired |
 | `conductstudio.com` | [policy](https://conductstudio.com/legal/security) | — | yes | active |
 | `conduktor.io` | — | — | — | active |
@@ -695,7 +700,7 @@
 | `cside.com` | [policy](https://cside.com/security) | swag | — | active |
 | `cside.dev` | [policy](https://cside.com/security) | swag | — | active |
 | `csx.com` | [policy](https://csx.com/csx-responsible-disclosure-policy) | recognition | — | retired |
-| `ctek.com` | — | — | — | retired |
+| `ctek.com` | — | — | — | active |
 | `ctfd.io` | — | — | — | active |
 | `ctftime.org` | — | — | — | active |
 | `cube.dev` | [policy](https://cube.dev/security) | — | — | active |
@@ -1043,7 +1048,7 @@
 | `eventim-light.com` | — | — | — | active |
 | `eveonline.com` | [policy](https://vdp.fenris.com) | — | yes | active |
 | `ever.eu` | [policy](https://ever.eu/security/Polityka-Zglaszania-Podatnosci-i-Incydentow.pdf) | monetary | — | active |
-| `everflow.io` | [policy](https://www.everflow.io/legal/vulnerability-disclosure) | monetary | yes | active |
+| `everflow.io` | [policy](https://www.everflow.io/legal/vulnerability-disclosure) | swag | yes | active |
 | `everience.com` | [policy](https://www.everience.com/en/cyber-policy/) | — | — | retired |
 | `everllence.com` | [policy](https://www.everllence.com/docs/default-source/cybersecurity/evr_cra_cvd.pdf) | monetary | — | active |
 | `everpuredata.com` | [policy](https://purefla.sh/vulnerabilitydisclosure) | monetary | yes | active |
@@ -1918,6 +1923,7 @@
 | `m-w.com` | — | — | — | active |
 | `m.economictimes.com` | [policy](https://timesinternet.in/responsible-disclosure/policy.html) | — | yes | active |
 | `m.facebook.com` | [policy](https://bugbounty.meta.com/) | monetary | — | active |
+| `m.youtube.com` | [policy](https://g.co/vrp) | — | — | active |
 | `macabacus.com` | — | — | — | retired |
 | `macpaw.com` | [policy](https://macpaw.com/vulnerability-disclosure-policy) | monetary | — | active |
 | `madeformums.com` | [policy](https://www.immediate.co.uk/security-disclosure-policy/) | — | — | expired |
@@ -1933,6 +1939,7 @@
 | `mailersend.com` | [policy](https://www.mailersend.com/legal/responsible-disclosure-program) | monetary | — | retired |
 | `mailinblack.com` | — | — | — | active |
 | `mailrelay.com` | [policy](https://mailrelay.com/en/responsible-disclosure-policy/) | — | yes | active |
+| `mailvelope.com` | [policy](https://github.com/mailvelope/mailvelope/blob/master/SECURITY.md) | — | — | active |
 | `majeure.io` | [policy](https://majeure.io/security-policy) | — | yes | retired |
 | `majorcadailybulletin.com` | — | — | — | active |
 | `makertube.net` | — | — | — | active |
@@ -2976,7 +2983,7 @@
 | `slb.com` | — | — | — | active |
 | `sleephealthjournal.org` | — | — | — | active |
 | `sleeplessbeastie.eu` | — | — | — | expired |
-| `sleepsomno.com` | [policy](https://vynalthai.com/legal/vulnerability-disclosure) | — | — | active |
+| `sleepsomno.com` | [policy](https://vynalthai.com/legal/vulnerability-disclosure) | — | — | retired |
 | `slides.com` | — | — | — | active |
 | `slido.com` | [policy](https://www.slido.com/security) | monetary | — | expired |
 | `slite.com` | [policy](https://slite.slite.page/p/5xhma1SpXL/Bug-Bounty) | monetary | — | active |
@@ -3329,7 +3336,7 @@
 | `trakstar.com` | [policy](https://www.trakstar.com/vulnerability-disclosure-policy/) | monetary | — | retired |
 | `tranco-list.eu` | — | monetary | — | active |
 | `transcend.io` | — | — | — | active |
-| `transfernow.net` | [policy](https://www.transfernow.net/en/contact/security) | monetary | — | active |
+| `transfernow.net` | [policy](https://www.transfernow.net/en/contact/security) | monetary | yes | active |
 | `transilien.com` | — | — | — | active |
 | `transip.eu` | — | — | — | active |
 | `transloadit.com` | [policy](https://transloadit.com/security/) | monetary | — | retired |
@@ -3405,7 +3412,7 @@
 | `ultrakust.com` | [policy](https://www.ultrakust.com/security-policy.html) | — | — | active |
 | `umantis.com` | — | — | — | active |
 | `umbraco.com` | [policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/) | — | — | active |
-| `umg.eu` | [policy](https://uni-goettingen.de/de/document/download/1735dab2dd9867495a264f2f1a9e04fe.pdf/Informationssicherheitsrichtlinie.pdf) | monetary | — | active |
+| `umg.eu` | [policy](https://uni-goettingen.de/de/document/download/1735dab2dd9867495a264f2f1a9e04fe.pdf/Informationssicherheitsrichtlinie.pdf) | — | — | active |
 | `umms.org` | — | — | — | active |
 | `umweltinstitut.org` | — | — | — | active |
 | `un.org` | [policy](https://unite.un.org/en/un-information-security-hall-fame) | recognition | — | retired |

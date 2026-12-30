@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-560 programs.
+561 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -168,7 +168,7 @@
 | `eventim.nl` | — | — | — | active |
 | `expedia.nl` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `fbto.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
-| `fd.nl` | [policy](https://fdmg.nl/content/uploads/2021/06/Responsible_Disclosure.pdf) | — | — | expired |
+| `fd.nl` | [policy](https://fdmg.nl/content/uploads/2021/06/Responsible_Disclosure.pdf) | — | — | active |
 | `ferm-rotterdam.nl` | [policy](https://ferm-zeehavens.nl/) | — | — | retired |
 | `fietsersbond.nl` | [policy](https://level-level.com/responsible-disclosure/) | monetary | yes | expired |
 | `filmfestival.nl` | — | — | — | active |
@@ -304,6 +304,7 @@
 | `marketingfacts.nl` | — | — | — | active |
 | `marktplaats.nl` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
 | `mastodon.nl` | [policy](https://www.procolix.eu/en/abuse) | — | — | active |
+| `mediacourant.nl` | — | — | — | active |
 | `mediawijsheid.nl` | — | — | — | expired |
 | `meldmisdaadanoniem.nl` | — | — | — | active |
 | `mensenrechten.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |

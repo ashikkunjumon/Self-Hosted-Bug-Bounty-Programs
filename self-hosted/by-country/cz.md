@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-421 programs.
+422 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -148,6 +148,7 @@
 | `helfstyn.cz` | — | — | — | active |
 | `helveti.cz` | — | — | — | active |
 | `herni-kupony.cz` | — | — | — | active |
+| `hlidacstatu.cz` | — | — | — | active |
 | `holocaust.cz` | — | — | — | retired |
 | `homecredit.cz` | — | — | — | active |
 | `hornbach.cz` | — | — | — | active |
@@ -325,13 +326,13 @@
 | `rozhlas.cz` | — | — | — | active |
 | `rsts.cz` | — | — | — | active |
 | `sauto.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
-| `sazka-promo.cz` | — | — | — | active |
+| `sazka-promo.cz` | — | — | — | retired |
 | `sazka-recenze.cz` | — | — | — | active |
 | `sazka.cz` | [policy](https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf) | monetary | — | active |
 | `sbazar.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `sblog.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `scorespin.cz` | — | — | — | active |
-| `scorewin.cz` | — | — | — | active |
+| `scorewin.cz` | — | — | — | retired |
 | `search.seznam.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `seduo.cz` | [policy](https://www.almacareer.com/vulnerability-disclosure) | — | yes | active |
 | `seznam.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |

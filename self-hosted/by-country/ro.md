@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-92 programs.
+93 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@
 | `defenseromania.ro` | — | recognition | — | active |
 | `dictie.ro` | — | — | — | active |
 | `dm.ro` | — | — | — | active |
+| `dnsc.ro` | [policy](https://www.dnsc.ro/pagini/CVD) | — | — | active |
 | `doctorulzilei.ro` | [policy](https://doctorulzilei.ro/security-policy) | — | — | active |
 | `ediconnect.ro` | [policy](https://www.ediconnect.ro/contact) | — | — | active |
 | `ejobs.ro` | — | — | — | active |

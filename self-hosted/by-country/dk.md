@@ -1,6 +1,6 @@
 # Self-hosted programs — DK
 
-178 programs.
+179 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@
 | `cochrane.dk` | — | — | — | active |
 | `conferencemanager.dk` | — | — | — | active |
 | `coolstuff.dk` | — | — | — | active |
+| `copenhagen.dk` | — | — | — | active |
 | `cykelpartner.dk` | — | — | — | active |
 | `dagbladet-holstebro-struer.dk` | [policy](https://jfm.dk/sikkerhed) | — | — | active |
 | `danishagro.dk` | — | — | — | active |

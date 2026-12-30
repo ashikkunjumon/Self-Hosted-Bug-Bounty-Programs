@@ -1,6 +1,6 @@
 # Self-hosted programs — IT
 
-82 programs.
+83 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -56,6 +56,7 @@
 | `michelin.it` | — | — | — | active |
 | `miodottore.it` | — | — | — | active |
 | `movieplayer.it` | — | — | — | active |
+| `multiplayer.it` | — | — | — | active |
 | `notino.it` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `openfiber.it` | [policy](https://openfiber.it/responsible-disclosure/) | — | — | active |
 | `pagopa.gov.it` | [policy](https://www.pagopa.gov.it/security.html) | recognition | — | active |

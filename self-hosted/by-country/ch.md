@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-468 programs.
+469 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -451,6 +451,7 @@
 | `vital-it.ch` | — | — | — | expired |
 | `vs.ch` | [policy](https://vs.ch/vdp) | — | — | active |
 | `vshn.ch` | — | — | — | active |
+| `waedenswil.ch` | — | — | — | active |
 | `webador.ch` | — | — | — | active |
 | `wecangroup.ch` | — | — | — | active |
 | `weekend4two.ch` | — | — | — | expired |

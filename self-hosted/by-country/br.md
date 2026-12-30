@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-126 programs.
+127 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@
 | `douradosnews.com.br` | — | — | — | active |
 | `eventim.com.br` | — | — | — | active |
 | `expedia.com.br` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
-| `fabricadeaplicativos.com.br` | — | — | — | active |
+| `fabricadeaplicativos.com.br` | — | — | — | retired |
 | `fiepr.org.br` | — | — | — | active |
 | `flashscore.com.br` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `fnpeti.org.br` | — | — | — | active |
@@ -93,6 +93,7 @@
 | `paraju-vinhos.com.br` | — | — | — | expired |
 | `parajuvinhos.com.br` | — | — | — | active |
 | `pebmed.com.br` | [policy](https://security.afya.com.br) | — | — | active |
+| `pluxee.com.br` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
 | `portaldeprefeitura.com.br` | — | — | — | active |
 | `premierpet.com.br` | [policy](https://premierpet.com.br/privacidade/) | recognition | — | active |
 | `primeirahora.com.br` | — | — | — | retired |

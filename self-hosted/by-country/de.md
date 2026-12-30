@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-546 programs.
+549 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | `billiger.de` | — | — | — | active |
 | `bioenergie-bamberg.de` | [policy](https://g.co/vrp) | — | — | active |
 | `bitcoin.de` | [policy](https://www.bitcoin.de/en/bug-bounty) | monetary | — | retired |
+| `blaek.de` | — | — | — | active |
 | `blogger.de` | — | — | — | active |
 | `blutspende.de` | — | — | — | expired |
 | `bmz.de` | — | — | — | active |
@@ -83,7 +84,7 @@
 | `bundespolizei.de` | — | — | — | expired |
 | `bundesregierung.de` | — | — | — | active |
 | `bundestag.de` | — | — | — | active |
-| `bundeswehr.de` | [policy](https://www.bundeswehr.de/de/security-policy) | recognition | — | retired |
+| `bundeswehr.de` | [policy](https://www.bundeswehr.de/de/security-policy) | recognition | — | active |
 | `bundeswehrkarriere.de` | — | — | — | active |
 | `capterra.com.de` | — | — | — | active |
 | `caritas-international.de` | [policy](https://www2.carinet.de/security-policy) | — | — | active |
@@ -293,6 +294,7 @@
 | `lancom-systems.de` | — | — | — | active |
 | `landesrecht-bw.de` | — | — | — | active |
 | `landeszeitung.de` | — | — | — | active |
+| `landtag-niedersachsen.de` | — | — | — | expired |
 | `landwirtschaft-bw.de` | — | — | — | expired |
 | `lebensmittelklarheit.de` | — | — | — | active |
 | `leipzig.de` | [policy](https://www.leipzig.de/datenschutzerklaerung) | — | — | active |
@@ -531,6 +533,7 @@
 | `waz.de` | — | — | — | active |
 | `web.de` | [policy](https://bugbounty.web.de) | monetary | — | active |
 | `webador.de` | — | — | — | active |
+| `webwiki.de` | — | — | — | active |
 | `welthungerhilfe.de` | — | — | — | active |
 | `wias-berlin.de` | — | — | — | active |
 | `wiesbaden.de` | [policy](https://www.wiesbaden.de/nutzungsbedingungen) | — | — | active |

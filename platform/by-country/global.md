@@ -635,7 +635,7 @@
 | `wealthsimple.com` | [policy](https://hackerone.com/wealthsimple?view_policy=true) | — | — | active |
 | `weaviate.io` | — | recognition | — | expired |
 | `weblate.org` | [policy](https://docs.weblate.org/en/latest/security/issues.html) | — | — | active |
-| `webmd.com` | — | — | — | retired |
+| `webmd.com` | — | — | — | active |
 | `webnode.com` | [policy](https://www.webnode.com/.well-known/security-policy.html) | — | yes | active |
 | `weddingbee.com` | — | — | — | retired |
 | `wellsfargo.com` | [policy](https://www.wellsfargo.com/privacy-security/fraud/responsible-disclosure-program/) | — | yes | retired |

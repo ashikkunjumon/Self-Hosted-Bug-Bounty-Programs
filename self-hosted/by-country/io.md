@@ -30,7 +30,7 @@
 | `docs.elmah.io` | [policy](https://docs.elmah.io/vulnerability-disclosure-program/) | monetary | — | active |
 | `docs.szns.io` | [policy](https://docs.szns.io/smart-contracts/bug-bounty) | monetary | — | retired |
 | `flagon.io` | [policy](https://www.flagon.io/security) | — | yes | retired |
-| `flanks.io` | [policy](https://www.flanks.io/responsible-disclosure) | — | — | active |
+| `flanks.io` | [policy](https://www.flanks.io/responsible-disclosure) | recognition | yes | active |
 | `gitbook.io` | [policy](https://yubit.gitbook.io/yubit/other-help/yubit-bug-bounty-program) | monetary | — | retired |
 | `gitpod.io` | [policy](https://ona.com/docs/ona/security/report) | — | yes | retired |
 | `gladia.io` | [policy](https://www.gladia.io/bug-bounty) | monetary | yes | retired |
