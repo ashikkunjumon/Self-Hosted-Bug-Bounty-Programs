@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-549 programs.
+551 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -145,12 +145,12 @@
 | `donaukurier.de` | — | — | — | active |
 | `dpa.de` | — | — | — | active |
 | `dreamplacesai.de` | [policy](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) | recognition | — | active |
-| `drk-blutspende.de` | — | — | — | active |
+| `drk-blutspende.de` | — | — | — | expired |
 | `dstgb.de` | — | — | — | active |
 | `dwds.de` | — | — | — | active |
 | `eco.de` | — | — | — | expired |
 | `einbeck.de` | — | — | — | active |
-| `ekd.de` | — | — | — | active |
+| `ekd.de` | — | — | — | expired |
 | `ekomi.de` | — | — | — | active |
 | `elektronikpraxis.de` | — | — | — | expired |
 | `eon.de` | — | — | — | active |
@@ -204,7 +204,7 @@
 | `giessen.de` | — | — | — | active |
 | `giga.de` | — | — | — | active |
 | `gira.de` | [policy](https://www.gira.de/cybersecurity/en-cvd-policy) | — | yes | active |
-| `gitslayer.de` | [policy](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) | recognition | — | active |
+| `gitslayer.de` | [policy](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) | recognition | — | retired |
 | `glassdoor.de` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
 | `gmx.de` | [policy](https://bugbounty.gmx.net) | monetary | — | active |
 | `goethe.de` | — | — | — | active |
@@ -313,7 +313,7 @@
 | `mainz.de` | [policy](https://mainz.de/cvd) | recognition | — | active |
 | `marburg.de` | — | — | — | active |
 | `maz-online.de` | — | — | — | active |
-| `mdc-berlin.de` | — | — | — | active |
+| `mdc-berlin.de` | — | — | — | expired |
 | `mdr.de` | [policy](https://www.mdr.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `medatixx.de` | [policy](https://medatixx.de/security-policy) | monetary | yes | active |
 | `medpex.de` | [policy](https://www.medpex.de/ueber-uns/cyber-sicherheit) | — | yes | active |
@@ -397,6 +397,7 @@
 | `rmv.de` | — | — | — | active |
 | `rnd.de` | — | — | — | active |
 | `rootsektor.de` | [policy](https://www.rootsektor.de/schwachstelle-melden/) | recognition | yes | active |
+| `rosenheim.de` | — | — | — | active |
 | `rossmann.de` | — | — | — | active |
 | `rub.de` | — | — | — | active |
 | `ruhr-uni-bochum.de` | — | — | — | active |
@@ -480,6 +481,7 @@
 | `tum.de` | — | — | — | active |
 | `uestra.de` | — | — | — | active |
 | `ulm.de` | — | — | — | retired |
+| `umweltbundesamt.de` | — | — | — | active |
 | `uni-augsburg.de` | [policy](https://www.uni-augsburg.de/datenschutz) | — | — | active |
 | `uni-bamberg.de` | — | — | — | retired |
 | `uni-bonn.de` | — | — | — | active |
@@ -513,13 +515,13 @@
 | `uol.de` | — | — | — | active |
 | `uos.de` | — | — | — | expired |
 | `upb.de` | [policy](https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall) | — | — | expired |
-| `usd.de` | [policy](https://www.usd.de/meldung-bug-oder-schwachstelle/) | — | — | active |
+| `usd.de` | [policy](https://www.usd.de/meldung-bug-oder-schwachstelle/) | — | — | expired |
 | `utb.de` | — | — | — | active |
 | `utopia.de` | — | — | — | retired |
 | `verbraucherzentrale-energieberatung.de` | — | — | — | expired |
 | `verdi.de` | — | — | — | active |
 | `verivox.de` | — | — | — | active |
-| `vogel.de` | — | — | — | active |
+| `vogel.de` | — | — | — | expired |
 | `vogelsbergkreis.de` | [policy](https://www.vogelsbergkreis.de/informationen/sicherheitsluecke-melden/) | — | — | active |
 | `volkswagen.de` | — | — | — | retired |
 | `vonovia.de` | — | — | — | active |

@@ -71,7 +71,7 @@
 | `folkehjelp.no` | [policy](https://folkehjelp.no/security-policy) | recognition | — | active |
 | `forsvaret.no` | — | — | — | active |
 | `forsvarshistoriskmuseum.no` | — | — | — | active |
-| `fortum.no` | — | recognition | — | active |
+| `fortum.no` | — | recognition | — | expired |
 | `fremtind.no` | — | — | — | active |
 | `frende.no` | — | — | — | active |
 | `fretex.no` | — | — | — | active |
@@ -201,11 +201,11 @@
 | `skatteetaten.no` | — | — | — | active |
 | `sml.snl.no` | — | — | — | expired |
 | `snl.no` | — | — | — | expired |
-| `sor.no` | — | — | — | active |
-| `sparebankennorge.no` | — | — | — | active |
+| `sor.no` | — | — | — | expired |
+| `sparebankennorge.no` | — | — | — | expired |
 | `spillespill.no` | — | — | — | active |
 | `spreadshirt.no` | — | — | — | retired |
-| `spv.no` | — | — | — | active |
+| `spv.no` | — | — | — | expired |
 | `ssb.no` | — | — | — | active |
 | `sshf.no` | [policy](https://www.sykehuspartner.no/siteassets/documents/sikkerhet---regionale-bruksvilkar/no-38---responsible-disclosure-policy-engelsk.pdf) | — | — | active |
 | `statkraft.no` | — | — | — | active |

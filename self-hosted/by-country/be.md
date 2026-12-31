@@ -1,6 +1,6 @@
 # Self-hosted programs — BE
 
-335 programs.
+337 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@
 | `capterra.be` | — | — | — | active |
 | `carrefour.be` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casinoking.be` | — | — | — | active |
-| `ccbrugge.be` | — | — | — | retired |
+| `ccbrugge.be` | — | — | — | active |
 | `ccha.be` | — | — | — | retired |
 | `ccsint-niklaas.be` | — | — | — | retired |
 | `century21.be` | — | — | — | active |
@@ -64,7 +64,7 @@
 | `couvin.be` | — | — | — | active |
 | `cu.be` | [policy](https://cu.be/.well-known/security-policy.txt) | — | — | active |
 | `daikin.be` | [policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html) | — | — | active |
-| `dailybits.be` | — | monetary | — | expired |
+| `dailybits.be` | — | monetary | — | active |
 | `davidsfonds.be` | — | — | — | active |
 | `decathlon.be` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dehaan.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -98,7 +98,7 @@
 | `facts.be` | — | — | — | active |
 | `fedustria.be` | — | — | — | expired |
 | `fixpart.be` | — | — | — | active |
-| `flagey.be` | — | — | — | retired |
+| `flagey.be` | — | — | — | active |
 | `flandersexpo.be` | — | — | — | active |
 | `flemalle.be` | — | — | — | active |
 | `flixbus.be` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
@@ -186,6 +186,7 @@
 | `mgslotenmaker.be` | — | — | — | active |
 | `michaelpage.be` | — | — | — | expired |
 | `michelin.be` | — | — | — | active |
+| `miniurl.be` | [policy](https://miniurl.be/conditions.php) | — | — | active |
 | `mondialrelay.be` | [policy](https://vdp.inpost.pl/p/Policy?lang=en-gb) | — | — | active |
 | `morlanwelz.be` | — | — | — | active |
 | `mortsel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -224,7 +225,7 @@
 | `peruwelz.be` | — | — | — | active |
 | `petitesuisse.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
 | `plan.be` | — | — | — | active |
-| `plantentuinmeise.be` | — | — | — | retired |
+| `plantentuinmeise.be` | — | — | — | active |
 | `plopsa.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `plopsaqua.be` | [policy](https://www.plopsa.com/en/responsible-disclosure-policy) | — | — | active |
 | `pluxee.be` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -237,6 +238,7 @@
 | `proxis.be` | — | — | — | expired |
 | `quantix.be` | — | — | — | expired |
 | `raversyde.be` | — | — | — | active |
+| `rebecq.be` | — | — | — | active |
 | `renault.be` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `riemst.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `rixensart.be` | — | — | — | active |

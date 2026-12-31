@@ -70,7 +70,7 @@
 | `loft.com.br` | — | — | — | active |
 | `lojadocapita.com.br` | — | — | — | retired |
 | `loreal-paris.com.br` | — | recognition | — | active |
-| `maringapost.com.br` | — | — | — | active |
+| `maringapost.com.br` | — | — | — | expired |
 | `marinha.mil.br` | — | — | — | active |
 | `mda.gov.br` | [policy](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/politica-de-seguranca-da-informacao-e-comunicacao-posic) | — | — | active |
 | `meutimao.com.br` | [policy](https://www.meutimao.com.br/politica-de-privacidade) | — | — | active |
@@ -100,7 +100,7 @@
 | `printi.com.br` | [policy](https://www.printi.com.br/politicas-de-privacidade/) | monetary | — | active |
 | `profixdigital.com.br` | — | — | — | active |
 | `psol50.org.br` | — | — | — | active |
-| `reclameaqui.com.br` | [policy](https://storage.googleapis.com/whitehat-policy/reclameaqui-whitehat-policy.pdf) | monetary | — | active |
+| `reclameaqui.com.br` | [policy](https://storage.googleapis.com/whitehat-policy/reclameaqui-whitehat-policy.pdf) | monetary | — | expired |
 | `registro.br` | — | — | — | active |
 | `renault.com.br` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `saboresdemarise.com.br` | — | — | — | retired |

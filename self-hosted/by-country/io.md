@@ -1,6 +1,6 @@
 # Self-hosted programs — IO
 
-79 programs.
+78 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -69,7 +69,6 @@
 | `senseon.io` | [policy](https://www.senseon.io/responsible-disclosure-policy) | recognition | yes | active |
 | `siteconnect.io` | [policy](https://siteconnect.io/security-hall-of-fame/) | recognition | — | retired |
 | `smokescreen.io` | [policy](https://www.smokescreen.io/responsible-disclosure-policy/) | monetary | — | retired |
-| `sociality.io` | [policy](https://sociality.io/security) | monetary | — | active |
 | `subimage.io` | [policy](https://www.subimage.io/trust/vulnerability-disclosure) | monetary | yes | active |
 | `synthesia.io` | [policy](https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia) | — | — | retired |
 | `takt.io` | [policy](https://www.takt.io/legal/responsible-disclosure-policy) | — | yes | active |

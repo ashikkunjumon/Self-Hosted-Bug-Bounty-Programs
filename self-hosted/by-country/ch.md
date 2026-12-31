@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-469 programs.
+470 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@
 | `buelach.ch` | — | — | — | active |
 | `burgdorf.ch` | [policy](https://www.talus.ch/de/datenschutz/bug-bounty.php) | — | — | expired |
 | `bvger.ch` | — | — | — | active |
-| `caravan24.ch` | — | — | — | active |
+| `caravan24.ch` | — | — | — | expired |
 | `caritas-regio.ch` | [policy](https://caritas-regio.ch/security-policy) | recognition | — | active |
 | `carouge.ch` | — | — | — | active |
 | `casinobern.ch` | — | — | — | active |
@@ -84,7 +84,7 @@
 | `digicomp.ch` | — | — | — | active |
 | `digitale-gesellschaft.ch` | — | — | — | active |
 | `digitec.ch` | [policy](https://www.digitec.ch/security) | — | yes | active |
-| `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
+| `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | retired |
 | `dnip.ch` | — | — | — | active |
 | `doitgarden.ch` | — | — | — | active |
 | `dq-solutions.ch` | — | — | — | active |
@@ -187,6 +187,7 @@
 | `infoguard.ch` | [policy](https://www.infoguard.ch/en/security-policy) | — | — | active |
 | `insel.ch` | — | — | — | expired |
 | `inselgruppe.ch` | — | — | — | expired |
+| `insideparadeplatz.ch` | — | — | — | active |
 | `interdiscount.ch` | — | monetary | — | active |
 | `ipng.ch` | — | — | — | active |
 | `isb-sib.ch` | — | — | — | expired |

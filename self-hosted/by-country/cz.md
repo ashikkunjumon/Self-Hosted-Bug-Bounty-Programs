@@ -203,7 +203,7 @@
 | `kraj-lbc.cz` | — | — | — | active |
 | `kraloveskoly.cz` | — | — | — | active |
 | `krimi-plzen.cz` | — | — | — | active |
-| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | active |
+| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | retired |
 | `kvaltex.cz` | — | — | — | active |
 | `lacollezione.cz` | — | — | — | active |
 | `laskakit.cz` | — | — | — | active |
@@ -234,7 +234,7 @@
 | `mestokralupy.cz` | — | recognition | — | active |
 | `mestskadivadlaprazska.cz` | — | — | — | active |
 | `metroweb.cz` | — | — | — | active |
-| `mioweb.cz` | — | — | — | active |
+| `mioweb.cz` | — | — | — | expired |
 | `mironet.cz` | — | — | — | expired |
 | `mmr.cz` | — | — | — | active |
 | `mmr.gov.cz` | — | — | — | active |
@@ -419,7 +419,7 @@
 | `zcu.cz` | — | — | — | active |
 | `zdrojak.cz` | [policy](https://www.zdrojak.cz/redakce/podminky-uzivani) | — | — | active |
 | `zelenazeme.cz` | — | — | — | active |
-| `zlataky.cz` | — | — | — | active |
+| `zlataky.cz` | — | — | — | retired |
 | `zlutelazne.cz` | — | — | — | active |
 | `znamost.cz` | — | — | — | active |
 | `znamylekar.cz` | — | — | — | active |

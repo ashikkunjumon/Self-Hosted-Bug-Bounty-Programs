@@ -1,6 +1,6 @@
 # Self-hosted programs — HU
 
-55 programs.
+56 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@
 | `muosz.hu` | — | — | — | retired |
 | `naih.hu` | — | — | — | active |
 | `notino.hu` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
+| `ofa.hu` | — | — | — | active |
 | `omv.hu` | — | — | — | active |
 | `renyi.hu` | — | — | — | active |
 | `riello-ups.hu` | [policy](https://www.riello-ups.com/pages/177-vulnerability-disclosure) | monetary | — | active |

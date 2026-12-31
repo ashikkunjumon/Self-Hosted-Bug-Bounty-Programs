@@ -1,16 +1,17 @@
 # Self-hosted programs — LV
 
-26 programs.
+27 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `airbaltic.lv` | [policy](https://www.airbaltic.com/en/rules-and-regulations/vulnerability-disclosure-policy) | — | — | active |
 | `andelemandele.lv` | — | — | — | active |
 | `apollokino.lv` | — | — | — | active |
+| `atd.lv` | — | — | — | active |
 | `bank.lv` | [policy](https://www.bank.lv/par-mums/noderigi/ievainojamibu-atklasanas-politika) | — | — | expired |
 | `barbora.lv` | — | — | — | active |
 | `bigbank.lv` | [policy](https://ca.bigbank.eu/security) | — | — | active |
-| `bite.lv` | [policy](https://www.bite.lv/lv/informacijas-izpausanas-programma) | monetary | — | active |
+| `bite.lv` | [policy](https://www.bite.lv/lv/informacijas-izpausanas-programma) | monetary | — | expired |
 | `bovada.lv` | [policy](https://bovada.lv/bug-bounty) | monetary | — | active |
 | `cafecasino.lv` | [policy](https://cafecasino.lv/bug-bounty) | monetary | — | active |
 | `cloudhosting.lv` | — | — | — | active |

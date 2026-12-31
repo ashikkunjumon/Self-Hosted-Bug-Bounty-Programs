@@ -39,7 +39,7 @@
 | `dicoruna.es` | — | — | — | active |
 | `doctoralia.es` | — | — | — | active |
 | `easytoys.es` | — | — | — | active |
-| `ecam.es` | — | — | — | active |
+| `ecam.es` | — | — | — | expired |
 | `ekomi.es` | — | — | — | active |
 | `emisora.org.es` | — | — | — | active |
 | `eucerin.es` | [policy](https://soc.beiersdorf.com/disclosurepolicy.html) | — | yes | active |

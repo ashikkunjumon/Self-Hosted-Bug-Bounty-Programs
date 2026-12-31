@@ -122,7 +122,7 @@
 | `debalie.nl` | — | — | — | active |
 | `decathlon.nl` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `decorrespondent.nl` | — | — | — | active |
-| `dedoelen.nl` | — | — | — | retired |
+| `dedoelen.nl` | — | — | — | active |
 | `defensie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `degiro.nl` | [policy](https://www.flatexdegiro.com/security) | — | — | active |
 | `delft.nl` | — | — | — | active |
@@ -458,7 +458,7 @@
 | `scp.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `sgp.nl` | — | — | — | active |
 | `sheerenloo.nl` | [policy](https://www.sheerenloo.nl/over-de-website/coordinated-vulnerability-disclosure) | recognition | — | active |
-| `sidn.nl` | [policy](https://www.sidn.nl/cybersecurity/beveiligingslek-melden) | — | — | active |
+| `sidn.nl` | [policy](https://www.sidn.nl/cybersecurity/beveiligingslek-melden) | — | — | expired |
 | `sitearchief.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `skal.nl` | [policy](https://umbraco.skal.nl/.well-known/Policy) | — | — | active |
 | `slachtofferhulp.nl` | — | — | — | active |

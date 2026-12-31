@@ -7,7 +7,7 @@
 | `auksciausiapavara.lt` | — | — | — | active |
 | `autoaibe.lt` | — | — | — | active |
 | `barbora.lt` | — | — | — | active |
-| `bite.lt` | [policy](https://www.bite.lt/atsakingas-atskleidimas) | monetary | — | active |
+| `bite.lt` | [policy](https://www.bite.lt/atsakingas-atskleidimas) | monetary | — | expired |
 | `delfi.lt` | — | — | — | active |
 | `enefit.lt` | — | — | — | active |
 | `group.lt` | — | — | — | active |

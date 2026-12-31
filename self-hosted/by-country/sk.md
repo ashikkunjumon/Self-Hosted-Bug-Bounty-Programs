@@ -9,7 +9,7 @@
 | `agel.sk` | — | — | — | expired |
 | `ajtaci.sk` | — | — | — | active |
 | `amaterky.sk` | — | — | — | active |
-| `asbis.sk` | — | — | — | active |
+| `asbis.sk` | — | — | — | expired |
 | `astik.sk` | — | — | — | active |
 | `autode.sk` | — | — | — | active |
 | `bart.sk` | — | — | — | active |

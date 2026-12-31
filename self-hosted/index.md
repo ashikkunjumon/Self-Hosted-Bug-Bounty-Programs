@@ -1,18 +1,18 @@
 # Self-hosted programs
 
-9,088 programs across 62 countries.
+9,108 programs across 62 countries.
 
 | Country | Programs |
 |---|---|
-| [GLOBAL](by-country/global.md) | 3,744 |
-| [SE](by-country/se.md) | 604 |
+| [GLOBAL](by-country/global.md) | 3,755 |
+| [SE](by-country/se.md) | 605 |
 | [NL](by-country/nl.md) | 561 |
-| [DE](by-country/de.md) | 549 |
-| [CH](by-country/ch.md) | 469 |
+| [DE](by-country/de.md) | 551 |
+| [CH](by-country/ch.md) | 470 |
 | [CZ](by-country/cz.md) | 422 |
-| [BE](by-country/be.md) | 335 |
+| [BE](by-country/be.md) | 337 |
 | [NO](by-country/no.md) | 251 |
-| [PL](by-country/pl.md) | 201 |
+| [PL](by-country/pl.md) | 202 |
 | [FR](by-country/fr.md) | 191 |
 | [AT](by-country/at.md) | 181 |
 | [DK](by-country/dk.md) | 179 |
@@ -22,17 +22,17 @@
 | [RO](by-country/ro.md) | 93 |
 | [AI](by-country/ai.md) | 87 |
 | [IT](by-country/it.md) | 83 |
-| [IO](by-country/io.md) | 79 |
+| [IO](by-country/io.md) | 78 |
 | [UA](by-country/ua.md) | 68 |
+| [HU](by-country/hu.md) | 56 |
 | [IN](by-country/in.md) | 56 |
-| [HU](by-country/hu.md) | 55 |
 | [SK](by-country/sk.md) | 53 |
 | [PT](by-country/pt.md) | 50 |
 | [RU](by-country/ru.md) | 47 |
-| [TR](by-country/tr.md) | 42 |
+| [TR](by-country/tr.md) | 43 |
 | [EE](by-country/ee.md) | 39 |
 | [GR](by-country/gr.md) | 36 |
-| [LV](by-country/lv.md) | 26 |
+| [LV](by-country/lv.md) | 27 |
 | [JP](by-country/jp.md) | 23 |
 | [SI](by-country/si.md) | 23 |
 | [LT](by-country/lt.md) | 21 |

@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-604 programs.
+605 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -140,14 +140,14 @@
 | `fmi.se` | — | — | — | active |
 | `folkhalsomyndigheten.se` | — | — | — | expired |
 | `folksam.se` | — | — | — | active |
-| `forex.se` | — | — | — | active |
+| `forex.se` | — | — | — | expired |
 | `formas.se` | — | — | — | active |
 | `forsakringskassan.se` | — | — | — | active |
 | `forshaga.se` | — | — | — | active |
 | `forskning.se` | — | — | — | expired |
 | `forsvarsmakten.se` | — | — | — | active |
 | `forte.se` | — | — | — | active |
-| `fortum.se` | — | recognition | — | active |
+| `fortum.se` | — | recognition | — | expired |
 | `fredriksdal.se` | — | — | — | active |
 | `fysioterapeuterna.se` | — | — | — | active |
 | `gallivare.se` | — | — | — | active |
@@ -269,9 +269,9 @@
 | `kristianstad.se` | — | — | — | active |
 | `kristianstadsbladet.se` | — | — | — | active |
 | `krokom.se` | — | — | — | active |
-| `kronofogden.se` | — | — | — | active |
+| `kronofogden.se` | — | — | — | expired |
 | `kt-kuriren.se` | — | — | — | active |
-| `kth.se` | — | — | — | active |
+| `kth.se` | — | — | — | expired |
 | `kumla.se` | — | — | — | active |
 | `kungahuset.se` | — | — | — | active |
 | `kungligaslotten.se` | — | — | — | active |
@@ -344,7 +344,7 @@
 | `mpf.se` | — | — | — | active |
 | `mrjet.se` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `msb.se` | — | — | — | active |
-| `mucf.se` | — | — | — | active |
+| `mucf.se` | — | — | — | expired |
 | `mullsjo.se` | — | — | — | active |
 | `munkedal.se` | — | — | — | active |
 | `na.se` | — | — | — | active |
@@ -548,6 +548,7 @@
 | `transportforetagen.se` | — | — | — | active |
 | `transportstyrelsen.se` | — | — | — | active |
 | `travstugan.se` | [policy](https://travstugan.se/security-policy) | recognition | — | active |
+| `trelleborg.se` | — | — | — | active |
 | `trelleborgsallehanda.se` | — | — | — | active |
 | `tretti.se` | — | — | — | active |
 | `trollhattan.se` | — | — | — | active |

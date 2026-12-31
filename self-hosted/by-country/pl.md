@@ -1,6 +1,6 @@
 # Self-hosted programs — PL
 
-201 programs.
+202 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | `forbes.pl` | — | — | — | active |
 | `fotka.pl` | — | — | — | retired |
 | `fotoblogia.pl` | — | — | — | active |
+| `funduszeeuropejskie.gov.pl` | — | — | — | active |
 | `gadzetomania.pl` | — | — | — | active |
 | `garnier.pl` | — | recognition | — | active |
 | `gazetakrakowska.pl` | — | — | — | expired |

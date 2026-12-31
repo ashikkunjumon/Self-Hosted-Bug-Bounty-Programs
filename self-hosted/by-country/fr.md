@@ -52,7 +52,7 @@
 | `deco.fr` | — | — | — | active |
 | `deliveroo.fr` | — | — | — | active |
 | `devinci.fr` | — | — | — | expired |
-| `dpd.fr` | — | monetary | — | active |
+| `dpd.fr` | — | monetary | — | retired |
 | `ebookers.fr` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `ec-nantes.fr` | — | recognition | — | active |
 | `effinity.fr` | — | — | — | retired |
