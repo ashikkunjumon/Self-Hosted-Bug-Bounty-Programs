@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-470 programs.
+472 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@
 | `aeis.ch` | — | — | — | retired |
 | `ajour.ch` | — | — | — | active |
 | `allianceswisspass.ch` | — | recognition | — | active |
-| `alltron.ch` | — | — | — | active |
+| `alltron.ch` | — | — | — | expired |
 | `alpiq.ch` | — | — | — | active |
 | `americanexpress.ch` | — | — | — | active |
 | `antiphishing.ch` | — | — | — | active |
@@ -30,20 +30,20 @@
 | `atzmaennig.ch` | — | — | — | active |
 | `autoscout24.ch` | — | — | — | active |
 | `axa.ch` | — | — | — | active |
-| `azione.ch` | — | — | — | active |
+| `azione.ch` | — | — | — | expired |
 | `baar.ch` | — | — | — | active |
 | `baden.ch` | — | — | — | active |
 | `badragaz.ch` | — | — | — | active |
-| `baerkarrer.ch` | — | — | — | active |
+| `baerkarrer.ch` | — | — | — | expired |
 | `baselland.ch` | — | — | — | active |
 | `bauhaus.ch` | — | — | — | active |
 | `bdo.ch` | — | — | — | active |
 | `be.ch` | [policy](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-/rahmenbedingungen-und-regeln--cvd-.html) | — | — | active |
 | `bekb.ch` | — | — | — | active |
 | `bern.ch` | — | — | — | active |
-| `bernmobil.ch` | — | — | — | active |
+| `bernmobil.ch` | — | — | — | expired |
 | `bfh.ch` | [policy](https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/) | — | — | active |
-| `biel-bienne.ch` | — | — | — | active |
+| `biel-bienne.ch` | — | — | — | expired |
 | `bissone.ch` | — | — | — | retired |
 | `bitflux.ch` | [policy](https://liip.to/security) | — | yes | active |
 | `bithawk.ch` | — | — | — | active |
@@ -68,7 +68,7 @@
 | `cham.ch` | — | — | — | active |
 | `chateaudeprangins.ch` | — | — | — | active |
 | `chur.ch` | — | — | — | active |
-| `chuv.ch` | — | — | — | active |
+| `chuv.ch` | — | — | — | expired |
 | `ckw.ch` | — | — | — | active |
 | `cloudscale.ch` | — | — | — | active |
 | `cocobaden.ch` | — | — | — | retired |
@@ -78,20 +78,20 @@
 | `cyon.ch` | — | — | — | active |
 | `datenschutzpartner.ch` | — | — | — | active |
 | `decathlon.ch` | [policy](https://vdp.decathlon.net) | — | — | active |
-| `denner.ch` | — | — | — | active |
+| `denner.ch` | — | — | — | expired |
 | `dialogluzern.ch` | — | — | — | expired |
 | `dietikon.ch` | — | — | — | active |
-| `digicomp.ch` | — | — | — | active |
+| `digicomp.ch` | — | — | — | expired |
 | `digitale-gesellschaft.ch` | — | — | — | active |
 | `digitec.ch` | [policy](https://www.digitec.ch/security) | — | yes | active |
-| `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | retired |
+| `digithek.ch` | [policy](https://developer.joomla.org/security.html) | monetary | — | active |
 | `dnip.ch` | — | — | — | active |
 | `doitgarden.ch` | — | — | — | active |
 | `dq-solutions.ch` | — | — | — | active |
 | `drs.ch` | — | — | — | expired |
 | `duebendorf.ch` | — | — | — | active |
 | `ebas.ch` | — | — | — | active |
-| `ebl.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/ebl-bug-bounty) | monetary | — | active |
+| `ebl.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/ebl-bug-bounty) | monetary | — | expired |
 | `ebookers.ch` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
 | `ecole-club.ch` | — | — | — | active |
 | `educa.ch` | — | — | — | active |
@@ -113,9 +113,9 @@
 | `eversports.ch` | — | — | — | active |
 | `ewl-luzern.ch` | — | — | — | active |
 | `ewz.ch` | — | — | — | active |
-| `exlibris.ch` | — | — | — | active |
+| `exlibris.ch` | — | — | — | expired |
 | `expedia.ch` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
-| `expertsuisse.ch` | — | — | — | active |
+| `expertsuisse.ch` | — | — | — | expired |
 | `fc-sion.ch` | — | — | — | active |
 | `ffhs.ch` | [policy](https://www.ffhs.ch/.well-known/vdp.txt) | — | — | active |
 | `financescout24.ch` | — | — | — | active |
@@ -210,7 +210,7 @@
 | `koeniz.ch` | — | — | — | active |
 | `konsumentenschutz.ch` | — | — | — | active |
 | `ksa.ch` | [policy](https://www.ksa.ch/de/allgemeine-seiten/datenschutz) | — | — | active |
-| `ksbl.ch` | — | — | — | active |
+| `ksbl.ch` | — | — | — | expired |
 | `ksgr.ch` | — | — | — | active |
 | `ksw.ch` | — | — | — | active |
 | `kuesnacht.ch` | — | — | — | active |
@@ -236,7 +236,7 @@
 | `luks.ch` | — | recognition | — | active |
 | `lups.ch` | — | — | — | expired |
 | `luzern.ch` | [policy](https://informatik.lu.ch/vdp) | — | yes | active |
-| `m4music.ch` | — | — | — | active |
+| `m4music.ch` | — | — | — | expired |
 | `mahmah.ch` | — | — | — | active |
 | `martigny.ch` | — | — | — | retired |
 | `maschinenmarkt.ch` | — | — | — | expired |
@@ -257,8 +257,9 @@
 | `migrosmuseum.ch` | — | — | — | active |
 | `mobilesport.ch` | — | — | — | active |
 | `moltrust.ch` | [policy](https://moltrust.ch/security/) | recognition | — | active |
+| `montreux.ch` | [policy](https://security.wng.ch/policy.php) | — | — | active |
 | `motoscout24.ch` | — | — | — | active |
-| `mots-croises.ch` | — | — | — | active |
+| `mots-croises.ch` | — | — | — | expired |
 | `mum.ch` | — | — | — | active |
 | `mycloud.ch` | [policy](https://github.com/swisscom/bugbounty) | monetary | — | active |
 | `myscience.ch` | — | — | — | active |
@@ -302,7 +303,7 @@
 | `postauto.ch` | [policy](https://vdp.post.ch/p/Information-Security) | — | — | active |
 | `poste.ch` | [policy](https://vdp.post.ch/p/Information-Security) | — | — | active |
 | `postfinance.ch` | — | — | — | active |
-| `powerpay.ch` | [policy](https://riverty.com/security-policy/) | monetary | — | active |
+| `powerpay.ch` | [policy](https://riverty.com/security-policy/) | monetary | — | expired |
 | `primeo-energie.ch` | — | — | — | active |
 | `promentesana.ch` | [policy](https://promentesana.ch/security-policy) | recognition | — | active |
 | `publiceye.ch` | — | — | — | active |
@@ -314,7 +315,7 @@
 | `radiopilatus.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `radix.ch` | — | — | — | active |
 | `rapperswil-jona.ch` | — | — | — | active |
-| `rbs.ch` | — | — | — | active |
+| `rbs.ch` | — | — | — | expired |
 | `realadvisor.ch` | — | — | — | active |
 | `redguard.ch` | — | — | — | active |
 | `regiondentsdumidi.ch` | — | — | — | active |
@@ -371,7 +372,7 @@
 | `stadtcasinobaden.ch` | — | — | — | retired |
 | `stadtluzern.ch` | — | — | — | active |
 | `stadtwil.ch` | [policy](https://www.seantis.ch/security) | recognition | yes | active |
-| `stadtzug.ch` | — | — | — | active |
+| `stadtzug.ch` | — | — | — | expired |
 | `steigerlegal.ch` | — | — | — | active |
 | `steinamrhein.ch` | — | — | — | active |
 | `stoeckli.ch` | [policy](https://magento.com/security) | monetary | — | active |
@@ -417,7 +418,7 @@
 | `toogoodtogo.ch` | — | — | — | active |
 | `tpc.ch` | — | — | — | active |
 | `treatwell.ch` | — | — | — | active |
-| `trustedshops.ch` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
+| `trustedshops.ch` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | expired |
 | `tui.ch` | [policy](https://vdp.tui.com/p/Policy) | — | — | active |
 | `tvo-online.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | retired |
 | `ubique.ch` | — | — | — | expired |
@@ -426,8 +427,8 @@
 | `uncoded.ch` | — | — | — | active |
 | `unibe.ch` | — | — | — | expired |
 | `unicef.ch` | — | — | — | retired |
-| `unil.ch` | — | — | — | active |
-| `unisante.ch` | — | — | — | active |
+| `unil.ch` | — | — | — | expired |
+| `unisante.ch` | — | — | — | expired |
 | `unisg.ch` | — | — | — | active |
 | `universityrankings.ch` | — | — | — | active |
 | `ur.ch` | — | — | — | active |
@@ -435,7 +436,7 @@
 | `uster.ch` | — | — | — | active |
 | `uzh.ch` | — | — | — | active |
 | `valdebagnes.ch` | — | — | — | active |
-| `valiant.ch` | [policy](https://www.valiant.ch/vdp) | monetary | yes | active |
+| `valiant.ch` | [policy](https://www.valiant.ch/vdp) | monetary | yes | expired |
 | `varun.ch` | — | — | — | active |
 | `vaud.ch` | — | — | — | active |
 | `vbz.ch` | — | — | — | active |
@@ -451,13 +452,14 @@
 | `viseca.ch` | [policy](https://www.viseca-payment.ch/vulnerability-disclosure) | monetary | yes | retired |
 | `vital-it.ch` | — | — | — | expired |
 | `vs.ch` | [policy](https://vs.ch/vdp) | — | — | active |
-| `vshn.ch` | — | — | — | active |
-| `waedenswil.ch` | — | — | — | active |
+| `vshn.ch` | — | — | — | expired |
+| `waedenswil.ch` | — | — | — | expired |
 | `webador.ch` | — | — | — | active |
 | `wecangroup.ch` | — | — | — | active |
 | `weekend4two.ch` | — | — | — | expired |
 | `wef.ch` | — | — | — | active |
 | `wettingen.ch` | — | — | — | active |
+| `whyopencomputing.ch` | — | — | — | active |
 | `wie-gehts-dir.ch` | [policy](https://www.wie-gehts-dir.ch/security-policy) | recognition | — | active |
 | `wingo.ch` | [policy](https://github.com/swisscom/bugbounty) | monetary | — | expired |
 | `wog.ch` | — | — | — | retired |
@@ -466,7 +468,7 @@
 | `woz.ch` | — | — | — | active |
 | `wwz.ch` | [policy](https://github.com/wwz-ag/security-policy) | — | yes | active |
 | `zellerag.ch` | — | — | — | active |
-| `zg.ch` | — | — | — | active |
+| `zg.ch` | — | — | — | expired |
 | `zhaw.ch` | — | — | — | expired |
 | `zhbluzern.ch` | — | — | — | active |
 | `zkb.ch` | [policy](https://www.zkb.ch/reporting-security-vulnerabilities) | monetary | yes | active |

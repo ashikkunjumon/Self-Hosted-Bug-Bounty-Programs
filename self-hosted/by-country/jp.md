@@ -10,7 +10,7 @@
 | `gmo.jp` | — | — | — | active |
 | `huffingtonpost.jp` | — | monetary | — | active |
 | `hulu.jp` | — | — | — | active |
-| `jps.jp` | — | — | — | active |
+| `jps.jp` | — | — | — | expired |
 | `konami.jp` | — | — | — | active |
 | `kuruma-news.jp` | — | — | — | expired |
 | `line.naver.jp` | [policy](https://www.lycorp.co.jp/en/privacy-security/security/vulnerability-report/) | — | yes | active |

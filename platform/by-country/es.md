@@ -29,8 +29,8 @@
 | `toyota.es` | — | monetary | — | expired |
 | `vinted.es` | — | — | — | active |
 | `webnode.es` | [policy](https://www.webnode.com/.well-known/security-policy.html) | — | yes | active |
-| `xnxx.es` | — | — | — | active |
-| `xvideos.es` | — | — | — | active |
+| `xnxx.es` | — | — | — | expired |
+| `xvideos.es` | — | — | — | expired |
 | `yahoo.es` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | — | — | retired |
 | `yelp.es` | [policy](https://hackerone.com/yelp?view_policy=true) | — | — | active |
 | `zendesk.es` | [policy](https://www.zendesk.com/company/policies-and-guidelines/responsible-disclosure-policy/) | — | — | active |

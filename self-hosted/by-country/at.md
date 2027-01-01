@@ -27,7 +27,7 @@
 | `bruckneruni.ac.at` | — | — | — | active |
 | `bruckneruni.at` | — | — | — | active |
 | `bundeskanzleramt.at` | [policy](https://www.bundeskanzleramt.gv.at/themen/cybersicherheit/ansprechstellen.html) | — | — | active |
-| `bundeskriminalamt.at` | [policy](https://www.bmi.gv.at/security-policy/) | monetary | yes | active |
+| `bundeskriminalamt.at` | [policy](https://www.bmi.gv.at/security-policy/) | monetary | yes | expired |
 | `buwog.at` | — | — | — | active |
 | `bvaeb.at` | — | — | — | active |
 | `cal-group.at` | [policy](https://www.glueckimjob.cal-group.at/responsible-disclosure?utm_source=karriere.at&utm_medium=Iventa&utm_campaign=Stellenanzeige) | — | — | active |
@@ -72,7 +72,7 @@
 | `hall-in-tirol.at` | — | — | — | active |
 | `hargassner.at` | [policy](https://www.hargassner.com/at-de/agb/) | — | — | active |
 | `hearthis.at` | — | — | — | active |
-| `henkel.at` | — | — | — | retired |
+| `henkel.at` | — | — | — | active |
 | `heute.at` | — | — | — | active |
 | `hochschule-burgenland.at` | — | — | — | active |
 | `hornbach.at` | — | — | — | active |
@@ -91,14 +91,14 @@
 | `kitzimmo.at` | — | — | — | active |
 | `kleine.at` | — | — | — | expired |
 | `kleinezeitung.at` | — | — | — | expired |
-| `kletterzentrum-innsbruck.at` | — | — | — | active |
+| `kletterzentrum-innsbruck.at` | — | — | — | expired |
 | `kopp-verlag.at` | — | — | — | active |
 | `kreativwirtschaft.at` | — | — | — | active |
 | `kug.ac.at` | — | — | — | active |
 | `laendleimmo.at` | — | — | — | expired |
 | `latini.at` | — | — | — | active |
 | `lidl.at` | — | — | — | active |
-| `linuxtage.at` | — | — | — | active |
+| `linuxtage.at` | — | — | — | expired |
 | `linzag.at` | — | — | — | active |
 | `lions.at` | — | — | — | active |
 | `lionshome.at` | — | — | — | retired |
@@ -120,7 +120,7 @@
 | `oif.ac.at` | — | — | — | active |
 | `omv.at` | — | — | — | active |
 | `opensocial.at` | [policy](https://friendi.ca/security-policy/) | monetary | — | active |
-| `orf.at` | [policy](https://der.orf.at/vdp100.html) | monetary | yes | active |
+| `orf.at` | [policy](https://der.orf.at/vdp100.html) | monetary | yes | expired |
 | `ortsinfo.at` | — | — | — | active |
 | `parship.at` | — | — | — | active |
 | `pearle.at` | [policy](https://essilorluxottica.vulnerability-disclosure.com/) | — | — | active |
@@ -130,7 +130,7 @@
 | `playlists.at` | — | — | — | active |
 | `plus.ac.at` | — | — | — | expired |
 | `porsche.at` | [policy](https://security-report.porscheinformatik.com/security-reporting-policy/) | — | — | retired |
-| `porschebank.at` | [policy](https://security-report.porscheinformatik.com/security-reporting-policy/) | — | — | active |
+| `porschebank.at` | [policy](https://security-report.porscheinformatik.com/security-reporting-policy/) | — | — | expired |
 | `post.at` | — | — | — | active |
 | `postbus.at` | — | — | — | active |
 | `pro-oriente.at` | [policy](https://www.pro-oriente.at/security-policy) | — | — | active |
@@ -148,7 +148,7 @@
 | `sparkasse.at` | [policy](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) | — | yes | expired |
 | `spreadshirt.at` | — | — | — | retired |
 | `spusu.at` | — | — | — | active |
-| `stopptdierechten.at` | — | — | — | active |
+| `stopptdierechten.at` | — | — | — | expired |
 | `studentjob.at` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |
 | `stylight.at` | — | — | — | active |
 | `svs.at` | — | — | — | active |
@@ -160,11 +160,11 @@
 | `toogoodtogo.at` | — | — | — | active |
 | `treatsoft.at` | — | — | — | active |
 | `treatwell.at` | — | — | — | active |
-| `trustedshops.at` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
+| `trustedshops.at` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | expired |
 | `tugraz.at` | — | — | — | active |
 | `tui.at` | [policy](https://vdp.tui.com/p/Policy) | — | — | active |
-| `tuwien.ac.at` | — | — | — | active |
-| `tuwien.at` | — | — | — | active |
+| `tuwien.ac.at` | — | — | — | expired |
+| `tuwien.at` | — | — | — | expired |
 | `uibk.ac.at` | — | — | — | active |
 | `uni-salzburg.at` | — | — | — | expired |
 | `unileoben.ac.at` | — | — | — | active |

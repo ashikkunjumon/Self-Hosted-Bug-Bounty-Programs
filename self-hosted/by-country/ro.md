@@ -30,7 +30,7 @@
 | `cnas.ro` | — | — | — | active |
 | `cnpp.ro` | — | — | — | active |
 | `comunadezna.ro` | — | — | — | active |
-| `comunadumesti.ro` | — | — | — | active |
+| `comunadumesti.ro` | — | — | — | expired |
 | `cora.ro` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `dacia.ro` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `dcbusiness.ro` | — | recognition | — | active |

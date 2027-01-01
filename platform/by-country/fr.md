@@ -10,7 +10,7 @@
 | `blablacar.fr` | — | monetary | — | active |
 | `bmw.fr` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `bouyguestelecom.fr` | — | recognition | — | active |
-| `burgerking.fr` | — | — | — | active |
+| `burgerking.fr` | — | — | — | expired |
 | `covoiturage.fr` | — | monetary | — | active |
 | `doctolib.fr` | [policy](https://yeswehack.com/programs/doctolib-public-bug-bounty-program) | monetary | — | active |
 | `franceinfo.fr` | — | — | — | expired |
@@ -24,7 +24,7 @@
 | `manomano.fr` | [policy](https://hackerone.com/manomano?type=team&view_policy=true) | — | — | active |
 | `momondo.fr` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `netim.fr` | — | — | — | expired |
-| `norauto.fr` | — | — | — | active |
+| `norauto.fr` | — | — | — | expired |
 | `randstad.fr` | [policy](https://www.randstad.com/report-a-security-problem/) | — | — | active |
 | `roche.fr` | [policy](https://hackerone.com/roche?view_policy=true) | — | — | active |
 | `sixt.fr` | [policy](https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report) | — | — | active |

@@ -10,7 +10,7 @@
 | `atd.lv` | — | — | — | active |
 | `bank.lv` | [policy](https://www.bank.lv/par-mums/noderigi/ievainojamibu-atklasanas-politika) | — | — | expired |
 | `barbora.lv` | — | — | — | active |
-| `bigbank.lv` | [policy](https://ca.bigbank.eu/security) | — | — | active |
+| `bigbank.lv` | [policy](https://ca.bigbank.eu/security) | — | — | expired |
 | `bite.lv` | [policy](https://www.bite.lv/lv/informacijas-izpausanas-programma) | monetary | — | expired |
 | `bovada.lv` | [policy](https://bovada.lv/bug-bounty) | monetary | — | active |
 | `cafecasino.lv` | [policy](https://cafecasino.lv/bug-bounty) | monetary | — | active |

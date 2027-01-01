@@ -42,7 +42,7 @@
 | `metro.hu` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `mountex.hu` | [policy](https://www.mountex.hu/security-policy) | — | — | active |
 | `mozibp.hu` | — | — | — | active |
-| `mszp.hu` | — | — | — | active |
+| `mszp.hu` | — | — | — | expired |
 | `muosz.hu` | — | — | — | retired |
 | `naih.hu` | — | — | — | active |
 | `notino.hu` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |

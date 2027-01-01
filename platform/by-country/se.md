@@ -18,7 +18,7 @@
 | `postkodlotteriet.se` | [policy](https://www.postkodlotteriet.se/om-oss/legalt/responsible-disclosure-en) | — | — | active |
 | `randstad.se` | [policy](https://www.randstad.com/report-a-security-problem/) | — | — | active |
 | `sixt.se` | [policy](https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report) | — | — | active |
-| `skruvat.se` | — | — | — | active |
+| `skruvat.se` | — | — | — | expired |
 | `storspelare.se` | — | monetary | — | active |
 | `toyota.se` | — | monetary | — | expired |
 | `unibet.se` | — | monetary | — | active |

@@ -1,6 +1,6 @@
 # Platform-hosted programs — NL
 
-48 programs.
+50 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@
 | `deondernemer.nl` | — | monetary | — | active |
 | `destentor.nl` | — | monetary | — | active |
 | `devolksbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
-| `divd.nl` | [policy](https://www.divd.nl/security/) | — | — | active |
+| `divd.nl` | [policy](https://www.divd.nl/security/) | — | — | expired |
 | `ed.nl` | — | monetary | — | active |
 | `gelderlander.nl` | — | monetary | — | active |
 | `hva.nl` | [policy](https://www.hva.nl/praktische-zaken/verantwoorde-openbaarmaking) | recognition | — | retired |
@@ -38,7 +38,9 @@
 | `randstad.nl` | [policy](https://app.intigriti.com/programs/randstad/randstad/detail) | monetary | — | active |
 | `regiobank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `rtlboulevard.nl` | — | monetary | — | active |
+| `rtlnieuws.nl` | — | monetary | — | active |
 | `rtlxl.nl` | — | monetary | — | active |
+| `rtlz.nl` | — | monetary | — | active |
 | `snsbank.nl` | [policy](https://hackerone.com/asnbank) | — | — | active |
 | `sportnieuws.nl` | — | monetary | — | active |
 | `tempo-team.nl` | [policy](https://app.intigriti.com/programs/randstad/tempo-team/detail) | — | — | active |

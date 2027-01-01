@@ -1,13 +1,14 @@
 # Self-hosted programs — UA
 
-68 programs.
+69 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
 | `agro-center.com.ua` | — | — | — | active |
 | `arma.gov.ua` | — | — | — | active |
-| `arsenal-ic.ua` | — | — | — | active |
+| `arsenal-ic.ua` | — | — | — | expired |
 | `autoline.com.ua` | — | — | — | active |
+| `autoline.ua` | — | — | — | active |
 | `autolux.ua` | — | — | — | retired |
 | `avrora.ua` | [policy](https://avrora.ua/vulnerability-disclosure-policy.html) | — | — | retired |
 | `biotus.ua` | [policy](https://biotus.ua/security-policy) | — | yes | active |
@@ -15,13 +16,13 @@
 | `cityhost.ua` | — | — | — | active |
 | `comfy.ua` | — | — | — | active |
 | `cosibella.com.ua` | — | — | — | active |
-| `cvk.gov.ua` | — | — | — | active |
+| `cvk.gov.ua` | — | — | — | expired |
 | `czo.gov.ua` | — | — | — | expired |
 | `deltahost.ua` | — | — | — | active |
 | `denovo.ua` | — | — | — | active |
 | `diia.gov.ua` | — | — | — | active |
 | `dpsu.gov.ua` | — | — | — | retired |
-| `drv.gov.ua` | — | — | — | active |
+| `drv.gov.ua` | — | — | — | expired |
 | `endorphone.com.ua` | — | — | — | active |
 | `eridon.ua` | — | — | — | active |
 | `fg.gov.ua` | — | — | — | expired |
@@ -42,7 +43,7 @@
 | `loreal-paris.ua` | — | recognition | — | active |
 | `medoc.ua` | — | — | — | active |
 | `metro.ua` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
-| `mfa.gov.ua` | — | — | — | active |
+| `mfa.gov.ua` | — | — | — | expired |
 | `minregion.gov.ua` | — | — | — | active |
 | `mtsbu.ua` | — | — | — | retired |
 | `notino.ua` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
@@ -62,8 +63,8 @@
 | `udpu.edu.ua` | — | — | — | expired |
 | `ukraine.com.ua` | [policy](https://www.ukraine.com.ua/info/bug-bounty/) | monetary | — | active |
 | `usain.ua` | — | — | — | active |
-| `vchasno.com.ua` | — | — | — | active |
-| `vchasno.ua` | — | — | — | active |
+| `vchasno.com.ua` | — | — | — | expired |
+| `vchasno.ua` | — | — | — | expired |
 | `viyar.ua` | — | — | — | retired |
 | `vkksu.gov.ua` | [policy](https://www.vkksu.gov.ua/userfiles/doc/sec/secpolicy.txt) | recognition | — | active |
 | `vntu.edu.ua` | [policy](https://vntu.edu.ua/files/security.html) | monetary | — | active |

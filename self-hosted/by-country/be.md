@@ -1,11 +1,11 @@
 # Self-hosted programs — BE
 
-337 programs.
+338 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
-| `2dehands.be` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
-| `2ememain.be` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
+| `2dehands.be` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | expired |
+| `2ememain.be` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | expired |
 | `4gamers.be` | — | — | — | retired |
 | `8530cloud.be` | [policy](https://8530cloud.be/security-responsible-disclosure/) | — | — | active |
 | `aalter.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -14,7 +14,7 @@
 | `aboutyou.be` | — | monetary | — | active |
 | `advocaat-zedenfeiten.be` | — | — | — | active |
 | `alken.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `allianz.be` | — | — | — | active |
+| `allianz.be` | — | — | — | expired |
 | `altaplana.be` | — | — | — | active |
 | `amacademy.be` | — | — | — | retired |
 | `amay.be` | — | — | — | active |
@@ -54,6 +54,7 @@
 | `ccbrugge.be` | — | — | — | active |
 | `ccha.be` | — | — | — | retired |
 | `ccsint-niklaas.be` | — | — | — | retired |
+| `cebeo.be` | — | — | — | active |
 | `century21.be` | — | — | — | active |
 | `ciney.be` | — | — | — | active |
 | `citadelle.be` | [policy](https://www.citadelle.be/politique-de-divulgation-coordonnee-des-vulnerabilites-cvdp) | — | yes | active |
@@ -62,13 +63,13 @@
 | `coolblue.be` | — | monetary | — | active |
 | `corendon.be` | [policy](https://www.corendon.be/privacy-verklaring) | monetary | — | active |
 | `couvin.be` | — | — | — | active |
-| `cu.be` | [policy](https://cu.be/.well-known/security-policy.txt) | — | — | active |
+| `cu.be` | [policy](https://cu.be/.well-known/security-policy.txt) | — | — | expired |
 | `daikin.be` | [policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html) | — | — | active |
 | `dailybits.be` | — | monetary | — | active |
 | `davidsfonds.be` | — | — | — | active |
 | `decathlon.be` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dehaan.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `deliveroo.be` | — | — | — | active |
+| `deliveroo.be` | — | — | — | expired |
 | `dendermonde.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `designmuseumgent.be` | [policy](https://www.designmuseumgent.be/security-policy) | — | — | retired |
 | `desingel.be` | — | — | — | active |
@@ -78,10 +79,10 @@
 | `doccle.be` | — | — | — | expired |
 | `driesvannoten.be` | — | — | — | active |
 | `druglijn.be` | [policy](https://www.druglijn.be/disclaimer/) | — | — | active |
-| `dustin.be` | [policy](https://www.dustin.be/nl/gdpr/) | monetary | — | active |
+| `dustin.be` | [policy](https://www.dustin.be/nl/gdpr/) | monetary | — | expired |
 | `duvel.be` | — | — | — | active |
 | `dvo.be` | [policy](https://www.dvo.be/security-policy) | recognition | — | active |
-| `dynamate.be` | [policy](https://www.dynamate.be/responsible-disclosure) | monetary | yes | active |
+| `dynamate.be` | [policy](https://www.dynamate.be/responsible-disclosure) | monetary | yes | expired |
 | `e-gezondheid.be` | — | — | — | expired |
 | `eaae.be` | [policy](https://www.statik.be/en/responsible-disclosure) | — | yes | active |
 | `easytoys.be` | [policy](https://support.easytoys.nl/hc/nl/articles/11277611881117-Hoe-worden-mijn-persoonsgegevens-beschermd) | — | — | active |
@@ -134,7 +135,7 @@
 | `hgr-css.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `hockey.be` | [policy](https://www.statik.be/en/responsible-disclosure) | — | yes | active |
 | `holidaysuites.be` | [policy](https://www.bookingexperts.com/trust-center) | monetary | — | retired |
-| `hollandandbarrett.be` | [policy](https://vdp.hollandandbarrett.com/) | — | — | active |
+| `hollandandbarrett.be` | [policy](https://vdp.hollandandbarrett.com/) | — | — | expired |
 | `hoogewijs.be` | [policy](https://www.hoogewijs.be/en/responsibledisclosure/) | — | — | retired |
 | `hoogstraten.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `horecaexpo.be` | — | — | — | active |
@@ -150,7 +151,7 @@
 | `ironpeak.be` | — | recognition | — | active |
 | `itsme.be` | — | — | — | active |
 | `jouwweb.be` | — | — | — | active |
-| `kaartdirect.be` | — | — | — | active |
+| `kaartdirect.be` | — | — | — | expired |
 | `kaartje2go.be` | [policy](https://www.kaartje2go.be/responsible-disclosure) | monetary | yes | active |
 | `kaiserkraft.be` | — | — | — | active |
 | `kasterlee.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -202,8 +203,8 @@
 | `nijlen.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `ninove.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `nivelles.be` | — | — | — | retired |
-| `notaire.be` | — | — | — | active |
-| `notaris.be` | — | — | — | active |
+| `notaire.be` | — | — | — | expired |
+| `notaris.be` | — | — | — | expired |
 | `notino.be` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `nviso.be` | — | — | — | active |
 | `ocmw-info-cpas.be` | — | — | — | expired |
@@ -287,8 +288,8 @@
 | `ticketswap.be` | [policy](https://www.ticketswap.com/content/responsible-disclosure) | recognition | — | active |
 | `toerismeieper.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `tongeren-borgloon.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
-| `totalenergies.be` | [policy](https://totalenergies.com/cert) | — | — | active |
-| `travelbird.be` | [policy](https://openbugbounty.org/bugbounty/secretescapesltd/) | recognition | — | active |
+| `totalenergies.be` | [policy](https://totalenergies.com/cert) | — | — | expired |
+| `travelbird.be` | [policy](https://openbugbounty.org/bugbounty/secretescapesltd/) | recognition | — | expired |
 | `treatwell.be` | — | — | — | active |
 | `trefpuntstan.be` | — | — | — | active |
 | `triodos.be` | — | — | — | active |

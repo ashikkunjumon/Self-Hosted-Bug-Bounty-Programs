@@ -1,6 +1,6 @@
 # Self-hosted programs — BR
 
-127 programs.
+128 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -15,8 +15,8 @@
 | `bancobs2.com.br` | — | — | — | expired |
 | `bcb.gov.br` | — | recognition | — | active |
 | `bitrix24.com.br` | — | — | — | active |
-| `bnews.com.br` | — | — | — | active |
-| `bnewssaopaulo.com.br` | — | — | — | active |
+| `bnews.com.br` | — | — | — | expired |
+| `bnewssaopaulo.com.br` | — | — | — | expired |
 | `bosch.com.br` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `brainly.com.br` | [policy](https://brainly.com/responsible-disclosure-program) | — | — | active |
 | `cakto.com.br` | [policy](https://www.cakto.com.br/politica-de-privacidade) | — | — | active |
@@ -30,7 +30,7 @@
 | `confeitariacolombo.com.br` | — | — | — | active |
 | `controlid.com.br` | — | — | — | active |
 | `correiodoestado.com.br` | — | — | — | active |
-| `costanorte.com.br` | — | — | — | active |
+| `costanorte.com.br` | — | — | — | expired |
 | `cuponeria.com.br` | — | — | — | active |
 | `cvcrm.com.br` | — | — | — | active |
 | `defesa.gov.br` | [policy](https://www.gov.br/defesa/pt-br/arquivos/legislacao/posin-md-2022.pdf) | — | — | retired |
@@ -49,6 +49,7 @@
 | `fundacaodorina.org.br` | — | — | — | active |
 | `geekhunter.com.br` | — | recognition | — | active |
 | `gettyimages.com.br` | — | — | — | retired |
+| `giulianaflores.com.br` | — | — | — | active |
 | `glassdoor.com.br` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
 | `governoeletronico.gov.br` | — | — | — | active |
 | `granado.com.br` | — | — | — | active |
@@ -112,12 +113,12 @@
 | `sistemafiep.org.br` | — | — | — | active |
 | `softplan.com.br` | — | — | — | active |
 | `softwarepublico.gov.br` | — | — | — | active |
-| `spdiario.com.br` | — | — | — | active |
+| `spdiario.com.br` | — | — | — | expired |
 | `tacontratado.com.br` | — | — | — | active |
 | `tche.br` | — | — | — | expired |
 | `tecnofit.com.br` | — | — | — | active |
 | `tesourodireto.com.br` | — | — | — | active |
-| `tnh1.com.br` | — | — | — | active |
+| `tnh1.com.br` | — | — | — | expired |
 | `ucdb.br` | — | recognition | — | active |
 | `ucs.br` | — | — | — | active |
 | `ufms.br` | — | — | — | active |

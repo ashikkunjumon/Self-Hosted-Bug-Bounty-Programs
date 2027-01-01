@@ -1,6 +1,6 @@
 # Self-hosted programs — PT
 
-50 programs.
+51 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -23,9 +23,9 @@
 | `iniav.pt` | — | — | — | active |
 | `interc.pt` | — | — | — | active |
 | `ipb.pt` | — | monetary | — | expired |
-| `ipleiria.pt` | [policy](https://csirt.ipleiria.pt/politica-divulgacao) | recognition | — | active |
+| `ipleiria.pt` | [policy](https://csirt.ipleiria.pt/politica-divulgacao) | recognition | — | expired |
 | `ips.pt` | — | — | — | active |
-| `ipv.pt` | [policy](https://ipv.pt/csirt-ipv/) | — | — | active |
+| `ipv.pt` | [policy](https://ipv.pt/csirt-ipv/) | — | — | expired |
 | `iservices.pt` | [policy](https://institucional.worten.pt/divulgacao-responsavel-de-vulnerabilidades/) | recognition | — | active |
 | `lidl.pt` | — | — | — | active |
 | `lip.pt` | — | — | — | active |
@@ -40,6 +40,7 @@
 | `rcgoncalves.pt` | — | — | — | expired |
 | `ren.pt` | [policy](https://www.ren.pt/pt-pt/csirt/rfc-2350) | — | — | active |
 | `renault.pt` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
+| `secomunidades.pt` | — | — | — | active |
 | `trovit.pt` | — | recognition | — | active |
 | `tugatech.com.pt` | — | — | — | active |
 | `twinkl.pt` | — | — | — | retired |
@@ -49,7 +50,7 @@
 | `uc.pt` | [policy](https://www.uc.pt/protecao-de-dados-e-informacao-administrativa/politica-de-privacidade/) | — | — | active |
 | `uevora.pt` | — | — | — | active |
 | `unipb.pt` | — | monetary | — | expired |
-| `univiseu.pt` | [policy](https://ipv.pt/csirt-ipv/) | — | — | active |
+| `univiseu.pt` | [policy](https://ipv.pt/csirt-ipv/) | — | — | expired |
 | `upt.pt` | — | — | — | expired |
 | `virtualdata.pt` | — | — | — | active |
 | `worten.pt` | — | recognition | — | active |

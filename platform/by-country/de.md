@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | `adac.de` | — | — | — | active |
 | `airbnb.de` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
-| `atu.de` | — | — | — | active |
+| `atu.de` | — | — | — | expired |
 | `aufbaubank.de` | [policy](https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program) | monetary | — | active |
 | `autobild.de` | [policy](https://app.intigriti.com/programs/axelspringerse/nmt/detail) | monetary | — | active |
 | `autoscout24.de` | [policy](https://app.intigriti.com/programs/autoscout/autoscout24-vdp/detail) | monetary | — | active |
@@ -25,7 +25,7 @@
 | `hubspot.de` | [policy](https://hackerone.com/hubspot) | — | — | active |
 | `kayak.de` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `lvm.de` | [policy](https://app.intigriti.com/programs/lvm/lvmvdp/detail) | monetary | — | active |
-| `magentacloud.de` | [policy](https://hackerone.com/nextcloud) | — | — | active |
+| `magentacloud.de` | [policy](https://hackerone.com/nextcloud) | — | — | expired |
 | `momondo.de` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `mydealz.de` | [policy](https://atolls.com/disclosure-policy) | — | — | active |
 | `otto.de` | [policy](https://yeswehack.com/programs/otto-de-bug-bounty) | monetary | — | active |

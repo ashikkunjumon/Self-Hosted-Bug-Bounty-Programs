@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-605 programs.
+609 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@
 | `abc.se` | — | — | — | retired |
 | `adda.se` | — | — | — | active |
 | `advisa.se` | [policy](https://samblagroup.com/responsible-disclosure) | — | yes | retired |
-| `afaforsakring.se` | — | — | — | active |
+| `afaforsakring.se` | — | — | — | expired |
 | `aftonbladet.se` | [policy](https://www.schibsted.com/about/security-in-schibsted/schibsted-security-policy/) | — | — | active |
 | `aimopark.se` | — | — | — | active |
 | `akademikernasakassa.se` | — | — | — | active |
@@ -37,6 +37,7 @@
 | `arbetsgivarverket.se` | — | — | — | expired |
 | `arboga.se` | — | — | — | active |
 | `are.se` | — | — | — | active |
+| `arjang.se` | — | — | — | active |
 | `arvidsjaur.se` | — | — | — | active |
 | `arvika.se` | — | — | — | active |
 | `arvikanyheter.se` | — | — | — | active |
@@ -142,7 +143,7 @@
 | `folksam.se` | — | — | — | active |
 | `forex.se` | — | — | — | expired |
 | `formas.se` | — | — | — | active |
-| `forsakringskassan.se` | — | — | — | active |
+| `forsakringskassan.se` | — | — | — | expired |
 | `forshaga.se` | — | — | — | active |
 | `forskning.se` | — | — | — | expired |
 | `forsvarsmakten.se` | — | — | — | active |
@@ -158,8 +159,9 @@
 | `giftinformation.se` | [policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure) | — | — | active |
 | `gih.se` | — | — | — | active |
 | `gislaved.se` | — | — | — | active |
-| `gjensidige.se` | — | — | — | active |
+| `gjensidige.se` | — | — | — | expired |
 | `glesys.se` | [policy](https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting) | monetary | yes | active |
+| `gnesta.se` | — | — | — | active |
 | `gnm.se` | — | — | — | active |
 | `golf.se` | — | — | — | expired |
 | `goteborg.se` | — | — | — | active |
@@ -291,6 +293,7 @@
 | `leksand.se` | — | — | — | active |
 | `lerum.se` | — | — | — | active |
 | `liber.se` | [policy](https://www.infinitaslearning.com/privacy-policy/) | — | — | active |
+| `lidingo.se` | — | — | — | active |
 | `lidkoping.se` | — | — | — | active |
 | `lidl.se` | — | — | — | active |
 | `lillaedet.se` | — | — | — | active |
@@ -339,7 +342,7 @@
 | `molndal.se` | — | — | — | active |
 | `momangcasino.se` | — | — | — | active |
 | `moratidning.se` | — | — | — | active |
-| `mp.se` | — | — | — | active |
+| `mp.se` | — | — | — | expired |
 | `mpa.se` | [policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure) | — | — | active |
 | `mpf.se` | — | — | — | active |
 | `mrjet.se` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
@@ -355,7 +358,7 @@
 | `newsmill.se` | — | — | — | active |
 | `nibe.se` | [policy](https://vdp.nibegroup.com) | recognition | — | active |
 | `nlt.se` | — | — | — | active |
-| `nok.se` | — | recognition | — | active |
+| `nok.se` | — | recognition | — | expired |
 | `nora.se` | — | — | — | active |
 | `nordanstig.se` | — | — | — | active |
 | `nordicchoicehotels.se` | — | — | — | expired |
@@ -403,7 +406,7 @@
 | `pro.se` | — | — | — | active |
 | `psykologforbundet.se` | — | — | — | active |
 | `pts.se` | — | — | — | active |
-| `quicknet.se` | — | — | — | active |
+| `quicknet.se` | — | — | — | expired |
 | `qx.se` | — | — | — | expired |
 | `radioplay.se` | [policy](https://radioplay.se/security-policy.txt) | monetary | — | retired |
 | `rattvik.se` | — | — | — | active |
@@ -491,6 +494,7 @@
 | `spreadshirt.se` | — | — | — | retired |
 | `srat.se` | — | — | — | active |
 | `statenssc.se` | — | — | — | active |
+| `stc.se` | — | — | — | active |
 | `stenungsund.se` | — | — | — | active |
 | `stim.se` | [policy](https://stim.se/security-policy) | — | — | active |
 | `stockholmbusinessregion.se` | — | — | — | active |
@@ -521,14 +525,14 @@
 | `sydostran.se` | — | — | — | active |
 | `sydsvenskan.se` | — | — | — | active |
 | `synoptik.se` | [policy](https://essilorluxottica.vulnerability-disclosure.com/) | — | — | active |
-| `systembolaget.se` | — | recognition | — | active |
+| `systembolaget.se` | — | recognition | — | expired |
 | `taby.se` | [policy](https://www.taby.se/sakerhetsbrist) | — | yes | active |
 | `tanum.se` | — | — | — | active |
 | `teknikdelar.se` | [policy](https://www.teknikdelar.se/rapportera-brist) | — | yes | active |
 | `teknikensvarld.se` | — | — | — | active |
 | `tele2.se` | — | — | — | active |
 | `telenor.se` | — | recognition | — | active |
-| `teoricentralen.se` | — | — | — | active |
+| `teoricentralen.se` | — | — | — | expired |
 | `teracom.se` | — | — | — | active |
 | `tidaholm.se` | — | — | — | active |
 | `tidningenangermanland.se` | — | — | — | active |
@@ -600,7 +604,7 @@
 | `volleyboll.se` | — | — | — | active |
 | `vr.se` | — | — | — | active |
 | `vti.se` | — | — | — | active |
-| `vy.se` | [policy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) | — | yes | active |
+| `vy.se` | [policy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) | — | yes | expired |
 | `webbagenten.se` | — | — | — | active |
 | `websupport.se` | [policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/) | — | — | active |
 | `xenit.se` | [policy](https://xenit.se/vulnerability-disclosure-policy/) | — | — | active |

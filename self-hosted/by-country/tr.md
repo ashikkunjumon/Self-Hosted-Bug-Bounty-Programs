@@ -32,7 +32,7 @@
 | `lorealparis.com.tr` | — | recognition | — | active |
 | `markastudio.com.tr` | [policy](https://markastudio.com.tr/tr/guvenlik/) | monetary | — | active |
 | `michelin.com.tr` | — | — | — | active |
-| `nku.edu.tr` | — | — | — | retired |
+| `nku.edu.tr` | — | — | — | active |
 | `olimpiyat.org.tr` | — | recognition | — | active |
 | `pistar.com.tr` | [policy](https://pistar.com.tr/gizlilik) | — | — | retired |
 | `pluxee.com.tr` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -43,7 +43,7 @@
 | `togg.com.tr` | — | — | — | active |
 | `trovit.com.tr` | — | recognition | — | active |
 | `turkegitimsen.org.tr` | — | — | — | retired |
-| `turmob.org.tr` | — | — | — | active |
-| `ufuk.edu.tr` | — | — | — | active |
-| `urly.tr` | [policy](https://urly.tr/security) | — | yes | active |
+| `turmob.org.tr` | — | — | — | expired |
+| `ufuk.edu.tr` | — | — | — | expired |
+| `urly.tr` | [policy](https://urly.tr/security) | recognition | yes | active |
 | `yandex.com.tr` | [policy](https://ya.cc/t/1cSZixjB3gkSva) | monetary | — | active |

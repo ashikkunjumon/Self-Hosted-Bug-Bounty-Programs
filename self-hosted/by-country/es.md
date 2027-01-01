@@ -27,9 +27,9 @@
 | `casaasia.es` | [policy](https://casaasia.cat/politica-de-privacidad/) | — | — | expired |
 | `catalunyapress.es` | — | — | — | retired |
 | `channelpartner.es` | — | recognition | — | active |
-| `coface.es` | — | — | — | active |
+| `coface.es` | — | — | — | expired |
 | `computing.es` | — | recognition | — | active |
-| `crazytime.es` | — | — | — | active |
+| `crazytime.es` | — | — | — | retired |
 | `dacia.es` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `datacentermarket.es` | — | recognition | — | active |
 | `decathlon.es` | [policy](https://vdp.decathlon.net) | — | — | active |
@@ -41,7 +41,7 @@
 | `easytoys.es` | — | — | — | active |
 | `ecam.es` | — | — | — | expired |
 | `ekomi.es` | — | — | — | active |
-| `emisora.org.es` | — | — | — | active |
+| `emisora.org.es` | — | — | — | expired |
 | `eucerin.es` | [policy](https://soc.beiersdorf.com/disclosurepolicy.html) | — | yes | active |
 | `euromaster-neumaticos.es` | — | recognition | — | active |
 | `expedia.es` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
@@ -58,8 +58,8 @@
 | `gourl.es` | — | — | — | active |
 | `grupo-bosch.es` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `habitissimo.es` | — | — | — | retired |
-| `henkel.es` | — | — | — | retired |
-| `holidu.es` | — | monetary | — | active |
+| `henkel.es` | — | — | — | active |
+| `holidu.es` | — | monetary | — | expired |
 | `homeaway.es` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | — | — | active |
 | `hotfrog.es` | — | — | — | retired |
 | `immedicohospitalario.es` | [policy](https://www.publimasdigital.com/proteccion-de-datos) | — | — | active |
@@ -107,7 +107,7 @@
 | `treatwell.es` | — | — | — | active |
 | `triodos.es` | — | — | — | active |
 | `trovit.es` | — | recognition | — | active |
-| `trustedshops.es` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
+| `trustedshops.es` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | expired |
 | `twinkl.es` | — | — | — | retired |
 | `ultimahora.es` | — | — | — | active |
 | `upv.es` | [policy](https://www.upv.es/.well-known/policy.txt) | — | — | active |

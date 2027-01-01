@@ -21,7 +21,7 @@
 | `cmore.fi` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `coronaria.fi` | — | — | — | active |
 | `csc.fi` | [policy](https://csc.fi/en/security-privacy-data-policy-and-open-source-policy/) | — | — | active |
-| `curve.fi` | — | — | — | active |
+| `curve.fi` | — | — | — | expired |
 | `dna.fi` | — | — | — | retired |
 | `doria.fi` | — | — | — | active |
 | `dustin.fi` | — | — | — | active |
@@ -56,7 +56,7 @@
 | `historianet.fi` | — | — | — | active |
 | `hs.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `huoltovarmuuskeskus.fi` | — | — | — | expired |
-| `hus.fi` | — | — | — | active |
+| `hus.fi` | — | — | — | expired |
 | `hyvaterveys.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
 | `inet.fi` | — | — | — | active |
 | `intersport.fi` | — | — | — | expired |
@@ -91,7 +91,7 @@
 | `maajakotitalousnaiset.fi` | [policy](https://www.maajakotitalousnaiset.fi/security-policy) | recognition | — | active |
 | `maaseuduntulevaisuus.fi` | — | — | — | active |
 | `mnx.fi` | [policy](https://docs.mnx.fi/security/bug-bounty) | monetary | yes | active |
-| `mobilepay.fi` | [policy](https://vdp.vippsmobilepay.com) | — | — | active |
+| `mobilepay.fi` | [policy](https://vdp.vippsmobilepay.com) | — | — | expired |
 | `motonet.fi` | — | — | — | active |
 | `mtv.fi` | [policy](https://responsible-disclosure.tv4.se/01-policy.html) | recognition | yes | active |
 | `musiikkitalo.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
@@ -99,7 +99,7 @@
 | `notino.fi` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `oikotie.fi` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | retired |
 | `omalaina.fi` | [policy](https://samblagroup.com/responsible-disclosure) | — | yes | retired |
-| `omasp.fi` | — | — | — | active |
+| `omasp.fi` | — | — | — | expired |
 | `onninen.fi` | — | — | — | expired |
 | `osterbottenstidning.fi` | — | — | — | active |
 | `oulu.fi` | — | — | — | active |
@@ -121,7 +121,7 @@
 | `speedzone.fi` | — | — | — | retired |
 | `spreadshirt.fi` | — | — | — | retired |
 | `strawberry.fi` | — | — | — | expired |
-| `summarum.fi` | — | — | — | active |
+| `summarum.fi` | — | — | — | expired |
 | `suomenlatu.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
 | `suomenuusiutuvat.fi` | [policy](https://handbook.dude.fi/security-policy) | monetary | — | active |
 | `suomi.fi` | — | — | — | active |
@@ -137,7 +137,7 @@
 | `um.fi` | — | — | — | active |
 | `ursa.fi` | — | — | — | active |
 | `uta.fi` | — | — | — | expired |
-| `utu.fi` | — | recognition | — | active |
+| `utu.fi` | — | recognition | — | expired |
 | `utupub.fi` | — | — | — | active |
 | `valio.fi` | — | — | — | active |
 | `valkeakoskensanomat.fi` | [policy](https://www.sanoma.com/en/responsible-disclosure-statement/) | — | — | active |
@@ -149,7 +149,7 @@
 | `visitpori.fi` | — | — | — | active |
 | `vr.fi` | — | — | — | active |
 | `yearn.fi` | [policy](https://github.com/yearn/yearn-security/blob/master/SECURITY.md) | monetary | — | active |
-| `yle.fi` | — | — | — | active |
-| `yleradio1.fi` | — | — | — | active |
+| `yle.fi` | — | — | — | expired |
+| `yleradio1.fi` | — | — | — | expired |
 | `zef.fi` | — | — | — | active |
 | `zone.fi` | — | — | — | retired |

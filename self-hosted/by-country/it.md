@@ -10,7 +10,7 @@
 | `aldolat.it` | — | — | — | active |
 | `arcigay.it` | — | — | — | expired |
 | `aruba.it` | — | — | — | active |
-| `automobile.it` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
+| `automobile.it` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | expired |
 | `badtaste.it` | — | — | — | retired |
 | `bdo.it` | — | — | — | expired |
 | `bed-and-breakfast.it` | — | — | — | active |
@@ -28,7 +28,7 @@
 | `cybersecurity360.it` | — | recognition | — | active |
 | `cybrary.it` | [policy](https://www.cybrary.it/responsible-disclosure-program) | recognition | yes | retired |
 | `decathlon.it` | [policy](https://vdp.decathlon.net) | — | — | active |
-| `deliveroo.it` | — | — | — | active |
+| `deliveroo.it` | — | — | — | expired |
 | `digitpa.gov.it` | — | — | — | expired |
 | `diretta.it` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |
 | `docs.repl.it` | [policy](https://docs.repl.it/legal-and-security-info/security) | — | — | retired |
@@ -41,7 +41,7 @@
 | `feddit.it` | — | — | — | active |
 | `flixbus.it` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
 | `forumpa.it` | — | recognition | — | active |
-| `gay.it` | — | recognition | — | active |
+| `gay.it` | — | recognition | — | expired |
 | `gettyimages.it` | — | — | — | retired |
 | `gruppotim.it` | [policy](https://www.gruppotim.it/en/footer/responsible-disclosure.html) | — | — | active |
 | `icrodarisoveria.edu.it` | — | — | — | retired |
@@ -71,7 +71,7 @@
 | `savee.it` | — | — | — | active |
 | `sdabocconi.it` | [policy](https://unibocconi.it/security/vulnerability-disclosure) | monetary | — | active |
 | `seeweb.it` | — | — | — | active |
-| `subito.it` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
+| `subito.it` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | expired |
 | `ticketone.it` | — | — | — | active |
 | `tim.it` | [policy](https://www.gruppotim.it/en/footer/responsible-disclosure.html) | — | — | active |
 | `to.it` | [policy](https://www.item.to.it/en/cybersecurity/) | — | yes | active |
@@ -81,7 +81,7 @@
 | `unige.it` | [policy](https://intranet.unige.it/notifica-incidenti-informatici) | — | — | active |
 | `unigre.it` | — | — | — | active |
 | `unipegaso.it` | — | — | — | active |
-| `unive.it` | — | — | — | active |
+| `unive.it` | — | — | — | expired |
 | `webador.it` | — | — | — | active |
 | `whistleblowing.it` | [policy](https://github.com/globaleaks/globaleaks-whistleblowing-software/blob/stable/SECURITY.md) | — | — | active |
 | `yhoo.it` | — | — | — | active |

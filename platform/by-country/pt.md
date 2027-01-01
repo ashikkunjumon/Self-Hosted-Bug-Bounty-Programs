@@ -4,7 +4,7 @@
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
-| `abola.pt` | [policy](https://www.bugbounty.ch/program-application/?bbs_engagement_id=c5353cde-359b-45e2-9a70-503c583533dd) | monetary | — | active |
+| `abola.pt` | [policy](https://www.bugbounty.ch/program-application/?bbs_engagement_id=c5353cde-359b-45e2-9a70-503c583533dd) | monetary | — | expired |
 | `airbnb.pt` | [policy](https://hackerone.com/airbnb#overview) | — | — | active |
 | `bmw.pt` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
 | `digi.pt` | [policy](https://www.digi.pt/responsible-disclosure) | — | — | active |

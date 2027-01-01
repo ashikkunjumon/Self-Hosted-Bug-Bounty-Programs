@@ -39,7 +39,7 @@
 | `cewe.fr` | — | — | — | active |
 | `cma-auvergnerhonealpes.fr` | — | — | — | active |
 | `cmb.fr` | — | — | — | active |
-| `coface.fr` | — | — | — | active |
+| `coface.fr` | — | — | — | expired |
 | `colissimo.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `conrad.fr` | [policy](https://www.conrad.de/de/ueber-conrad/vulnerability-disclosure-program.html) | — | — | expired |
 | `cotesdarmor.fr` | — | — | — | expired |
@@ -50,7 +50,7 @@
 | `dcode.fr` | [policy](https://www.dcode.fr/about) | — | — | active |
 | `decathlon.fr` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `deco.fr` | — | — | — | active |
-| `deliveroo.fr` | — | — | — | active |
+| `deliveroo.fr` | — | — | — | expired |
 | `devinci.fr` | — | — | — | expired |
 | `dpd.fr` | — | monetary | — | retired |
 | `ebookers.fr` | [policy](https://www.expediagroup.com/about/privacy-data-handling-requirements/) | monetary | — | active |
@@ -72,7 +72,7 @@
 | `flixbus.fr` | [policy](https://global.flixbus.com/responsible-disclosure) | — | — | active |
 | `fortuneo.fr` | — | — | — | active |
 | `fourchette-et-bikini.fr` | — | — | — | active |
-| `francebleu.fr` | — | — | — | active |
+| `francebleu.fr` | — | — | — | expired |
 | `franceculture.fr` | — | — | — | active |
 | `franceinter.fr` | — | — | — | active |
 | `francemusique.fr` | — | — | — | active |
@@ -89,7 +89,7 @@
 | `groupebpce.fr` | — | — | — | expired |
 | `groupem6.fr` | — | — | — | active |
 | `hellowatt.fr` | — | — | — | active |
-| `ici.fr` | — | — | — | active |
+| `ici.fr` | — | — | — | expired |
 | `icp.fr` | — | recognition | — | active |
 | `idele.fr` | — | — | — | active |
 | `infonie.fr` | — | — | — | active |
@@ -102,7 +102,7 @@
 | `lafabriquedunet.fr` | — | — | — | active |
 | `lafranceinsoumise.fr` | — | — | — | expired |
 | `lancome.fr` | — | recognition | — | active |
-| `lannuaire.service-public.gouv.fr` | — | — | — | active |
+| `lannuaire.service-public.gouv.fr` | — | — | — | expired |
 | `laposte.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `laroche-posay.fr` | — | recognition | — | active |
 | `ledenicheur.fr` | — | — | — | active |
@@ -129,7 +129,7 @@
 | `mouv.fr` | — | — | — | active |
 | `msa.fr` | — | — | — | active |
 | `museeairespace.fr` | — | — | — | active |
-| `museepicassoparis.fr` | — | — | — | active |
+| `museepicassoparis.fr` | — | — | — | expired |
 | `naolib.fr` | — | recognition | — | active |
 | `nosgestesclimat.fr` | — | — | — | active |
 | `notino.fr` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
@@ -147,7 +147,7 @@
 | `radiofrance.fr` | — | — | — | active |
 | `red-by-sfr.fr` | — | — | — | active |
 | `regafi.fr` | — | — | — | active |
-| `registre-numerique.fr` | — | — | — | active |
+| `registre-numerique.fr` | — | — | — | expired |
 | `renault.fr` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `rtl.fr` | — | — | — | active |
 | `rtl2.fr` | — | — | — | active |
@@ -155,8 +155,8 @@
 | `sante.fr` | — | — | — | expired |
 | `secourspopulaire.fr` | — | — | — | active |
 | `sengager.fr` | — | — | — | expired |
-| `service-public.fr` | — | — | — | active |
-| `service-public.gouv.fr` | — | — | — | active |
+| `service-public.fr` | — | — | — | expired |
+| `service-public.gouv.fr` | — | — | — | expired |
 | `sfr.fr` | — | — | — | active |
 | `silae.fr` | — | — | — | active |
 | `skeptikon.fr` | — | — | — | expired |
@@ -171,13 +171,13 @@
 | `toogoodtogo.fr` | — | — | — | active |
 | `treatwell.fr` | — | — | — | active |
 | `tribunedelyon.fr` | — | — | — | active |
-| `trustedshops.fr` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
+| `trustedshops.fr` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | expired |
 | `turbo.fr` | — | — | — | active |
 | `u-cergy.fr` | — | recognition | — | active |
 | `uca.fr` | — | recognition | — | active |
 | `unaf.fr` | — | — | — | active |
 | `unice.fr` | — | recognition | — | active |
-| `unistra.fr` | [policy](https://unistra.fr/.well-known/policy.txt) | — | — | active |
+| `unistra.fr` | [policy](https://unistra.fr/.well-known/policy.txt) | — | — | expired |
 | `univ-cotedazur.fr` | — | recognition | — | active |
 | `univ-nantes.fr` | — | recognition | — | active |
 | `univ-perp.fr` | — | recognition | — | active |

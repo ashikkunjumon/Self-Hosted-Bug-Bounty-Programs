@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-422 programs.
+424 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@
 | `betano-vstup.cz` | — | — | — | retired |
 | `bezpecnyinternet.cz` | — | — | — | active |
 | `biano.cz` | — | — | — | retired |
+| `bikestream.cz` | — | — | — | active |
 | `billboard.cz` | — | — | — | active |
 | `biskupstvi.cz` | — | — | — | active |
 | `blue-style.cz` | — | — | — | active |
@@ -54,8 +55,8 @@
 | `cdv.gov.cz` | — | — | — | active |
 | `cebia.cz` | — | — | — | active |
 | `celeceskoctedetem.cz` | — | — | — | retired |
-| `celnisprava.cz` | — | — | — | active |
-| `celnisprava.gov.cz` | — | — | — | active |
+| `celnisprava.cz` | — | — | — | retired |
+| `celnisprava.gov.cz` | — | — | — | retired |
 | `ceskatelevize.cz` | — | — | — | active |
 | `ceskestavby.cz` | [policy](https://www.ceskyinternet.cz/privat-policy.html) | — | — | active |
 | `cesnet.cz` | [policy](https://csirt.cesnet.cz/en/vulnerability_report) | — | — | active |
@@ -173,7 +174,7 @@
 | `irop.gov.cz` | — | — | — | active |
 | `irozhlas.cz` | — | — | — | active |
 | `isover.cz` | — | — | — | active |
-| `ittrade.cz` | — | — | — | active |
+| `ittrade.cz` | — | — | — | expired |
 | `jablotron.cz` | — | — | — | active |
 | `jenprace.cz` | — | — | — | active |
 | `jewishmuseum.cz` | — | — | — | active |
@@ -188,6 +189,7 @@
 | `ketodiet.cz` | — | — | — | expired |
 | `kinoaero.cz` | — | — | — | active |
 | `kinolucerna.cz` | — | — | — | active |
+| `kinosvetozor.cz` | — | — | — | active |
 | `klaus.cz` | — | — | — | expired |
 | `klicek.cz` | — | — | — | active |
 | `klik.cz` | [policy](https://www.klik.cz/security-policy.txt) | — | — | active |
@@ -203,7 +205,7 @@
 | `kraj-lbc.cz` | — | — | — | active |
 | `kraloveskoly.cz` | — | — | — | active |
 | `krimi-plzen.cz` | — | — | — | active |
-| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | retired |
+| `kupi.cz` | [policy](https://napoveda.seznam.cz/cz/smluvni-podminky/podminky-kupi-cz/) | — | — | active |
 | `kvaltex.cz` | — | — | — | active |
 | `lacollezione.cz` | — | — | — | active |
 | `laskakit.cz` | — | — | — | active |
@@ -288,7 +290,7 @@
 | `penzion.cz` | — | — | — | active |
 | `pernikova-chaloupka.cz` | — | — | — | active |
 | `petcenter.cz` | — | — | — | active |
-| `phoca.cz` | [policy](https://github.com/PhocaCz/PhocaCz/blob/main/SECURITY.md) | — | — | active |
+| `phoca.cz` | [policy](https://github.com/PhocaCz/PhocaCz/blob/main/SECURITY.md) | — | — | expired |
 | `pilulka.cz` | — | — | — | active |
 | `planetaher.cz` | — | — | — | active |
 | `pluxee.cz` | [policy](https://vdp.pluxee.app/p/Policy) | — | — | active |
@@ -334,7 +336,7 @@
 | `scorespin.cz` | — | — | — | active |
 | `scorewin.cz` | — | — | — | retired |
 | `search.seznam.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
-| `seduo.cz` | [policy](https://www.almacareer.com/vulnerability-disclosure) | — | yes | active |
+| `seduo.cz` | [policy](https://www.almacareer.com/vulnerability-disclosure) | — | yes | expired |
 | `seznam.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `seznamzpravy.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `shoptet.cz` | — | — | — | active |
@@ -352,7 +354,7 @@
 | `sreality.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `srovnejto.cz` | [policy](https://www.srovnejto.cz/security-policy.txt) | — | — | active |
 | `staropramen.cz` | — | — | — | active |
-| `stopnasili.cz` | — | — | — | active |
+| `stopnasili.cz` | — | — | — | expired |
 | `stormware.cz` | — | — | — | expired |
 | `strahovskyklaster.cz` | — | — | — | active |
 | `stream.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |

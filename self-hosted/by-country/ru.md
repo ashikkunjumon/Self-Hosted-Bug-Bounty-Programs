@@ -16,7 +16,7 @@
 | `cian.ru` | — | — | — | active |
 | `cloud.ru` | — | monetary | — | active |
 | `connect.ok.ru` | — | — | — | active |
-| `drevo-info.ru` | — | — | — | active |
+| `drevo-info.ru` | — | — | — | expired |
 | `drive2.ru` | — | — | — | active |
 | `drweb.ru` | — | — | — | active |
 | `farpost.ru` | — | — | — | active |
@@ -45,7 +45,7 @@
 | `tbank.ru` | — | — | — | active |
 | `tutu.ru` | — | — | — | active |
 | `vl.ru` | — | — | — | active |
-| `volsu.ru` | — | — | — | active |
+| `volsu.ru` | — | — | — | expired |
 | `vstu.ru` | [policy](https://docs.moodle.org/dev/Moodle_security_procedures) | — | — | expired |
 | `wikiznanie.ru` | — | — | — | active |
 | `x5.ru` | — | — | — | retired |

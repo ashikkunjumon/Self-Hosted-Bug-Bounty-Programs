@@ -17,7 +17,7 @@
 | `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | retired |
 | `ad-academie.nl` | [policy](https://www.ad-academie.nl/privacystatement/responsible-disclosure) | — | yes | retired |
 | `aedes.nl` | — | — | — | active |
-| `afas.nl` | [policy](https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure) | — | yes | active |
+| `afas.nl` | [policy](https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure) | — | yes | expired |
 | `agroberichtenbuitenland.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `ahk.nl` | — | — | — | active |
 | `airbusdefenceandspacenetherlands.nl` | — | — | — | active |
@@ -29,7 +29,7 @@
 | `allardpierson.nl` | — | — | — | active |
 | `allesoverhetgebit.nl` | — | — | — | active |
 | `allesoversport.nl` | — | — | — | expired |
-| `allianz.nl` | — | — | — | active |
+| `allianz.nl` | — | — | — | expired |
 | `allianzdirect.nl` | — | — | — | expired |
 | `almere.nl` | — | recognition | — | active |
 | `alphenaandenrijn.nl` | — | — | — | active |
@@ -39,8 +39,8 @@
 | `amnesty.nl` | — | — | — | active |
 | `amstelveen.nl` | [policy](https://www.amstelveen.nl/bestuur-organisatie/publicatie/informatieveiligheid-en-privacy_coordinated-vulnerability-disclosure) | — | — | active |
 | `amsterdamumc.nl` | [policy](https://www.amsterdamumc.org/en/responsible-disclosure.htm) | — | — | active |
-| `androidplanet.nl` | — | — | — | active |
-| `androidworld.nl` | — | — | — | active |
+| `androidplanet.nl` | — | — | — | expired |
+| `androidworld.nl` | — | — | — | expired |
 | `antagonist.nl` | [policy](https://www.antagonist.nl/security/) | — | yes | active |
 | `antenna.nl` | — | — | — | active |
 | `anthura.nl` | [policy](https://www.anthura.nl/en/cybersecurity/reporting-a-security-breach) | — | — | expired |
@@ -68,7 +68,7 @@
 | `avl.nl` | [policy](https://www.avl.nl/en/about-the-netherlands-cancer-institute/organization/disclaimer/information-security-and-coordinated-vulnerability-disclosure/) | recognition | — | retired |
 | `avrotros.nl` | [policy](https://www.avrotros.nl/responsible-disclosure~44/) | — | yes | expired |
 | `batavialand.nl` | — | — | — | active |
-| `bdo.nl` | [policy](https://www.bdo.nl/en-gb/about/quality#2) | — | — | active |
+| `bdo.nl` | [policy](https://www.bdo.nl/en-gb/about/quality#2) | — | — | expired |
 | `beeldengeluid.nl` | — | — | — | active |
 | `belastingdienst.nl` | [policy](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) | recognition | — | active |
 | `belsimpel.nl` | [policy](https://www.belsimpel.nl/klantenservice/overbelsimpel/veiligheidenprivacy) | monetary | — | active |
@@ -136,7 +136,7 @@
 | `digitaleoverheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `digitaltrustcenter.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `digitoegankelijk.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `dirk.nl` | [policy](https://dirk.nl/algemene-informatie) | monetary | — | active |
+| `dirk.nl` | [policy](https://dirk.nl/algemene-informatie) | monetary | — | expired |
 | `dji.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `djoser.nl` | — | — | — | active |
 | `dnb.nl` | [policy](https://www.dnb.nl/privacy-en-beveiliging/kwetsbaarheid-melden/) | — | yes | active |
@@ -176,7 +176,7 @@
 | `firda.nl` | — | — | — | expired |
 | `fletcher.nl` | — | — | — | active |
 | `flevoland.nl` | [policy](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) | — | yes | active |
-| `fme.nl` | — | — | — | active |
+| `fme.nl` | — | — | — | expired |
 | `fmo.nl` | — | — | — | active |
 | `fok.nl` | — | — | — | active |
 | `fontys.nl` | [policy](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) | monetary | yes | retired |
@@ -215,7 +215,7 @@
 | `hetutrechtsarchief.nl` | — | — | — | active |
 | `hilversum.nl` | [policy](https://www.informatiebeveiligingsdienst.nl/responsible-disclosure/) | recognition | — | active |
 | `historischnieuwsblad.nl` | — | — | — | active |
-| `hollandandbarrett.nl` | [policy](https://vdp.hollandandbarrett.com/) | — | — | active |
+| `hollandandbarrett.nl` | [policy](https://vdp.hollandandbarrett.com/) | — | — | expired |
 | `hoorn.nl` | [policy](https://www.hoorn.nl/responsibledisclosure) | swag | yes | active |
 | `hornbach.nl` | — | — | — | active |
 | `hostfact.nl` | [policy](https://www.hostfact.nl/security/) | — | — | retired |
@@ -230,7 +230,7 @@
 | `ideal.nl` | [policy](https://www.ideal.nl/en/coordinated-vulnerability-disclosure) | monetary | yes | active |
 | `idfa.nl` | — | — | — | active |
 | `igj.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `iknl.nl` | [policy](https://iknl.nl/responsible-disclosure) | — | — | active |
+| `iknl.nl` | [policy](https://iknl.nl/responsible-disclosure) | — | — | expired |
 | `ikstopnu.nl` | [policy](https://www.trimbos.nl/over-deze-website/responsible-disclosure/) | — | — | active |
 | `ilent.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `immaterieelerfgoed.nl` | — | — | — | active |
@@ -245,7 +245,7 @@
 | `internetconsultatie.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `interpolis.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `intratuin.nl` | — | — | — | active |
-| `iphoned.nl` | — | — | — | active |
+| `iphoned.nl` | — | — | — | expired |
 | `iplo.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `iss.nl` | [policy](https://www.eur.nl/campus/locaties/campus-woudestein/beveiliging-veiligheid/informatiebeveiliging/responsible-disclosure) | recognition | yes | active |
 | `it-notaris.nl` | [policy](https://it-notaris.nl/responsible-disclosure/) | recognition | yes | retired |
@@ -255,7 +255,7 @@
 | `jeito.nl` | [policy](https://jeito.nl/security-policy.html) | — | — | active |
 | `jeroenboschziekenhuis.nl` | [policy](https://www.jeroenboschziekenhuis.nl/coordinated-vulnerability-disclosure) | — | — | active |
 | `jeugdfondssportencultuur.nl` | [policy](https://jeugdfondssportencultuur.nl/kwetsbaarheid-melden/) | — | — | active |
-| `jeugdjournaal.nl` | [policy](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken) | — | — | active |
+| `jeugdjournaal.nl` | [policy](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken) | — | — | expired |
 | `johancruijffarena.nl` | [policy](https://www.onyourmarks.agency/security-policy/) | monetary | — | active |
 | `jouwweb.nl` | — | — | — | active |
 | `justis.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
@@ -283,7 +283,7 @@
 | `l1nieuws.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `landelijkregisterkinderopvang.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `leergeld.nl` | [policy](https://www.platecms.com/responsible-disclosure) | recognition | yes | active |
-| `leeuwarden.nl` | [policy](https://www.leeuwarden.nl/nl/responsible-disclosure) | monetary | — | active |
+| `leeuwarden.nl` | [policy](https://www.leeuwarden.nl/nl/responsible-disclosure) | monetary | — | expired |
 | `leiden.nl` | [policy](https://gemeente.leiden.nl/formulieren/melding-van-een-beveiligingslek-of-ict-probleem/) | — | — | active |
 | `leidenuniv.nl` | [policy](https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf) | monetary | — | expired |
 | `letsserve.nl` | [policy](https://www.letsserve.nl/over-ons/responsible-disclosure-beleid/) | — | — | expired |
@@ -293,7 +293,7 @@
 | `linqhost.nl` | [policy](https://kb.linqhost.nl/portal/en/kb/articles/responsible-disclosure-and-bug-bounty-notifications) | monetary | — | active |
 | `logius.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `loketgezondleven.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `longfonds.nl` | — | — | — | active |
+| `longfonds.nl` | — | — | — | expired |
 | `lumc.nl` | [policy](https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/) | recognition | yes | active |
 | `lumero.nl` | [policy](https://lumero.nl/nl/security/) | — | yes | active |
 | `maasschilder-limburg.nl` | — | — | — | active |
@@ -302,7 +302,7 @@
 | `managementboek.nl` | — | — | — | active |
 | `maritiemmuseum.nl` | — | — | — | active |
 | `marketingfacts.nl` | — | — | — | active |
-| `marktplaats.nl` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | active |
+| `marktplaats.nl` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | expired |
 | `mastodon.nl` | [policy](https://www.procolix.eu/en/abuse) | — | — | active |
 | `mediacourant.nl` | — | — | — | active |
 | `mediawijsheid.nl` | — | — | — | expired |
@@ -326,7 +326,7 @@
 | `nationaalarchief.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `nationaleombudsman.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `naturalis.nl` | [policy](https://www.naturalis.nl/en/responsible-disclosure) | — | — | retired |
-| `natuurmonumenten.nl` | — | — | — | active |
+| `natuurmonumenten.nl` | — | — | — | expired |
 | `ncsc.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `nctv.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `nd.nl` | — | — | — | active |
@@ -361,8 +361,8 @@
 | `nporadio2.nl` | — | recognition | — | active |
 | `nporadio4.nl` | — | recognition | — | active |
 | `nporadio5.nl` | — | recognition | — | active |
-| `ns.nl` | [policy](https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf) | monetary | — | active |
-| `nsinternational.nl` | [policy](https://www.ns.nl/binaries/_ht_1462869713821/content/assets/ns-en/about-ns/2016/statement-responsible-disclosure-engels-20160428.pdf) | monetary | — | active |
+| `ns.nl` | [policy](https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf) | monetary | — | expired |
+| `nsinternational.nl` | [policy](https://www.ns.nl/binaries/_ht_1462869713821/content/assets/ns-en/about-ns/2016/statement-responsible-disclosure-engels-20160428.pdf) | monetary | — | expired |
 | `ntvg.nl` | [policy](https://www.ntvg.nl/disclaimer) | — | yes | expired |
 | `nuffic.nl` | [policy](https://www.nuffic.nl/over-nuffic/contact/kwetsbaarheid-melden) | — | yes | active |
 | `nvb.nl` | — | — | — | active |
@@ -396,7 +396,7 @@
 | `oranjefonds.nl` | — | — | — | active |
 | `oudersvannu.nl` | — | monetary | — | active |
 | `overheid.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `overijssel.nl` | [policy](https://www.overijssel.nl/over-overijssel/informatiebeveiliging/) | — | — | active |
+| `overijssel.nl` | [policy](https://www.overijssel.nl/over-overijssel/informatiebeveiliging/) | — | — | expired |
 | `paleisamsterdam.nl` | — | — | — | expired |
 | `parktheater.nl` | — | — | — | active |
 | `partijvoordedieren.nl` | [policy](https://www.partijvoordedieren.nl/responsible-disclosure) | — | — | expired |
@@ -410,7 +410,7 @@
 | `pricewise.nl` | — | — | — | retired |
 | `primera.nl` | — | — | — | active |
 | `prorail.nl` | [policy](https://www.prorail.nl/responsible-disclosure) | — | yes | active |
-| `provincie-utrecht.nl` | — | — | — | active |
+| `provincie-utrecht.nl` | — | — | — | expired |
 | `psv.nl` | — | — | — | active |
 | `pwn.nl` | — | — | — | active |
 | `qalmsecurity.nl` | — | — | — | active |
@@ -436,7 +436,7 @@
 | `rijkswaterstaat.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `rivm.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `rocva.nl` | [policy](https://www.rocva.nl/responsible-disclosure) | — | — | expired |
-| `rotterdam.nl` | [policy](https://www.rotterdam.nl/responsible-disclosure) | — | — | active |
+| `rotterdam.nl` | [policy](https://www.rotterdam.nl/responsible-disclosure) | — | — | expired |
 | `royal-house.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `rtvdrenthe.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
 | `rtvnoord.nl` | [policy](https://www.regiogroei.nl/responsible-disclosure) | — | yes | active |
@@ -478,7 +478,7 @@
 | `studiekeuze123.nl` | — | — | — | expired |
 | `studio040.nl` | — | — | — | active |
 | `studyinholland.nl` | [policy](https://www.nuffic.nl/onderwerpen/over-ons/kwetsbaarheid-melden) | — | yes | active |
-| `sudwestfryslan.nl` | [policy](https://sudwestfryslan.nl/responsible-disclosure/) | swag | — | active |
+| `sudwestfryslan.nl` | [policy](https://sudwestfryslan.nl/responsible-disclosure/) | swag | — | expired |
 | `sunweb.nl` | — | — | — | active |
 | `surf.nl` | [policy](https://www.surf.nl/en/responsible-disclosure) | recognition | yes | active |
 | `surfnet.nl` | [policy](https://www.surf.nl/en/responsible-disclosure) | recognition | yes | active |
@@ -494,7 +494,7 @@
 | `treatwell.nl` | — | — | — | active |
 | `trimbos.nl` | [policy](https://www.trimbos.nl/over-deze-website/responsible-disclosure/) | — | — | active |
 | `triodos.nl` | — | — | — | active |
-| `trustedshops.nl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
+| `trustedshops.nl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | expired |
 | `tudelft.nl` | [policy](https://www.tudelft.nl/responsible-disclosure-van-kwetsbaarheden) | monetary | yes | active |
 | `tue.nl` | [policy](https://assets.w3.tue.nl/w/fileadmin/content/universiteit/diensten/IMS/RFC2350_1.10.pdf) | monetary | — | active |
 | `tui.nl` | [policy](https://vdp.tui.com/p/Policy) | — | — | expired |
@@ -547,7 +547,7 @@
 | `wodc.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `woonbond.nl` | — | — | — | active |
 | `wrr.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
-| `wur.nl` | [policy](https://www.wur.nl/sites/default/files/2025-11/2021-WUR-Information-Security-policy.pdf) | monetary | — | active |
+| `wur.nl` | [policy](https://www.wur.nl/sites/default/files/2025-11/2021-WUR-Information-Security-policy.pdf) | monetary | — | expired |
 | `xel.nl` | — | — | — | expired |
 | `xpos.nl` | [policy](https://www.xpos.nl/security.html) | monetary | yes | active |
 | `youngcapital.nl` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |
@@ -557,7 +557,7 @@
 | `zilverenkruis.nl` | [policy](https://achmea.nl/en/responsible-disclosure) | swag | — | active |
 | `zoek.officielebekendmakingen.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `zoetermeer.nl` | [policy](https://www.zoetermeer.nl/beveiliginglek-of-datalek-melden) | monetary | — | active |
-| `zonnet.nl` | — | — | — | active |
+| `zonnet.nl` | — | — | — | expired |
 | `zoover.nl` | — | — | — | retired |
 | `zorginstituutnederland.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `zorgvoorbeter.nl` | — | — | — | active |

@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-666 programs.
+670 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@
 | `aacounty.org` | [policy](https://www.aacounty.org/oit/vulnerability-disclosure-program) | monetary | — | retired |
 | `accorhotels.com` | — | — | — | active |
 | `acronis.com` | — | — | — | active |
-| `add.my.yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `add.my.yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `addigy.com` | [policy](https://addigy.com/responsible-disclosure/) | — | yes | retired |
 | `additudemag.com` | — | — | — | active |
 | `addons.opera.com` | [policy](https://security.opera.com/policy/) | monetary | — | active |
@@ -44,14 +44,14 @@
 | `anaconda.org` | — | — | — | expired |
 | `anthropic.com` | [policy](https://www.anthropic.com/responsible-disclosure-policy) | monetary | yes | active |
 | `anz.com` | — | — | — | active |
-| `appian.com` | — | — | — | active |
+| `appian.com` | — | — | — | expired |
 | `aquasec.com` | [policy](https://www.aquasec.com/trust/security/responsible-disclosure-program/) | — | — | retired |
 | `arc.net` | [policy](https://hackerone.com/bcny) | — | — | active |
 | `archer.com` | [policy](https://archer.com/responsible-disclosure) | — | — | active |
-| `asana.com` | [policy](https://bugcrowd.com/asana) | monetary | — | active |
+| `asana.com` | [policy](https://bugcrowd.com/asana) | monetary | — | expired |
 | `astronomer.io` | [policy](https://trust.astronomer.io/) | — | — | active |
 | `attendohr.com` | [policy](https://attendohr.com/security) | monetary | yes | retired |
-| `audemarspiguet.com` | — | — | — | active |
+| `audemarspiguet.com` | — | — | — | expired |
 | `auth0.com` | [policy](https://www.okta.com/vulnerability-reporting-policy/) | — | — | active |
 | `automattic.com` | [policy](https://hackerone.com/automattic) | — | — | active |
 | `autoscout24.com` | [policy](https://app.intigriti.com/programs/autoscout/autoscout24-vdp/detail) | monetary | — | active |
@@ -78,11 +78,12 @@
 | `bitdefender.com` | [policy](https://www.bitdefender.com/site/view/bug-bounty.html) | monetary | — | active |
 | `bitgo.com` | — | monetary | — | active |
 | `bitmex.com` | — | monetary | — | active |
+| `bitpanda.com` | [policy](https://bugcrowd.com/bitpanda-og-bb) | monetary | — | active |
 | `bitstamp.net` | [policy](https://hackerone.com/robinhood) | — | — | expired |
 | `bitwarden.com` | [policy](https://hackerone.com/bitwarden) | — | — | active |
 | `blablacar.com` | — | monetary | — | active |
 | `blackbaud.com` | [policy](https://www.blackbaud.com/responsible-disclosure) | — | — | retired |
-| `blm.gov` | [policy](https://bugcrowd.com/engagements/blm-vdp) | — | — | active |
+| `blm.gov` | [policy](https://bugcrowd.com/engagements/blm-vdp) | — | — | expired |
 | `blockchain.com` | [policy](https://bugcrowd.com/engagements/blockchain-dot-com https://hackenproof.com/programs/blockchain-dot-com) | — | — | active |
 | `blockchain.info` | [policy](https://bugcrowd.com/engagements/blockchain-dot-com https://hackenproof.com/programs/blockchain-dot-com) | — | — | active |
 | `bmw-m.com` | [policy](https://www.bmwgroup.com/en/general/Security.html) | monetary | — | active |
@@ -118,7 +119,7 @@
 | `classdojo.com` | [policy](https://bugcrowd.com/engagements/classdojo) | monetary | — | expired |
 | `claude.com` | [policy](https://support.claude.com/en/articles/12119250-model-safety-bug-bounty-program) | monetary | — | retired |
 | `claudeusercontent.com` | [policy](https://www.anthropic.com/responsible-disclosure-policy) | monetary | yes | active |
-| `clearme.com` | — | — | — | active |
+| `clearme.com` | — | — | — | expired |
 | `cloudflare.com` | [policy](https://www.cloudflare.com/disclosure/) | monetary | — | active |
 | `cloudsek.com` | [policy](https://www.cloudsek.com/knowledge-base/best-bug-bounty-platforms) | monetary | yes | retired |
 | `cloudunifi.com` | [policy](https://help.cloudunifi.com/security/) | — | yes | active |
@@ -210,7 +211,7 @@
 | `fetlife.com` | — | — | — | active |
 | `fhfa.gov` | [policy](https://www.fhfa.gov/vulnerability-disclosure-policy) | — | — | retired |
 | `figma.com` | [policy](https://hackerone.com/figma) | — | — | active |
-| `finance.yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `finance.yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `findlaw.com` | — | — | — | active |
 | `findmespot.com` | — | — | — | active |
 | `firebounty.com` | [policy](https://vdp.yeswehack.com) | — | — | active |
@@ -223,7 +224,7 @@
 | `flow.com` | [policy](https://hackenproof.com/error) | monetary | — | retired |
 | `fluid.io` | [policy](https://immunefi.com/bug-bounty/instadapp/information/) | monetary | yes | active |
 | `fluidrwa.com` | [policy](https://www.fluidrwa.com/vendors/security-audit-companies) | monetary | — | retired |
-| `flurry.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `flurry.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `flxml.eu` | — | recognition | — | active |
 | `flywire.com` | [policy](https://app.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/) | monetary | — | active |
 | `foodandwine.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -235,13 +236,13 @@
 | `gameforge.com` | [policy](https://security.gameforge.com/en) | — | — | active |
 | `garfieldminusgarfield.net` | [policy](https://hackerone.com/automattic) | — | — | retired |
 | `geckoboard.com` | [policy](https://support.geckoboard.com/en/articles/6055718-report-a-security-vulnerability-and-responsible-disclosure-policies) | monetary | — | retired |
-| `geico.com` | — | — | — | active |
+| `geico.com` | — | — | — | expired |
 | `gene.com` | [policy](https://hackerone.com/roche?view_policy=true) | — | — | active |
 | `generatepress.com` | [policy](https://generatepress.com/security/) | recognition | yes | active |
 | `genius.com` | [policy](https://bugcrowd.com/engagements/Genius-VDP) | — | — | retired |
 | `getpostman.com` | [policy](https://www.postman.com/security/vulnerability-reporting/) | monetary | — | active |
 | `getyourguide.com` | [policy](https://www.getyourguide.com/security) | monetary | — | retired |
-| `gi-de.com` | [policy](https://hackerone.com/giesecke_devrient) | — | — | active |
+| `gi-de.com` | [policy](https://hackerone.com/giesecke_devrient) | — | — | expired |
 | `github.com` | [policy](https://bounty.github.com) | monetary | — | active |
 | `gitlab.com` | [policy](https://hackerone.com/gitlab/) | — | — | active |
 | `glean.com` | [policy](https://bugcrowd.com/engagements/glean-technologies-public) | monetary | — | retired |
@@ -250,6 +251,8 @@
 | `globalstar.com` | — | — | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
+| `grafana.net` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
+| `grafana.org` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |
 | `greencarreports.com` | — | — | — | active |
 | `greenhouse.com` | [policy](https://hackerone.com/greenhouse?type=team) | — | — | expired |
@@ -298,7 +301,7 @@
 | `informatica.com` | [policy](https://www.informatica.com/trust-center/responsible-disclosure-program.html) | recognition | — | retired |
 | `inhabitat.com` | — | — | — | retired |
 | `innovateuk.org` | [policy](https://www.gov.uk/help/report-vulnerability) | — | — | active |
-| `instacart.com` | [policy](https://hackerone.com/instacart) | — | — | active |
+| `instacart.com` | [policy](https://hackerone.com/instacart) | — | — | expired |
 | `instyle.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `intercom-attachments-1.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
 | `intercom-attachments-7.com` | [policy](https://www.bugcrowd.com/resource/standard-disclosure-terms/) | monetary | — | active |
@@ -318,7 +321,7 @@
 | `jumpcloud.com` | [policy](https://jumpcloud.com/vulnerability-disclosure-policy) | monetary | — | retired |
 | `kaseya.com` | [policy](https://www.kaseya.com/trust-center/vulnerability-disclosure-policy/) | monetary | yes | retired |
 | `kayak.com` | [policy](https://www.kayak.com/security/) | monetary | — | active |
-| `keepersecurity.com` | [policy](https://keepersecurity.com/security.html) | monetary | yes | active |
+| `keepersecurity.com` | [policy](https://keepersecurity.com/security.html) | monetary | yes | expired |
 | `kick.com` | — | — | — | expired |
 | `kinto-mobility.eu` | — | monetary | — | expired |
 | `kiwa.com` | [policy](https://www.kiwa.com/en/responsible-disclosure-policy/) | monetary | — | retired |
@@ -378,12 +381,12 @@
 | `mortons.com` | [policy](https://hackerone.com/fertitta_entertainment/__;!!P9vvK-4S!k4OXa2Y5beJxlkD0SgPSR9q2bUGYARLffhrZlhNZRhTus-7yk61IeDxnRaufmK0V8GQVvqvI09Tr4dxWeHU$) | recognition | — | expired |
 | `motorauthority.com` | — | — | — | active |
 | `mtpelerin.com` | [policy](https://www.mtpelerin.com/responsible-disclosure-policy) | monetary | — | retired |
-| `murena.io` | [policy](https://hackerone.com/nextcloud) | — | — | active |
+| `murena.io` | [policy](https://hackerone.com/nextcloud) | — | — | expired |
 | `my.xfinity.com` | [policy](https://www.xfinity.com/vulnerabilityreport) | monetary | — | retired |
 | `mydomaine.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `myemma.com` | [policy](https://myemma.com/trust/security) | monetary | — | expired |
 | `myetherwallet.com` | [policy](https://hackerone.com/myetherwallet) | — | — | retired |
-| `myfitnesspal.com` | [policy](https://bugcrowd.com/engagements/myfitnesspal-mbb) | monetary | — | active |
+| `myfitnesspal.com` | [policy](https://bugcrowd.com/engagements/myfitnesspal-mbb) | monetary | — | expired |
 | `myrecipes.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `nasa.gov` | [policy](https://www.nasa.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `natwest.com` | [policy](https://bugcrowd.com/natwest-vdp) | — | — | active |
@@ -408,7 +411,7 @@
 | `nodejs.org` | [policy](https://github.com/nodejs/node/security/policy#security) | monetary | — | active |
 | `nolo.com` | — | — | — | retired |
 | `nonkyc.io` | [policy](https://hackenproof.com/programs/nonkyc-dot-io) | monetary | — | active |
-| `nordantech.com` | [policy](https://www.nordantech.com/bounty) | monetary | yes | active |
+| `nordantech.com` | [policy](https://www.nordantech.com/bounty) | monetary | yes | expired |
 | `northwesternmutual.com` | [policy](https://bugcrowd.com/engagements/northwestern-mutual-mbb-og) | monetary | — | active |
 | `norwegian.com` | — | — | — | expired |
 | `notion.com` | [policy](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) | — | yes | active |
@@ -422,16 +425,16 @@
 | `omarchy.org` | [policy](https://omarchy.org/security) | swag | — | active |
 | `ondeck.com` | [policy](https://www.ondeck.com/security-policy) | monetary | — | retired |
 | `oohcams.com` | [policy](https://hackerone.com/chaturbate?type=team&view_policy=true) | — | — | active |
-| `ookla.com` | [policy](https://security.ookla.com) | — | — | active |
+| `ookla.com` | [policy](https://security.ookla.com) | — | — | expired |
 | `openai.com` | [policy](https://openai.com/policies/coordinated-vulnerability-disclosure-policy) | monetary | — | active |
-| `opensea.io` | [policy](https://bugcrowd.com/opensea) | monetary | — | active |
+| `opensea.io` | [policy](https://bugcrowd.com/opensea) | monetary | — | expired |
 | `opera.com` | [policy](https://security.opera.com/policy/) | monetary | — | active |
 | `opm.gov` | [policy](https://www.opm.gov/vulnerability-disclosure-policy/) | monetary | yes | retired |
 | `ory.com` | [policy](https://www.ory.com/docs/ecosystem/security) | — | — | active |
 | `oshrc.gov` | [policy](https://www.oshrc.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `ourfabriq.com` | [policy](https://ourfabriq.com/responsible-disclosure-policy) | monetary | yes | retired |
 | `outbrain.com` | [policy](https://www.outbrain.com/security/bug-bounty/) | monetary | yes | active |
-| `overture.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `overture.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `ovh.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
 | `ovhcloud.com` | [policy](https://yeswehack.com/programs/ovh) | monetary | — | active |
 | `ox.io` | [policy](https://vdp.open-xchange.com/) | — | — | expired |
@@ -452,7 +455,7 @@
 | `pluralsight.com` | [policy](https://hackerone.com/pluralsight) | — | — | active |
 | `polleverywhere.com` | [policy](https://www.polleverywhere.com/responsible-disclosure) | monetary | — | expired |
 | `portofantwerp.com` | [policy](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) | — | — | active |
-| `postman.com` | [policy](https://www.postman.com/security/vulnerability-reporting/) | monetary | — | active |
+| `postman.com` | [policy](https://www.postman.com/security/vulnerability-reporting/) | monetary | — | expired |
 | `postmarkapp.com` | [policy](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) | monetary | yes | retired |
 | `pprune.org` | — | — | — | active |
 | `profitwell.com` | [policy](https://www.paddle.com/vulnerability-disclosure-policy) | recognition | — | active |
@@ -498,6 +501,7 @@
 | `scale.com` | [policy](https://scale.com/legal/security) | — | — | expired |
 | `schlage.com` | [policy](https://hackerone.com/allegion) | — | — | expired |
 | `scout.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
+| `secure.actblue.com` | [policy](https://secure.actblue.com/content/security) | — | — | expired |
 | `security.target.com` | [policy](https://security.target.com/vdp/) | — | yes | retired |
 | `securityintelligence.com` | — | — | — | active |
 | `sendsafely.com` | [policy](https://explore.sendsafely.com/security/bug-bounty/) | monetary | — | retired |
@@ -530,8 +534,8 @@
 | `sonatype.com` | [policy](https://www.sonatype.com/report-a-security-vulnerability) | monetary | — | retired |
 | `soundtrack.io` | [policy](https://app.intigriti.com/programs/syb/soundtrackyourbrand/detail) | monetary | — | active |
 | `southernliving.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `speedtest.net` | [policy](https://security.ookla.com) | — | — | active |
-| `speedtestcustom.com` | [policy](https://security.ookla.com) | — | — | active |
+| `speedtest.net` | [policy](https://security.ookla.com) | — | — | expired |
+| `speedtestcustom.com` | [policy](https://security.ookla.com) | — | — | expired |
 | `splitcoaststampers.com` | — | — | — | retired |
 | `springernature.com` | [policy](https://www.springernature.com/gp/info/disclosure) | recognition | — | retired |
 | `stackexchange.com` | [policy](https://stackexchange.com/about/security) | recognition | — | retired |
@@ -542,7 +546,7 @@
 | `stellar.org` | [policy](https://stellar.org/grants-and-funding/bug-bounty) | monetary | — | retired |
 | `streamlabs.com` | [policy](https://hackerone.com/logitech) | — | — | active |
 | `streeteasy.com` | [policy](https://hackerone.com/zillowgroup) | recognition | — | active |
-| `stripe.com` | [policy](https://hackerone.com/stripe#overview) | — | — | active |
+| `stripe.com` | [policy](https://hackerone.com/stripe#overview) | — | — | expired |
 | `sulzer.com` | — | — | — | active |
 | `sumsub.com` | — | — | — | active |
 | `sumup.com` | [policy](https://www.sumup.com/bug-bounty-program/) | monetary | — | active |
@@ -555,7 +559,7 @@
 | `sysaid.com` | [policy](https://www.sysaid.com/responsible-disclosure) | — | — | retired |
 | `teamsnap.com` | [policy](https://www.teamsnap.com/responsible-disclosure-policy) | — | — | retired |
 | `teamviewer.com` | — | monetary | — | active |
-| `telekom.com` | [policy](https://www.telekom.com/bug-bounty-program) | monetary | yes | active |
+| `telekom.com` | [policy](https://www.telekom.com/bug-bounty-program) | monetary | yes | expired |
 | `telerik.com` | [policy](https://www.progress.com/security) | — | — | active |
 | `tenable.com` | [policy](https://www.tenable.com/security/report) | recognition | — | active |
 | `thebalance.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -571,7 +575,7 @@
 | `thetileapp.com` | — | — | — | retired |
 | `thinkful.com` | [policy](https://www.chegg.com/skills/) | monetary | — | retired |
 | `thoughtco.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `threema.com` | — | monetary | — | active |
+| `threema.com` | — | monetary | — | expired |
 | `timeanddate.com` | [policy](https://hackerone.com/timeanddate) | monetary | — | expired |
 | `timhortons.com` | [policy](https://www.timhortons.ca/report-security-issue) | — | — | active |
 | `tomtom.com` | [policy](https://www.tomtom.com/responsible-disclosure/) | — | — | retired |
@@ -589,7 +593,7 @@
 | `tumblr.com` | [policy](https://hackerone.com/automattic) | — | — | active |
 | `turborepo.dev` | [policy](https://security.vercel.com/) | — | — | active |
 | `tuv.com` | — | monetary | — | retired |
-| `tw.bid.yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `tw.bid.yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `tweakers.net` | [policy](https://tweakers.net/info/responsible-disclosure/) | monetary | — | active |
 | `twitter.com` | — | — | — | expired |
 | `ubnt.com` | [policy](https://ui.com/security/) | monetary | — | active |
@@ -602,7 +606,7 @@
 | `ultimateears.com` | [policy](https://hackerone.com/logitech) | — | — | active |
 | `unesco.org` | [policy](https://www.unesco.org/en/vulnerability-disclosure) | recognition | — | retired |
 | `unibet.com` | — | monetary | — | active |
-| `unico.io` | — | — | — | active |
+| `unico.io` | — | — | — | expired |
 | `unrealengine.com` | [policy](https://hackerone.com/epicgames) | — | — | active |
 | `uphold.com` | [policy](https://app.intigriti.com/programs/Uphold/upholdcom/detail) | monetary | — | active |
 | `upstart.com` | — | monetary | — | active |
@@ -615,7 +619,7 @@
 | `vanguard.com` | [policy](https://investor.vanguard.com/trust-security/vulnerability-disclosure-program) | — | — | retired |
 | `veeam.com` | [policy](https://hackerone.com/veeam?type=team) | — | — | expired |
 | `vercel.com` | [policy](https://security.vercel.com/) | — | — | active |
-| `verizonmedia.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `verizonmedia.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `verywell.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `verywellfit.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `verywellhealth.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -652,18 +656,18 @@
 | `wordpress.net` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `wordpress.org` | [policy](https://make.wordpress.org/core/handbook/testing/reporting-security-vulnerabilities/) | swag | — | active |
 | `workopolis.com` | [policy](https://www.indeed.com/legal?hl=en&from=gnav-homepage#ivrp) | monetary | — | retired |
-| `world.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | active |
-| `worldcoin.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | active |
+| `world.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | expired |
+| `worldcoin.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | expired |
 | `wp.com` | [policy](https://hackerone.com/automattic) | — | — | active |
 | `wpguardian.com` | — | — | — | active |
 | `wpguardian.io` | — | — | — | active |
 | `x.com` | — | — | — | expired |
 | `xfinity.com` | [policy](https://www.xfinity.com/vulnerabilityreport) | monetary | — | retired |
-| `xnxx.com` | — | — | — | active |
-| `xvideos.com` | — | — | — | active |
-| `yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `xnxx.com` | — | — | — | expired |
+| `xvideos.com` | — | — | — | expired |
+| `yahoo.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `yahoo.net` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | retired |
-| `yahooinc.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | active |
+| `yahooinc.com` | [policy](https://legal.yahoo.com/xw/en/yahoo/coordinated-vulnerability-disclosure-program-policy/index.html) | monetary | — | expired |
 | `yelp.com` | [policy](https://hackerone.com/yelp?view_policy=true) | — | — | active |
 | `yeswehack.com` | [policy](https://vdp.yeswehack.com) | — | — | active |
 | `zendesk.com` | [policy](https://www.zendesk.com/company/policies-and-guidelines/responsible-disclosure-policy/) | — | — | active |

@@ -13,7 +13,7 @@
 | `linkedin.com.br` | [policy](https://hackerone.com/linkedin?view_policy=true) | — | — | active |
 | `momondo.com.br` | [policy](https://www.kayak.com/security/) | monetary | — | active |
 | `nubank.com.br` | — | monetary | — | active |
-| `quintoandar.com.br` | [policy](https://bugcrowd.com/engagements/quintoandar) | monetary | — | active |
+| `quintoandar.com.br` | [policy](https://bugcrowd.com/engagements/quintoandar) | monetary | — | expired |
 | `randstad.com.br` | [policy](https://www.randstad.com/report-a-security-problem/) | — | — | active |
 | `roche.com.br` | [policy](https://hackerone.com/roche?view_policy=true) | — | — | active |
 | `webnode.com.br` | [policy](https://www.webnode.com/.well-known/security-policy.html) | — | yes | active |

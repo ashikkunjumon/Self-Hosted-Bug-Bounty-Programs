@@ -18,6 +18,6 @@
 | `swile.co` | [policy](https://swile.co/security/disclosure-policy.txt) | recognition | — | active |
 | `syott.co` | [policy](https://syott.co/en/legal/vulnerability/) | monetary | yes | active |
 | `teamevo.co` | [policy](https://teamevo.co/vulnerability-disclosure-policy) | — | yes | active |
-| `vista.co` | [policy](https://www.vista.co/responsible-disclosure-policy) | recognition | — | active |
+| `vista.co` | [policy](https://www.vista.co/responsible-disclosure-policy) | recognition | — | expired |
 | `zelp.co` | [policy](https://www.zelp.co/vulnerability-disclosure-policy/) | — | — | retired |
 | `zip.co` | [policy](https://zip.co/vulnerability-disclosure-program) | — | — | retired |

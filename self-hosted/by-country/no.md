@@ -19,7 +19,7 @@
 | `barentswatch.no` | — | — | — | active |
 | `bauhaus.no` | — | — | — | retired |
 | `bdo.no` | — | — | — | expired |
-| `berg-hansen.no` | — | — | — | active |
+| `berg-hansen.no` | — | — | — | expired |
 | `bfk.no` | — | — | — | active |
 | `bgnett.no` | — | — | — | active |
 | `bnbank.no` | — | — | — | active |
@@ -52,7 +52,7 @@
 | `eiendomsmegler1.no` | — | — | — | active |
 | `einnsyn.no` | [policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386) | recognition | yes | active |
 | `elektroimportoren.no` | — | — | — | active |
-| `eliteserien.no` | — | recognition | — | active |
+| `eliteserien.no` | — | recognition | — | expired |
 | `elon.no` | — | — | — | active |
 | `elvia.no` | — | — | — | expired |
 | `enova.no` | — | recognition | — | expired |
@@ -79,7 +79,7 @@
 | `fylkesmannen.no` | — | — | — | retired |
 | `gear4music.no` | — | — | — | active |
 | `gettyimages.no` | — | — | — | retired |
-| `gjensidige.no` | — | — | — | active |
+| `gjensidige.no` | — | — | — | expired |
 | `glava.no` | — | — | — | active |
 | `gomibo.no` | [policy](https://www.gomibo.no/kundeservice/om-gomibo/sikkerhet-personvern) | — | — | active |
 | `help.no` | — | — | — | active |
@@ -94,12 +94,12 @@
 | `helse-vest.no` | — | — | — | active |
 | `helsenorge.no` | [policy](https://nhn.no/.well-known/vulnerability-disclosure.html) | recognition | — | active |
 | `hi.no` | — | — | — | active |
-| `historiskmuseum.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |
+| `historiskmuseum.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | expired |
 | `hnt.no` | — | — | — | active |
 | `ice.no` | — | — | — | retired |
 | `idag.no` | — | — | — | expired |
 | `idporten.no` | [policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386) | recognition | yes | active |
-| `idunn.no` | — | — | — | active |
+| `idunn.no` | — | — | — | expired |
 | `imr.no` | — | — | — | active |
 | `imusic.no` | — | recognition | — | active |
 | `inet.no` | — | — | — | active |
@@ -144,7 +144,7 @@
 | `nbim.no` | [policy](https://www.nbim.no/en/responsible-disclosure-policy/) | recognition | — | active |
 | `ndla.no` | — | — | — | active |
 | `neat.no` | [policy](https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/) | — | yes | active |
-| `nettskjema.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |
+| `nettskjema.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | expired |
 | `newsweb.no` | [policy](https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure) | — | — | active |
 | `nhf.no` | — | — | — | active |
 | `nhn.no` | [policy](https://nhn.no/.well-known/vulnerability-disclosure.html) | recognition | — | active |
@@ -157,7 +157,7 @@
 | `nordlandssykehuset.no` | — | — | — | active |
 | `nordnet.no` | [policy](https://www.nordnet.se/security-disclosure) | monetary | — | active |
 | `norges-bank.no` | — | — | — | active |
-| `norgeshistorie.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |
+| `norgeshistorie.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | expired |
 | `norgesnasjonalparker.no` | — | — | — | retired |
 | `norid.no` | — | — | — | active |
 | `norsar.no` | — | — | — | active |
@@ -167,7 +167,7 @@
 | `nsd.no` | [policy](https://www.sikt.no/security-policy) | recognition | yes | active |
 | `nsm.no` | — | — | — | active |
 | `nte.no` | — | — | — | active |
-| `ntnu.no` | — | — | — | active |
+| `ntnu.no` | — | — | — | expired |
 | `nuug.no` | — | — | — | expired |
 | `nyemetoder.no` | — | — | — | active |
 | `obos.no` | — | — | — | active |
@@ -182,7 +182,7 @@
 | `p3.no` | [policy](https://info.nrk.no/hjem/responsible-disclosure-policy/) | swag | yes | retired |
 | `paretosec.no` | — | — | — | active |
 | `pilegrimsleden.no` | [policy](https://www.pilegrimsleden.no/security-policy) | recognition | — | active |
-| `politiet.no` | — | — | — | active |
+| `politiet.no` | — | — | — | expired |
 | `posten.no` | — | — | — | active |
 | `poweroffice.no` | — | — | — | active |
 | `prisjakt.no` | — | — | — | active |
@@ -237,7 +237,7 @@
 | `tryg.no` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | retired |
 | `tv2.no` | [policy](https://info.tv2.no/info/artikkel/responsible-disclosure-policy) | swag | yes | active |
 | `udi.no` | — | — | — | active |
-| `uio.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |
+| `uio.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | expired |
 | `uninett.no` | [policy](https://www.sikt.no/security-policy) | recognition | yes | active |
 | `unit.no` | [policy](https://www.sikt.no/security-policy) | recognition | yes | active |
 | `unn.no` | — | — | — | active |
@@ -249,9 +249,9 @@
 | `vetinst.no` | — | — | — | active |
 | `vg.no` | [policy](https://www.schibsted.com/about/security-in-schibsted/schibsted-security-policy/) | — | — | active |
 | `viivilla.no` | — | — | — | active |
-| `vikingtidsmuseet.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | active |
-| `vipps.no` | [policy](https://vdp.vippsmobilepay.com) | — | — | active |
+| `vikingtidsmuseet.no` | [policy](https://cert.uio.no/vulnerability-disclosure-policy.html) | monetary | — | expired |
+| `vipps.no` | [policy](https://vdp.vippsmobilepay.com) | — | — | expired |
 | `vkm.no` | — | — | — | active |
-| `vy.no` | [policy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) | — | yes | active |
+| `vy.no` | [policy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) | — | yes | expired |
 | `wimp.no` | — | — | — | active |
 | `yr.no` | [policy](https://info.nrk.no/hjem/responsible-disclosure-policy/) | swag | yes | expired |

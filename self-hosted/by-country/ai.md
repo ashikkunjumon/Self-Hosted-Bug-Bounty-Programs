@@ -63,7 +63,7 @@
 | `nullify.ai` | [policy](https://docs.nullify.ai/more-info/security) | — | yes | retired |
 | `occludra.ai` | [policy](https://occludra.ai/security) | monetary | — | active |
 | `odin.ai` | [policy](https://0din.ai/policy) | monetary | — | retired |
-| `orbitforms.ai` | [policy](https://useorbitcrm.ai/security) | monetary | yes | active |
+| `orbitforms.ai` | [policy](https://useorbitcrm.ai/security) | recognition | yes | active |
 | `overtheroad.ai` | [policy](https://overtheroad.ai/security) | — | — | active |
 | `persistentcompute.ai` | [policy](https://persistentcompute.ai/security/vulnerability-disclosure) | monetary | yes | active |
 | `plexicus.ai` | [policy](https://www.plexicus.ai/legal/vulnerability-disclosure/) | monetary | yes | active |
@@ -81,7 +81,7 @@
 | `spicychat.ai` | [policy](https://docs.spicychat.ai/security-and-vulnerability-reporting) | recognition | yes | retired |
 | `storehouses.ai` | [policy](https://storehouses.ai/security/bug-bounty) | — | — | active |
 | `tibly.ai` | [policy](https://tibly.ai/security) | — | yes | retired |
-| `tightknit.ai` | [policy](https://tightknit.ai/legal/responsible-disclosure) | monetary | yes | active |
+| `tightknit.ai` | [policy](https://tightknit.ai/legal/responsible-disclosure) | monetary | yes | expired |
 | `transglot.ai` | [policy](https://transglot.ai/legal/vulnerability-disclosure) | recognition | yes | active |
 | `transjt.ai` | [policy](https://transjt.ai/security) | swag | yes | active |
 | `vals.ai` | [policy](https://www.vals.ai/vulnerability-disclosure-program) | recognition | — | active |

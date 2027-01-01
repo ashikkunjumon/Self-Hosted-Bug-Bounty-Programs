@@ -162,7 +162,7 @@
 | `rmfmaxx.pl` | [policy](https://www.rmf.fm/security-policy.txt) | — | — | active |
 | `rmfmaxxx.pl` | [policy](https://www.rmf.fm/security-policy.txt) | — | — | active |
 | `rossmann.pl` | — | — | — | active |
-| `rybnik.com.pl` | — | — | — | active |
+| `rybnik.com.pl` | — | — | — | expired |
 | `sensus.pl` | — | — | — | active |
 | `siepomaga.pl` | [policy](https://fundigic.com/#polityka-komunikacji) | — | — | retired |
 | `skapiec.pl` | — | — | — | active |
@@ -173,9 +173,9 @@
 | `strefabiznesu.pl` | — | — | — | expired |
 | `strefaedukacji.pl` | — | — | — | expired |
 | `stronazdrowia.pl` | — | — | — | expired |
-| `sts.pl` | — | — | — | active |
+| `sts.pl` | — | — | — | expired |
 | `superauto.pl` | — | — | — | active |
-| `swiatczytnikow.pl` | — | — | — | active |
+| `swiatczytnikow.pl` | — | — | — | expired |
 | `syskonf.pl` | — | — | — | active |
 | `tatara.com.pl` | — | — | — | active |
 | `tchibo.pl` | — | — | — | active |
@@ -184,7 +184,7 @@
 | `tlen.pl` | — | — | — | active |
 | `to.com.pl` | — | — | — | expired |
 | `totalmoney.pl` | — | — | — | active |
-| `trustedshops.pl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | active |
+| `trustedshops.pl` | [policy](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) | — | yes | expired |
 | `uokik.gov.pl` | [policy](https://csirt.gov.pl/cee/cyber-security-incident-report/978,Cyber-security-incident-reporting.html) | — | — | active |
 | `urbanity.pl` | — | — | — | retired |
 | `verseo.pl` | — | — | — | active |
