@@ -42,7 +42,7 @@
 | `immutablesoft.github.io` | [policy](https://immutablesoft.github.io/ImmutableEcosystem/) | monetary | — | retired |
 | `infodeck.io` | [policy](https://www.infodeck.io/responsible-disclosure/) | swag | — | retired |
 | `infopeak.io` | [policy](https://infopeak.io/en/security-policy) | swag | yes | active |
-| `isomate.io` | [policy](https://isomate.io/en/security-hall-of-fame-2/) | monetary | yes | retired |
+| `isomate.io` | [policy](https://isomate.io/en/vulnerability-disclosure-policy/) | monetary | yes | active |
 | `kpa.io` | [policy](https://hs.kpa.io/responsible-disclosure-policy) | monetary | yes | retired |
 | `leantime.io` | [policy](https://leantime.io/responsible-disclosure-policy/) | — | — | retired |
 | `ledgerguard.io` | [policy](https://ledgerguard.io/security/responsible-disclosure) | recognition | — | active |

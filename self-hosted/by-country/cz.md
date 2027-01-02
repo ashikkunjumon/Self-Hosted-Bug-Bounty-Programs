@@ -1,6 +1,6 @@
 # Self-hosted programs — CZ
 
-424 programs.
+425 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@
 | `digizone.cz` | — | — | — | active |
 | `ditekrize.cz` | — | — | — | active |
 | `divadlovceletne.cz` | — | — | — | active |
-| `dm.cz` | — | — | — | active |
+| `dm.cz` | — | — | — | expired |
 | `dobryandel.cz` | — | — | — | active |
 | `donio.cz` | — | — | — | active |
 | `dotaceeu.cz` | — | — | — | active |
@@ -240,7 +240,7 @@
 | `mironet.cz` | — | — | — | expired |
 | `mmr.cz` | — | — | — | active |
 | `mmr.gov.cz` | — | — | — | active |
-| `modio.cz` | — | — | — | active |
+| `modio.cz` | — | — | — | retired |
 | `mojedatovaschranka.cz` | [policy](https://www.datovka.gov.cz/.well-known/security-policy.txt) | — | — | retired |
 | `mojeid.cz` | — | — | — | active |
 | `moneta.cz` | [policy](https://www.moneta.cz/bug-bounty) | monetary | yes | retired |
@@ -305,6 +305,7 @@
 | `pracezarohem.cz` | [policy](https://www.almacareer.com/vulnerability-disclosure) | — | yes | active |
 | `praha-vysehrad.cz` | — | — | — | active |
 | `pravo.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
+| `primainspirace.cz` | — | — | — | active |
 | `profimodel.cz` | — | — | — | active |
 | `prolekare.cz` | — | — | — | active |
 | `prozeny.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
@@ -346,7 +347,7 @@
 | `sklarnaharrachov.cz` | — | — | — | active |
 | `sklik.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |
 | `slevomat.cz` | — | — | — | active |
-| `slunecnice.cz` | — | — | — | active |
+| `slunecnice.cz` | — | — | — | retired |
 | `snowboardel.cz` | [policy](https://www.snowboardel.cz/security-policy/) | monetary | yes | active |
 | `spa.cz` | — | — | — | active |
 | `sport.cz` | [policy](https://www.seznam.cz/.well-known/security-policy.html) | monetary | yes | active |

@@ -28,7 +28,7 @@
 | `bruckneruni.at` | — | — | — | active |
 | `bundeskanzleramt.at` | [policy](https://www.bundeskanzleramt.gv.at/themen/cybersicherheit/ansprechstellen.html) | — | — | active |
 | `bundeskriminalamt.at` | [policy](https://www.bmi.gv.at/security-policy/) | monetary | yes | expired |
-| `buwog.at` | — | — | — | active |
+| `buwog.at` | — | — | — | expired |
 | `bvaeb.at` | — | — | — | active |
 | `cal-group.at` | [policy](https://www.glueckimjob.cal-group.at/responsible-disclosure?utm_source=karriere.at&utm_medium=Iventa&utm_campaign=Stellenanzeige) | — | — | active |
 | `capterra.at` | — | — | — | active |
@@ -39,8 +39,8 @@
 | `creditreform.at` | — | — | — | active |
 | `daikin.at` | [policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html) | — | — | active |
 | `decathlon.at` | [policy](https://vdp.decathlon.net) | — | — | active |
-| `dm-drogeriemarkt.at` | — | — | — | active |
-| `dm.at` | — | — | — | active |
+| `dm-drogeriemarkt.at` | — | — | — | expired |
+| `dm.at` | — | — | — | expired |
 | `dmaa.at` | [policy](https://www.dmaa.at/security-policy) | recognition | — | active |
 | `druck.at` | [policy](https://cimpress.com/privacy-security/) | — | — | active |
 | `easyname.at` | [policy](https://www.easyname.com/en/support/easyname/253-bug-bounty-program) | monetary | — | expired |
@@ -104,7 +104,7 @@
 | `lionshome.at` | — | — | — | retired |
 | `lknoe.at` | [policy](https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt) | — | — | active |
 | `lotterien.at` | [policy](https://www.lotterien.at/responsible-disclosure-1-1) | — | — | retired |
-| `meindm.at` | — | — | — | active |
+| `meindm.at` | — | — | — | expired |
 | `metro.at` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
 | `mydays.at` | [policy](https://public-jsmd.s3.eu-central-1.amazonaws.com/Bug-Bounty-Policy-1.3.pdf) | monetary | — | active |
 | `nesslerhof.at` | — | — | — | active |

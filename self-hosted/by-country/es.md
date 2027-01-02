@@ -54,7 +54,7 @@
 | `getapp.es` | — | — | — | active |
 | `gettyimages.es` | — | — | — | retired |
 | `glassdoor.es` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
-| `gomibo.es` | [policy](https://www.gomibo.es/atencion-al-cliente/sobre-gomibo/seguridad-privacidad) | — | — | active |
+| `gomibo.es` | [policy](https://www.gomibo.es/atencion-al-cliente/sobre-gomibo/seguridad-privacidad) | — | — | expired |
 | `gourl.es` | — | — | — | active |
 | `grupo-bosch.es` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `habitissimo.es` | — | — | — | retired |
@@ -95,7 +95,7 @@
 | `sepaesp.es` | [policy](https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html) | monetary | — | active |
 | `slid.es` | — | — | — | active |
 | `sodexo.es` | [policy](https://vdp.sodexo.com) | — | — | expired |
-| `solcasino.es` | — | — | — | active |
+| `solcasino.es` | — | — | — | expired |
 | `somfy.es` | [policy](https://vdp.somfy-group.com/) | — | — | active |
 | `spreadshirt.es` | — | — | — | retired |
 | `studentjob.es` | [policy](https://www.youngcapital.nl/over-yc/security) | monetary | yes | active |

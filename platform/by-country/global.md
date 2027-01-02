@@ -1,6 +1,6 @@
 # Platform-hosted programs — GLOBAL
 
-670 programs.
+669 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -141,8 +141,8 @@
 | `costco.com` | [policy](https://hackerone.com/costco) | — | — | active |
 | `coveo.com` | — | — | — | retired |
 | `covermymeds.com` | [policy](https://www.mckesson.com/cybersecurity/coordinated-vulnerability-disclosure/) | monetary | — | active |
-| `cpanel.com` | — | — | — | active |
-| `cpanel.net` | — | — | — | active |
+| `cpanel.com` | — | — | — | expired |
+| `cpanel.net` | — | — | — | expired |
 | `crawler.ninja` | [policy](https://crawler.ninja/files/security-txt-values.txt) | monetary | yes | retired |
 | `creditkarma.com` | [policy](https://hackerone.com/creditkarma) | — | — | active |
 | `criminaldefenselawyer.com` | — | — | — | active |
@@ -251,7 +251,6 @@
 | `globalstar.com` | — | — | — | active |
 | `goodnotes.com` | [policy](https://hackerone.com/goodnotes) | — | — | active |
 | `grab.com` | [policy](https://hackerone.com/grab?view_policy=true) | — | — | active |
-| `grafana.net` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grafana.org` | [policy](https://grafana.com/security/cve-policy/) | monetary | — | active |
 | `grammarly.com` | [policy](https://hackerone.com/grammarly) | — | — | active |
 | `greencarreports.com` | — | — | — | active |
@@ -451,7 +450,7 @@
 | `pixiv.net` | [policy](https://hackerone.com/pixiv?view_policy=true) | — | — | active |
 | `plaid.com` | — | recognition | — | active |
 | `plausible.io` | [policy](https://plausible.io/vulnerability-disclosure-program) | — | yes | active |
-| `plesk.com` | — | — | — | active |
+| `plesk.com` | — | — | — | expired |
 | `pluralsight.com` | [policy](https://hackerone.com/pluralsight) | — | — | active |
 | `polleverywhere.com` | [policy](https://www.polleverywhere.com/responsible-disclosure) | monetary | — | expired |
 | `portofantwerp.com` | [policy](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) | — | — | active |
@@ -510,13 +509,13 @@
 | `shamelstudio.com` | [policy](https://www.shamelstudio.com/security#vulnerability-disclosure) | — | yes | active |
 | `shape.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
 | `shapesecurity.com` | [policy](https://www.f5.com/support/report-a-vulnerability) | — | — | retired |
-| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | retired |
+| `shopify.com` | [policy](https://hackerone.com/shopify) | — | — | active |
 | `sibreal.org` | [policy](https://www.usagm.gov/vulnerability-disclosure-policy/) | — | — | retired |
 | `sidefx.com` | [policy](https://hackerone.com/sidefx?type=team&view_policy=true) | — | — | active |
 | `signup.com` | [policy](https://signup.com/responsible-disclosure-policy) | recognition | — | retired |
 | `simplisafe.com` | [policy](https://support.simplisafe.com/articles/alarm-events-monitoring/how-do-i-report-a-possible-security-issue-in-the-system/6344792c8e3e4c348d43ebde?lang=en_US) | monetary | — | active |
 | `simplyrecipes.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
-| `sitejet.io` | — | — | — | active |
+| `sitejet.io` | — | — | — | expired |
 | `six-group.com` | — | monetary | — | expired |
 | `sixt.com` | [policy](https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report) | — | — | active |
 | `skechers.com` | — | — | — | expired |
@@ -530,7 +529,7 @@
 | `snapfish.com` | [policy](https://hackerone.com/shutterfly_vdp) | — | — | active |
 | `snowflake.com` | [policy](https://hackerone.com/snowflake) | — | — | active |
 | `snyk.io` | [policy](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) | — | — | active |
-| `socialbee.com` | — | — | — | active |
+| `socialbee.com` | — | — | — | expired |
 | `sonatype.com` | [policy](https://www.sonatype.com/report-a-security-vulnerability) | monetary | — | retired |
 | `soundtrack.io` | [policy](https://app.intigriti.com/programs/syb/soundtrackyourbrand/detail) | monetary | — | active |
 | `southernliving.com` | [policy](https://hackerone.com/dotdashmeredith) | — | — | active |
@@ -645,7 +644,7 @@
 | `wellsfargo.com` | [policy](https://www.wellsfargo.com/privacy-security/fraud/responsible-disclosure-program/) | — | yes | retired |
 | `wetransfer.com` | [policy](https://wetransfer.com/help-center/security-privacy/reporting-a-security-vulnerability) | — | — | retired |
 | `whattoexpect.com` | [policy](https://www.whattoexpect.com/privacy-policy) | monetary | — | retired |
-| `whmcs.com` | — | — | — | active |
+| `whmcs.com` | — | — | — | expired |
 | `wikitravel.org` | — | — | — | retired |
 | `wilmingtontrust.com` | [policy](https://www.wilmingtontrust.com/privacy-security/responsible-disclosure-program) | monetary | yes | retired |
 | `wise.com` | [policy](https://bugcrowd.com/engagements/wise) | monetary | — | active |
@@ -659,8 +658,8 @@
 | `world.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | expired |
 | `worldcoin.org` | [policy](https://hackerone.com/toolsforhumanity) | — | — | expired |
 | `wp.com` | [policy](https://hackerone.com/automattic) | — | — | active |
-| `wpguardian.com` | — | — | — | active |
-| `wpguardian.io` | — | — | — | active |
+| `wpguardian.com` | — | — | — | expired |
+| `wpguardian.io` | — | — | — | expired |
 | `x.com` | — | — | — | expired |
 | `xfinity.com` | [policy](https://www.xfinity.com/vulnerabilityreport) | monetary | — | retired |
 | `xnxx.com` | — | — | — | expired |

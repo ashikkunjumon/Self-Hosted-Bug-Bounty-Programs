@@ -12,7 +12,7 @@
 | `delfi.ee` | — | — | — | active |
 | `eans.ee` | — | recognition | — | expired |
 | `ekspress.ee` | — | — | — | active |
-| `elektrilevi.ee` | — | — | — | active |
+| `elektrilevi.ee` | — | — | — | expired |
 | `elering.ee` | — | — | — | retired |
 | `enefit.ee` | — | — | — | active |
 | `energia.ee` | — | — | — | active |

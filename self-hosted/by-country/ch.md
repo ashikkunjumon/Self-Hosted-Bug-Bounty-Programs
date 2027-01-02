@@ -1,6 +1,6 @@
 # Self-hosted programs — CH
 
-472 programs.
+475 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | `alltron.ch` | — | — | — | expired |
 | `alpiq.ch` | — | — | — | active |
 | `americanexpress.ch` | — | — | — | active |
+| `amnesty.ch` | — | — | — | active |
 | `antiphishing.ch` | — | — | — | active |
 | `anzere.ch` | — | — | — | active |
 | `apfelkiste.ch` | — | — | — | active |
@@ -47,6 +48,7 @@
 | `bissone.ch` | — | — | — | retired |
 | `bitflux.ch` | [policy](https://liip.to/security) | — | yes | active |
 | `bithawk.ch` | — | — | — | active |
+| `bkw.ch` | — | — | — | active |
 | `bl.ch` | — | — | — | active |
 | `blkb.ch` | — | — | — | active |
 | `blt.ch` | — | — | — | active |
@@ -149,7 +151,7 @@
 | `glassdoor.ch` | [policy](https://help.glassdoor.com/s/article/Bug-Bounty-Program?language=en_US) | — | — | retired |
 | `glueckskette.ch` | — | — | — | active |
 | `gmx.ch` | [policy](https://bugbounty.gmx.net) | monetary | — | active |
-| `gomibo.ch` | [policy](https://www.gomibo.ch/de/kundenservice/ueber-gomibo/sicherheitunddatenschutz) | — | — | active |
+| `gomibo.ch` | [policy](https://www.gomibo.ch/de/kundenservice/ueber-gomibo/sicherheitunddatenschutz) | — | — | expired |
 | `grandcasinobaden.ch` | — | — | — | retired |
 | `grande-dixence.ch` | — | — | — | active |
 | `green.ch` | [policy](https://www.green.ch/fileadmin/user_upload/Rechtliches/security/18_2024-10_Policy_External_Penetration_Testing-PUBLIC.pdf) | monetary | — | active |
@@ -383,6 +385,7 @@
 | `sunrise.ch` | — | — | — | active |
 | `sunshine.ch` | [policy](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) | monetary | — | active |
 | `supsi.ch` | — | — | — | active |
+| `supuk.ch` | — | — | — | active |
 | `sursee.ch` | — | — | — | active |
 | `suva.ch` | — | — | — | active |
 | `swica.ch` | [policy](https://www.swica.ch/en/about-swica/portrait/overview/data-privacy/vdp) | — | yes | active |
@@ -395,7 +398,7 @@
 | `swisspost.ch` | [policy](https://vdp.post.ch/p/Information-Security) | — | — | active |
 | `swissshooting.ch` | — | — | — | active |
 | `swisstph.ch` | — | — | — | active |
-| `swisstxt.ch` | — | — | — | expired |
+| `swisstxt.ch` | — | — | — | retired |
 | `swissvotes.ch` | [policy](https://www.seantis.ch/security) | recognition | yes | active |
 | `switch.ch` | [policy](https://portal.switch.ch/pub/Switch-CERT/rfc2350_SWITCH.txt) | — | — | active |
 | `sympany.ch` | — | — | — | active |
@@ -453,7 +456,7 @@
 | `vital-it.ch` | — | — | — | expired |
 | `vs.ch` | [policy](https://vs.ch/vdp) | — | — | active |
 | `vshn.ch` | — | — | — | expired |
-| `waedenswil.ch` | — | — | — | expired |
+| `waedenswil.ch` | — | — | — | active |
 | `webador.ch` | — | — | — | active |
 | `wecangroup.ch` | — | — | — | active |
 | `weekend4two.ch` | — | — | — | expired |

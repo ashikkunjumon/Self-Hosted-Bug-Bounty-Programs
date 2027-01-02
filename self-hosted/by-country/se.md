@@ -1,6 +1,6 @@
 # Self-hosted programs — SE
 
-609 programs.
+610 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@
 | `amal.se` | — | — | — | active |
 | `amelia.se` | — | — | — | active |
 | `amnesty.se` | — | — | — | active |
-| `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | retired |
+| `ancestry.se` | [policy](https://www.ancestry.com/c/legal/security) | — | — | active |
 | `aneby.se` | — | — | — | active |
 | `ange.se` | — | — | — | active |
 | `antagning.se` | — | — | — | active |
@@ -58,7 +58,7 @@
 | `bildelsbasen.se` | [policy](https://www.bildelsbasen.se/sv-se/documents/Om-oss) | — | — | active |
 | `billerud.se` | — | — | — | active |
 | `bilprovningen.se` | — | — | — | active |
-| `bio-link.se` | [policy](https://bio-link.se/page/security) | recognition | — | expired |
+| `bio-link.se` | [policy](https://bio-link.se/custom/safety-security/#researchers) | recognition | — | active |
 | `bjurfors.se` | — | — | — | active |
 | `bjuv.se` | — | — | — | active |
 | `blocket.se` | [policy](https://vend.com/responsible-disclosure-policy.txt) | swag | yes | active |
@@ -509,6 +509,7 @@
 | `sunet.se` | — | recognition | — | retired |
 | `sunne.se` | — | — | — | active |
 | `suntarbetsliv.se` | — | — | — | active |
+| `surahammar.se` | — | — | — | active |
 | `svalov.se` | — | — | — | active |
 | `svanen.se` | — | — | — | active |
 | `svenljunga.se` | — | — | — | active |

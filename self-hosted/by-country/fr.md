@@ -100,7 +100,7 @@
 | `laas.fr` | — | — | — | expired |
 | `labanquepostale.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
 | `lafabriquedunet.fr` | — | — | — | active |
-| `lafranceinsoumise.fr` | — | — | — | expired |
+| `lafranceinsoumise.fr` | — | — | — | retired |
 | `lancome.fr` | — | recognition | — | active |
 | `lannuaire.service-public.gouv.fr` | — | — | — | expired |
 | `laposte.fr` | [policy](https://vdp.laposte.fr/p/Security-Information) | — | — | active |
@@ -177,7 +177,7 @@
 | `uca.fr` | — | recognition | — | active |
 | `unaf.fr` | — | — | — | active |
 | `unice.fr` | — | recognition | — | active |
-| `unistra.fr` | [policy](https://unistra.fr/.well-known/policy.txt) | — | — | expired |
+| `unistra.fr` | [policy](https://unistra.fr/.well-known/policy.txt) | — | — | active |
 | `univ-cotedazur.fr` | — | recognition | — | active |
 | `univ-nantes.fr` | — | recognition | — | active |
 | `univ-perp.fr` | — | recognition | — | active |

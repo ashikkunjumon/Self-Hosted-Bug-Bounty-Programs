@@ -11,7 +11,7 @@
 | `borzen.si` | — | — | — | retired |
 | `cert.si` | [policy](https://cert.si/koordinirano-razkrivanje-ranljivosti/) | monetary | — | active |
 | `data.si` | — | — | — | active |
-| `dm.si` | — | — | — | active |
+| `dm.si` | — | — | — | expired |
 | `eventim.si` | — | — | — | active |
 | `finance.si` | — | — | — | active |
 | `flashscore.si` | [policy](https://bugbounty.livesport.eu/#rules) | monetary | — | active |

@@ -49,7 +49,7 @@
 | `dpu.dk` | — | — | — | active |
 | `dr.dk` | — | — | — | active |
 | `drkoncerthuset.dk` | — | — | — | active |
-| `dsb.dk` | [policy](https://www.dsb.dk/disclosure-policy.html) | — | — | active |
+| `dsb.dk` | [policy](https://www.dsb.dk/disclosure-policy.html) | — | — | expired |
 | `dustin.dk` | — | — | — | active |
 | `dustinhome.dk` | — | — | — | active |
 | `dyndns.dk` | [policy](https://kyedns.com/faq#security-reports) | monetary | — | active |

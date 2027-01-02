@@ -16,7 +16,7 @@
 | `decathlon.hu` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `dft.hu` | — | — | — | active |
 | `digitalhungary.hu` | — | — | — | expired |
-| `dm.hu` | — | — | — | active |
+| `dm.hu` | — | — | — | expired |
 | `dunaujvaros.hu` | — | — | — | expired |
 | `eon.hu` | — | — | — | active |
 | `eventim.hu` | — | — | — | active |
@@ -48,7 +48,7 @@
 | `notino.hu` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `ofa.hu` | — | — | — | active |
 | `omv.hu` | — | — | — | active |
-| `renyi.hu` | — | — | — | active |
+| `renyi.hu` | — | — | — | expired |
 | `riello-ups.hu` | [policy](https://www.riello-ups.com/pages/177-vulnerability-disclosure) | monetary | — | active |
 | `rossmann.hu` | — | — | — | expired |
 | `rtlmost.hu` | — | — | — | active |

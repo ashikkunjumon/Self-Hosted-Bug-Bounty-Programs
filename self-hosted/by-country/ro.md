@@ -1,6 +1,6 @@
 # Self-hosted programs — RO
 
-93 programs.
+95 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `ancpi.ro` | — | — | — | active |
 | `antena3.ro` | — | recognition | — | active |
 | `antipa.ro` | — | — | — | active |
+| `artifex.org.ro` | — | — | — | active |
 | `artline.ro` | — | — | — | expired |
 | `avp.ro` | — | — | — | active |
 | `bb-shop.ro` | — | recognition | — | active |
@@ -24,6 +25,7 @@
 | `carrefour.ro` | [policy](https://carrefour.com/disclosure) | — | — | active |
 | `casapariurilorcasino.ro` | — | — | — | expired |
 | `certsign.ro` | — | — | — | expired |
+| `ces.ro` | [policy](https://www.ces.ro/ro/protectia-persoanelor-fizice-in-ceea-ce-priveste-prelucrarea-datelor-cu-caracter-personal) | — | — | active |
 | `citatepedia.ro` | — | recognition | — | active |
 | `clausweb.ro` | — | — | — | active |
 | `clujmuenchen.ro` | — | — | — | expired |
@@ -37,7 +39,7 @@
 | `decathlon.ro` | [policy](https://vdp.decathlon.net) | — | — | active |
 | `defenseromania.ro` | — | recognition | — | active |
 | `dictie.ro` | — | — | — | active |
-| `dm.ro` | — | — | — | active |
+| `dm.ro` | — | — | — | expired |
 | `dnsc.ro` | [policy](https://www.dnsc.ro/pagini/CVD) | — | — | active |
 | `doctorulzilei.ro` | [policy](https://doctorulzilei.ro/security-policy) | — | — | active |
 | `ediconnect.ro` | [policy](https://www.ediconnect.ro/contact) | — | — | active |

@@ -37,7 +37,7 @@
 | `linia.sk` | — | — | — | active |
 | `martinus.sk` | — | — | — | active |
 | `metro.sk` | [policy](https://www.metroag.de/en/vdp-policy) | — | — | expired |
-| `mojadm.sk` | — | — | — | active |
+| `mojadm.sk` | — | — | — | expired |
 | `naj.sk` | — | — | — | active |
 | `notino.sk` | [policy](https://www.notino.com/bug-bounty.html) | recognition | — | expired |
 | `okay.sk` | — | — | — | active |

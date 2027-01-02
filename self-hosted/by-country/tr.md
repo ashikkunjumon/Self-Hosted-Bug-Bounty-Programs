@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | `a101.com.tr` | — | — | — | active |
 | `akyatirim.com.tr` | — | — | — | active |
-| `bahcesehir.edu.tr` | [policy](https://bidb.bau.edu.tr/privacy-policy/) | — | — | active |
+| `bahcesehir.edu.tr` | [policy](https://bidb.bau.edu.tr/privacy-policy/) | — | — | expired |
 | `bau.edu.tr` | [policy](https://bidb.bau.edu.tr/privacy-policy/) | — | — | retired |
 | `bosch.com.tr` | [policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) | recognition | — | active |
 | `boyner.com.tr` | — | — | — | expired |

@@ -50,7 +50,7 @@
 | `brakel.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `capterra.be` | — | — | — | active |
 | `carrefour.be` | [policy](https://carrefour.com/disclosure) | — | — | active |
-| `casinoking.be` | — | — | — | active |
+| `casinoking.be` | — | — | — | expired |
 | `ccbrugge.be` | — | — | — | active |
 | `ccha.be` | — | — | — | retired |
 | `ccsint-niklaas.be` | — | — | — | retired |
@@ -139,7 +139,7 @@
 | `hoogewijs.be` | [policy](https://www.hoogewijs.be/en/responsibledisclosure/) | — | — | retired |
 | `hoogstraten.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `horecaexpo.be` | — | — | — | active |
-| `hotwin.be` | — | — | — | active |
+| `hotwin.be` | — | — | — | expired |
 | `houthalen-helchteren.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `hzs.be` | — | — | — | retired |
 | `ieper.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -179,7 +179,7 @@
 | `luminex.be` | — | — | — | active |
 | `madeinasia.be` | — | — | — | active |
 | `madewithlove.be` | [policy](https://madewithlove.com/privacy-policy/) | recognition | yes | active |
-| `madisoncasino.be` | — | — | — | active |
+| `madisoncasino.be` | — | — | — | expired |
 | `maldegem.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
 | `malmedy.be` | — | — | — | active |
 | `merelbeke-melle.be` | [policy](https://www.lcp.be/responsible-disclosure) | recognition | yes | active |
@@ -272,8 +272,8 @@
 | `sporza.be` | [policy](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) | recognition | — | active |
 | `spreadshirt.be` | — | — | — | retired |
 | `stamhoofd.be` | — | — | — | active |
-| `starcasino.be` | — | — | — | active |
-| `starcasinosport.be` | — | — | — | active |
+| `starcasino.be` | — | — | — | expired |
+| `starcasinosport.be` | — | — | — | expired |
 | `stavelot.be` | — | — | — | active |
 | `steunactie.be` | — | — | — | expired |
 | `stripinfo.be` | — | — | — | retired |

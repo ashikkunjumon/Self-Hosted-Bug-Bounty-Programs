@@ -1,6 +1,6 @@
 # Self-hosted programs — DE
 
-551 programs.
+552 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@
 | `3sat.de` | — | — | — | active |
 | `a7.de` | [policy](https://a7.de/wiki/security-txt/) | — | — | active |
 | `aachen.de` | — | — | — | active |
+| `aalen.de` | — | — | — | active |
 | `abendblatt.de` | — | — | — | active |
 | `abgeordnetenwatch.de` | — | — | — | active |
 | `aboutyou.de` | — | monetary | — | active |
@@ -38,7 +39,7 @@
 | `axton.de` | [policy](https://www.axton.de/product-security and https://www.axton.de/produktsicherheit) | — | yes | active |
 | `baden-baden.de` | — | — | — | active |
 | `badische-zeitung.de` | — | — | — | active |
-| `bagso.de` | — | — | — | active |
+| `bagso.de` | — | — | — | expired |
 | `bahn.de` | — | — | — | active |
 | `bamf.de` | — | — | — | active |
 | `barmenia.de` | — | — | — | active |
@@ -123,7 +124,7 @@
 | `desy.de` | — | monetary | — | active |
 | `deutsche-alzheimer.de` | — | — | — | active |
 | `deutsche-bank.de` | — | — | — | active |
-| `deutsche-rentenversicherung.de` | — | — | — | active |
+| `deutsche-rentenversicherung.de` | — | — | — | retired |
 | `deutsche-wirtschafts-nachrichten.de` | — | — | — | active |
 | `dfb.de` | [policy](https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung) | recognition | — | active |
 | `dfg.de` | — | — | — | expired |
@@ -137,8 +138,8 @@
 | `dkb.de` | — | — | — | active |
 | `dkfz.de` | — | — | — | active |
 | `dlr.de` | — | recognition | — | active |
-| `dm.de` | — | — | — | active |
-| `dnn.de` | — | — | — | active |
+| `dm.de` | — | — | — | expired |
+| `dnn.de` | — | — | — | expired |
 | `do.de` | [policy](https://www.do.de/bug-bounty/) | monetary | — | active |
 | `docmorris.de` | [policy](https://www.docmorris.de/ueber-uns/cyber-security) | — | yes | expired |
 | `domainssaubillig.de` | — | — | — | active |
@@ -209,7 +210,7 @@
 | `gmx.de` | [policy](https://bugbounty.gmx.net) | monetary | — | active |
 | `goethe.de` | — | — | — | active |
 | `goettingen.de` | — | — | — | active |
-| `goettinger-tageblatt.de` | — | — | — | active |
+| `goettinger-tageblatt.de` | — | — | — | expired |
 | `golem.de` | — | — | — | active |
 | `goneo.de` | — | — | — | active |
 | `gothaer.de` | — | — | — | active |
@@ -221,7 +222,7 @@
 | `hagebau.de` | — | — | — | active |
 | `hannover-airport.de` | — | — | — | active |
 | `hansemerkur.de` | — | — | — | active |
-| `haz.de` | — | — | — | active |
+| `haz.de` | — | — | — | expired |
 | `hboeck.de` | — | — | — | expired |
 | `heidelberg.de` | — | — | — | active |
 | `heilbronn.de` | — | — | — | active |
@@ -244,7 +245,7 @@
 | `hs-coburg.de` | — | — | — | active |
 | `hs-fulda.de` | [policy](https://it-sicherheit.hs-fulda.de/vorfall_melden/schwachstelle/index.html) | recognition | — | active |
 | `hs-furtwangen.de` | — | — | — | active |
-| `hs-heilbronn.de` | — | — | — | active |
+| `hs-heilbronn.de` | — | — | — | expired |
 | `hs-koblenz.de` | — | — | — | active |
 | `hs-niederrhein.de` | — | — | — | active |
 | `hu-berlin.de` | [policy](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) | — | — | active |
@@ -278,7 +279,7 @@
 | `kkh.de` | — | — | — | expired |
 | `kleinanzeigen.de` | [policy](https://adevinta.com/security-vulnerability/) | recognition | yes | expired |
 | `klett.de` | — | — | — | expired |
-| `kn-online.de` | — | — | — | active |
+| `kn-online.de` | — | — | — | expired |
 | `koblenz.de` | — | — | — | active |
 | `koeln.de` | — | — | — | active |
 | `komoot.de` | [policy](https://www.komoot.com/security/bug-bounty) | — | — | active |
@@ -293,7 +294,7 @@
 | `kvb.de` | — | — | — | expired |
 | `lancom-systems.de` | — | — | — | active |
 | `landesrecht-bw.de` | — | — | — | active |
-| `landeszeitung.de` | — | — | — | active |
+| `landeszeitung.de` | — | — | — | expired |
 | `landtag-niedersachsen.de` | — | — | — | expired |
 | `landwirtschaft-bw.de` | — | — | — | expired |
 | `lebensmittelklarheit.de` | — | — | — | active |
@@ -302,17 +303,17 @@
 | `lidl.de` | — | — | — | active |
 | `linksjugend-solid.de` | — | — | — | expired |
 | `lmu.de` | — | — | — | active |
-| `ln-online.de` | — | — | — | active |
+| `ln-online.de` | — | — | — | expired |
 | `logo.de` | — | — | — | active |
 | `lotto.de` | [policy](https://vdp.lotto-niedersachsen.de/p/Policy) | — | — | active |
 | `ludwigsburg.de` | — | — | — | active |
 | `luebeck.de` | — | — | — | active |
 | `lvr.de` | — | — | — | active |
-| `lvz.de` | — | — | — | active |
-| `maerkischeallgemeine.de` | — | — | — | active |
+| `lvz.de` | — | — | — | expired |
+| `maerkischeallgemeine.de` | — | — | — | expired |
 | `mainz.de` | [policy](https://mainz.de/cvd) | recognition | — | active |
 | `marburg.de` | — | — | — | active |
-| `maz-online.de` | — | — | — | active |
+| `maz-online.de` | — | — | — | expired |
 | `mdc-berlin.de` | — | — | — | expired |
 | `mdr.de` | [policy](https://www.mdr.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `medatixx.de` | [policy](https://medatixx.de/security-policy) | monetary | yes | expired |
@@ -330,7 +331,7 @@
 | `monde-diplomatique.de` | — | — | — | active |
 | `morgenpost.de` | — | — | — | active |
 | `mtu.de` | [policy](https://www.mtu.de/it-security/) | — | — | active |
-| `muenchen.de` | — | — | — | active |
+| `muenchen.de` | — | — | — | expired |
 | `mvg.de` | — | — | — | active |
 | `mvv.de` | — | — | — | active |
 | `my-hammer.de` | — | — | — | expired |
@@ -338,7 +339,7 @@
 | `ndr.de` | [policy](https://www.ndr.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `neoshare.de` | [policy](https://www.neoshare.com/responsible-disclosure-program) | recognition | — | active |
 | `netto-online.de` | — | — | — | active |
-| `neuepresse.de` | — | — | — | active |
+| `neuepresse.de` | — | — | — | expired |
 | `neurocheck.de` | [policy](https://www.neurocheck.com/company/product-security/vdp/) | — | yes | active |
 | `nius.de` | — | — | — | active |
 | `nivea.de` | [policy](https://soc.beiersdorf.com/disclosurepolicy.html) | — | yes | active |
@@ -348,15 +349,15 @@
 | `nrwbank.de` | — | — | — | retired |
 | `nrz.de` | — | — | — | active |
 | `nuernberger.de` | — | — | — | expired |
-| `nwzonline.de` | — | — | — | active |
+| `nwzonline.de` | — | — | — | expired |
 | `oberhausen.de` | [policy](https://www.oberhausen.de/vdp) | — | — | active |
-| `oekolandbau.de` | — | — | — | active |
+| `oekolandbau.de` | — | — | — | expired |
 | `ohb.de` | — | — | — | active |
-| `op-marburg.de` | — | — | — | active |
+| `op-marburg.de` | — | — | — | expired |
 | `opencode.de` | [policy](https://zendis.dev/cvd) | recognition | — | retired |
 | `openjur.de` | — | — | — | active |
 | `osnabrueck.de` | — | — | — | active |
-| `ostsee-zeitung.de` | — | — | — | active |
+| `ostsee-zeitung.de` | — | — | — | expired |
 | `otz.de` | — | — | — | active |
 | `ovgu.de` | — | monetary | — | active |
 | `parship.de` | — | — | — | active |
@@ -385,17 +386,17 @@
 | `reddotmedia.de` | [policy](https://g.co/vrp) | — | — | active |
 | `redensarten-index.de` | — | — | — | retired |
 | `regensburg.de` | — | — | — | active |
-| `reisereporter.de` | — | — | — | active |
+| `reisereporter.de` | — | — | — | expired |
 | `rekruter.de` | [policy](https://www.rekruter.de/impressum/datenschutz.lasso) | — | — | retired |
 | `renault.de` | [policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/) | — | — | active |
 | `reutlingen.de` | — | — | — | expired |
 | `rewe.de` | — | — | — | active |
-| `rhein-kreis-neuss.de` | — | — | — | active |
+| `rhein-kreis-neuss.de` | — | — | — | expired |
 | `rheinpfalz.de` | — | — | — | expired |
 | `rki.de` | — | — | — | active |
 | `rlp.de` | — | — | — | active |
 | `rmv.de` | — | — | — | active |
-| `rnd.de` | — | — | — | active |
+| `rnd.de` | — | — | — | expired |
 | `rootsektor.de` | [policy](https://www.rootsektor.de/schwachstelle-melden/) | recognition | yes | active |
 | `rosenheim.de` | — | — | — | active |
 | `rossmann.de` | — | — | — | active |
@@ -406,7 +407,7 @@
 | `s-communication.de` | [policy](https://www.s-communication.de/BugBounty.html) | monetary | — | retired |
 | `sachsen-anhalt.de` | — | — | — | active |
 | `sachsen.de` | — | — | — | active |
-| `saechsische.de` | — | — | — | active |
+| `saechsische.de` | — | — | — | expired |
 | `sana.de` | — | — | — | active |
 | `schlund.de` | [policy](https://www.ionos.com/it-security) | — | — | expired |
 | `schmorp.de` | — | — | — | active |
@@ -418,18 +419,18 @@
 | `security-insider.de` | — | — | — | expired |
 | `service-bw.de` | — | — | — | active |
 | `sevdesk.de` | — | — | — | active |
-| `siegener-zeitung.de` | — | — | — | active |
+| `siegener-zeitung.de` | — | — | — | expired |
 | `sipgate.de` | — | — | — | active |
 | `sithcom.de` | [policy](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) | recognition | — | active |
 | `slub-dresden.de` | — | — | — | active |
 | `sma.de` | [policy](https://www.sma.de/en/cybersecurity/responsible-disclosure) | — | — | active |
 | `snafu.de` | — | — | — | active |
-| `solinger-tageblatt.de` | — | — | — | active |
+| `solinger-tageblatt.de` | — | — | — | expired |
 | `soscisurvey.de` | [policy](https://www.soscisurvey.de/en/security) | recognition | yes | active |
 | `sparkasse.de` | [policy](https://www.s-communication.de/BugBounty.html) | monetary | — | active |
 | `spdfraktion.de` | — | — | — | retired |
 | `speyer.de` | — | — | — | active |
-| `sportbuzzer.de` | — | — | — | active |
+| `sportbuzzer.de` | — | — | — | expired |
 | `sportschau.de` | [policy](https://www.sportschau.de/vulnerability-disclosure-policy) | monetary | yes | active |
 | `spreadshirt.de` | — | — | — | retired |
 | `spritmonitor.de` | — | — | — | expired |
@@ -524,14 +525,14 @@
 | `vogel.de` | — | — | — | expired |
 | `vogelsbergkreis.de` | [policy](https://www.vogelsbergkreis.de/informationen/sicherheitsluecke-melden/) | — | — | active |
 | `volkswagen.de` | — | — | — | retired |
-| `vonovia.de` | — | — | — | active |
+| `vonovia.de` | — | — | — | expired |
 | `vr-elibrary.de` | — | — | — | expired |
 | `vwbk.de` | [policy](https://g.co/vrp) | — | — | active |
 | `vzbv.de` | — | — | — | active |
 | `waiblingen.de` | — | — | — | expired |
 | `wallstein-verlag.de` | — | — | — | active |
 | `waltrop.de` | — | — | — | active |
-| `waz-online.de` | — | — | — | active |
+| `waz-online.de` | — | — | — | expired |
 | `waz.de` | — | — | — | active |
 | `web.de` | [policy](https://bugbounty.web.de) | monetary | — | active |
 | `webador.de` | — | — | — | active |

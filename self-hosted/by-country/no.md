@@ -1,6 +1,6 @@
 # Self-hosted programs — NO
 
-251 programs.
+252 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@
 | `avinor.no` | [policy](https://om.avinor.no/en/about-us/Avinor-IT-security/) | — | — | active |
 | `baerumkulturhus.no` | — | recognition | — | expired |
 | `bankid.no` | — | recognition | — | active |
-| `barebitcoin.no` | [policy](https://barebitcoin.no/security) | — | yes | active |
+| `barebitcoin.no` | [policy](https://barebitcoin.no/security) | — | yes | expired |
 | `barentswatch.no` | — | — | — | active |
 | `bauhaus.no` | — | — | — | retired |
 | `bdo.no` | — | — | — | expired |
@@ -81,7 +81,7 @@
 | `gettyimages.no` | — | — | — | retired |
 | `gjensidige.no` | — | — | — | expired |
 | `glava.no` | — | — | — | active |
-| `gomibo.no` | [policy](https://www.gomibo.no/kundeservice/om-gomibo/sikkerhet-personvern) | — | — | active |
+| `gomibo.no` | [policy](https://www.gomibo.no/kundeservice/om-gomibo/sikkerhet-personvern) | — | — | expired |
 | `help.no` | — | — | — | active |
 | `helse-bergen.no` | — | — | — | active |
 | `helse-fonna.no` | — | — | — | active |
@@ -221,6 +221,7 @@
 | `sykehusapotekene.no` | — | — | — | active |
 | `sykehuset-innlandet.no` | — | — | — | active |
 | `sykehuset-ostfold.no` | [policy](https://www.sykehuspartner.no/siteassets/documents/sikkerhet---regionale-bruksvilkar/no-38---responsible-disclosure-policy-engelsk.pdf) | — | — | active |
+| `sykehusinnkjop.no` | — | — | — | active |
 | `sysselmannen.no` | — | — | — | retired |
 | `sysselmesteren.no` | — | — | — | retired |
 | `tannlegeforeningen.no` | — | — | — | active |
@@ -231,7 +232,7 @@
 | `thon.no` | — | — | — | expired |
 | `thonhotels.no` | — | — | — | active |
 | `toll.no` | — | — | — | active |
-| `toshibavarmepumper.no` | — | — | — | active |
+| `toshibavarmepumper.no` | — | — | — | retired |
 | `trafikanten.no` | — | — | — | active |
 | `tripletex.no` | [policy](https://www.visma.com/trust-centre/responsible-disclosure) | swag | yes | active |
 | `tryg.no` | [policy](https://tryg.com/en/responsible-disclosure) | — | — | retired |

@@ -1,6 +1,6 @@
 # Self-hosted programs — NL
 
-561 programs.
+563 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@
 | `active24.nl` | [policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) | — | — | retired |
 | `ad-academie.nl` | [policy](https://www.ad-academie.nl/privacystatement/responsible-disclosure) | — | yes | retired |
 | `aedes.nl` | — | — | — | active |
-| `afas.nl` | [policy](https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure) | — | yes | expired |
+| `afas.nl` | [policy](https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure) | — | yes | active |
 | `agroberichtenbuitenland.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `ahk.nl` | — | — | — | active |
 | `airbusdefenceandspacenetherlands.nl` | — | — | — | active |
@@ -71,7 +71,7 @@
 | `bdo.nl` | [policy](https://www.bdo.nl/en-gb/about/quality#2) | — | — | expired |
 | `beeldengeluid.nl` | — | — | — | active |
 | `belastingdienst.nl` | [policy](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) | recognition | — | active |
-| `belsimpel.nl` | [policy](https://www.belsimpel.nl/klantenservice/overbelsimpel/veiligheidenprivacy) | monetary | — | active |
+| `belsimpel.nl` | [policy](https://www.belsimpel.nl/klantenservice/overbelsimpel/veiligheidenprivacy) | monetary | — | expired |
 | `berenschot.nl` | [policy](https://www.berenschot.nl/contact/cvd-melding) | — | yes | expired |
 | `bertstevensorthesebouw.nl` | [policy](https://kerstenhulpmiddelen.nl/coordinated-vulnerability-disclosure/) | — | — | active |
 | `betaalvereniging.nl` | [policy](https://level-level.com/responsible-disclosure/) | monetary | yes | active |
@@ -147,6 +147,7 @@
 | `drugsinfo.nl` | [policy](https://www.trimbos.nl/over-deze-website/responsible-disclosure/) | — | — | active |
 | `dsw.nl` | — | — | — | active |
 | `duinrell.nl` | — | — | — | active |
+| `dustin.nl` | — | — | — | active |
 | `easyhosting.nl` | — | — | — | active |
 | `ede.nl` | [policy](https://ede.nl/over-de-site-en-privacyverklaring#c1009) | — | yes | active |
 | `eenvandaag.nl` | [policy](https://www.avrotros.nl/responsible-disclosure~44/) | — | yes | expired |
@@ -174,7 +175,7 @@
 | `filmfestival.nl` | — | — | — | active |
 | `filmkrant.nl` | — | — | — | active |
 | `firda.nl` | — | — | — | expired |
-| `fletcher.nl` | — | — | — | active |
+| `fletcher.nl` | — | — | — | expired |
 | `flevoland.nl` | [policy](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) | — | yes | active |
 | `fme.nl` | — | — | — | expired |
 | `fmo.nl` | — | — | — | active |
@@ -401,6 +402,7 @@
 | `parktheater.nl` | — | — | — | active |
 | `partijvoordedieren.nl` | [policy](https://www.partijvoordedieren.nl/responsible-disclosure) | — | — | expired |
 | `patientenfederatie.nl` | — | — | — | active |
+| `patronaat.nl` | — | — | — | active |
 | `pay.nl` | [policy](https://www.pay.nl/en/responsible-disclosure) | monetary | — | retired |
 | `pdok.nl` | [policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd) | monetary | — | active |
 | `petities.nl` | — | — | — | active |

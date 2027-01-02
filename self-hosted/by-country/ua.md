@@ -38,7 +38,7 @@
 | `jetsetter.ua` | — | — | — | retired |
 | `kg.ua` | [policy](https://kg.ua/sc_txt/security-policy.html) | — | — | active |
 | `kontramarka.ua` | — | — | — | active |
-| `land.gov.ua` | — | — | — | active |
+| `land.gov.ua` | — | — | — | retired |
 | `lifecell.ua` | — | monetary | — | active |
 | `loreal-paris.ua` | — | recognition | — | active |
 | `medoc.ua` | — | — | — | active |

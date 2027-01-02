@@ -1,6 +1,6 @@
 # Self-hosted programs — JP
 
-23 programs.
+24 programs.
 
 | Domain | Policy | Reward | Safe harbour | Status |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | `g123.jp` | — | — | — | active |
 | `gettyimages.co.jp` | — | — | — | retired |
 | `gmo.jp` | — | — | — | active |
+| `happyon.jp` | — | — | — | active |
 | `huffingtonpost.jp` | — | monetary | — | active |
 | `hulu.jp` | — | — | — | active |
 | `jps.jp` | — | — | — | expired |

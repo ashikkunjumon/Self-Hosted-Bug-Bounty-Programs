@@ -68,7 +68,7 @@
 | `jusbrasil.com.br` | — | — | — | active |
 | `kiwify.com.br` | [policy](https://kiwify.com.br/politica-de-privacidade/) | — | — | active |
 | `livepass.com.br` | — | — | — | active |
-| `loft.com.br` | — | — | — | active |
+| `loft.com.br` | — | — | — | retired |
 | `lojadocapita.com.br` | — | — | — | retired |
 | `loreal-paris.com.br` | — | recognition | — | active |
 | `maringapost.com.br` | — | — | — | expired |
